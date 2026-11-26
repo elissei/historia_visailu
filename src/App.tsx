@@ -37,7 +37,23 @@ function isAllowedName(value: string) {
 }
 
 function shuffle<T>(items: T[]) {
-  return [...items].sort(() => Math.random() - 0.5);
+  // Fisher–Yates: tasainen satunnaisjärjestys
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
+}
+
+function loadResults(): Result[] {
+  try {
+    const stored = localStorage.getItem(LOCAL_STORAGE_KEY);
+    const parsed = stored ? JSON.parse(stored) : [];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
 }
 
 function App() {
@@ -48,7 +64,7 @@ function App() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selected, setSelected] = useState<string | null>(null);
   const [score, setScore] = useState(0);
-  const [results, setResults] = useState<Result[]>([]);
+  const [results, setResults] = useState<Result[]>(loadResults);
   const [showAnswer, setShowAnswer] = useState(false);
   const [nameError, setNameError] = useState<string | null>(null);
 
@@ -57,14 +73,11 @@ function App() {
   const correctAnswer = question?.correct;
 
   useEffect(() => {
-    const stored = localStorage.getItem(LOCAL_STORAGE_KEY);
-    if (stored) {
-      setResults(JSON.parse(stored));
+    try {
+      localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(results));
+    } catch {
+      // tallennus ei onnistu (esim. yksityinen selaustila) – peli toimii silti
     }
-  }, []);
-
-  useEffect(() => {
-    localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(results));
   }, [results]);
 
   const leaderboard = useMemo(
@@ -112,6 +125,7 @@ function App() {
   };
 
   const nextQuestion = () => {
+    if (!showAnswer) return;
     setSelected(null);
     setShowAnswer(false);
     if (currentIndex + 1 < gameQuestions.length) {
@@ -203,7 +217,7 @@ function App() {
                 {selected === correctAnswer ? 'Oikein! Hyvä työ.' : `Väärin. Oikea vastaus on: ${correctAnswer}.`}
               </p>
             )}
-            <button className="primary" onClick={nextQuestion}>
+            <button className="primary" onClick={nextQuestion} disabled={!showAnswer}>
               {currentIndex + 1 < gameQuestions.length ? 'Seuraava' : 'Näytä tulokset'}
             </button>
           </div>
