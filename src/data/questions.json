@@ -4,7 +4,12 @@
       {
         "id": "hist_6_01",
         "question": "Mikä oli kivikauden ihmiselle tärkein materiaali työkalujen ja aseiden valmistuksessa?",
-        "options": ["Kivi (sekä luu ja puu)", "Pronssi", "Rauta", "Muovi"],
+        "options": [
+          "Kivi (sekä luu ja puu)",
+          "Pronssi",
+          "Rauta",
+          "Muovi"
+        ],
         "correct": "Kivi (sekä luu ja puu)",
         "imageUrl": "images/history/hist_6_01.svg",
         "imageAlt": "Kivikautisia piikivikirveitä",
@@ -13,7 +18,12 @@
       {
         "id": "hist_6_02",
         "question": "Miten ihmiset hankkivat ravintonsa vanhemmalla kivikaudella ennen maanviljelyn keksimistä?",
-        "options": ["Metsästämällä, kalastamalla ja kasveja keräämällä", "Ostamalla ruokaa toreilta", "Kasvattamalla pelkästään vehnää", "Viljelemällä perunaa"],
+        "options": [
+          "Metsästämällä, kalastamalla ja kasveja keräämällä",
+          "Ostamalla ruokaa toreilta",
+          "Kasvattamalla pelkästään vehnää",
+          "Viljelemällä perunaa"
+        ],
         "correct": "Metsästämällä, kalastamalla ja kasveja keräämällä",
         "imageUrl": "images/history/hist_6_02.svg",
         "imageAlt": "Kivikautinen luolamaalaus metsästettävästä eläimestä",
@@ -22,7 +32,12 @@
       {
         "id": "hist_6_03",
         "question": "Mitä suurta muutosta ihmisten elämässä kutsutaan maanviljelyn alkamiseksi (neoliittiseksi vallankumoukseksi)?",
-        "options": ["Ihmiset alkoivat asettua paikoilleen ja perustaa kyliä", "Ihmiset alkoivat asua luolissa", "Kaikki metsästys loppui välittömästi", "Ihmiset alkoivat käyttää tietokoneita"],
+        "options": [
+          "Ihmiset alkoivat asettua paikoilleen ja perustaa kyliä",
+          "Ihmiset alkoivat asua luolissa",
+          "Kaikki metsästys loppui välittömästi",
+          "Ihmiset alkoivat käyttää tietokoneita"
+        ],
         "correct": "Ihmiset alkoivat asettua paikoilleen ja perustaa kyliä",
         "imageUrl": "images/history/hist_6_03.svg",
         "imageAlt": "Varhaista maanviljelyä ja kyläelämää",
@@ -31,7 +46,12 @@
       {
         "id": "hist_6_04",
         "question": "Mistä kahdesta metallista pronssi valmistetaan sulattamalla ja sekoittamalla ne keskenään?",
-        "options": ["Kuparista ja tinasta", "Raudasta ja kullasta", "Hopeasta ja lyijystä", "Alumiinista ja sinkistä"],
+        "options": [
+          "Kuparista ja tinasta",
+          "Raudasta ja kullasta",
+          "Hopeasta ja lyijystä",
+          "Alumiinista ja sinkistä"
+        ],
         "correct": "Kuparista ja tinasta",
         "imageUrl": "images/history/hist_6_04.svg",
         "imageAlt": "Pronssikauden kirveitä ja työkaluja",
@@ -40,7 +60,12 @@
       {
         "id": "hist_6_05",
         "question": "Miksi rauta syrjäytti pronssin työkalujen valmistuksessa rautakauden alkaessa?",
-        "options": ["Rauta oli kestävämpää ja rautamalmia löytyi helpommin", "Pronssi loppui kokonaan maapallolta", "Rauta oli pehmeämpää kuin pronssi", "Rautaa oli helpompi muotoilla ilman tulen kuumuutta"],
+        "options": [
+          "Rauta oli kestävämpää ja rautamalmia löytyi helpommin",
+          "Pronssi loppui kokonaan maapallolta",
+          "Rauta oli pehmeämpää kuin pronssi",
+          "Rautaa oli helpompi muotoilla ilman tulen kuumuutta"
+        ],
         "correct": "Rauta oli kestävämpää ja rautamalmia löytyi helpommin",
         "imageUrl": "images/history/hist_6_05.svg",
         "imageAlt": "Rautakautisia työkaluja ja aseita",
@@ -49,7 +74,12 @@
       {
         "id": "hist_6_06",
         "question": "Mikä oli nimitys Antiikin Kreikan itsehallinnollisille kaupunkivaltioille, kuten Ateenalle ja Spartalle?",
-        "options": ["Polis", "Imperiumi", "Kunta", "Lääni"],
+        "options": [
+          "Polis",
+          "Imperiumi",
+          "Kunta",
+          "Lääni"
+        ],
         "correct": "Polis",
         "imageUrl": "images/history/hist_6_06.svg",
         "imageAlt": "Ateenan Akropolis ja Parthenonin temppeli",
@@ -58,7 +88,12 @@
       {
         "id": "hist_6_07",
         "question": "Mitä hallintomuotoa kehitettiin Antiikin Ateenassa, jossa vapaat miespuoliset kansalaiset pääsivät äänestämään päätöksistä?",
-        "options": ["Demokratiaa (kansanvaltaa)", "Keisarikuntaa", "Sotilasdiktatuuria", "Monarkiaa"],
+        "options": [
+          "Demokratiaa (kansanvaltaa)",
+          "Keisarikuntaa",
+          "Sotilasdiktatuuria",
+          "Monarkiaa"
+        ],
         "correct": "Demokratiaa (kansanvaltaa)",
         "imageUrl": "images/history/hist_6_07.svg",
         "imageAlt": "Pnyx-kukkula Ateenassa, jossa kansankokoukset pidettiin",
@@ -67,7 +102,12 @@
       {
         "id": "hist_6_08",
         "question": "Mikä mahtava neuvosto teki tärkeitä päätöksiä Antiikin Rooman tasavallassa ja koostui rikkaista sukuisista miehistä?",
-        "options": ["Senaatti", "Eduskunta", "Kaupunginvaltuusto", "Ministeriö"],
+        "options": [
+          "Senaatti",
+          "Eduskunta",
+          "Kaupunginvaltuusto",
+          "Ministeriö"
+        ],
         "correct": "Senaatti",
         "imageUrl": "images/history/hist_6_08.svg",
         "imageAlt": "Rooman foorumi, jossa senaatti kokoontui",
@@ -76,7 +116,12 @@
       {
         "id": "hist_6_09",
         "question": "Mihin tarkoitukseen kuuluisa Rooman Kolosseum-amfiteatteri pääasiassa rakennettiin?",
-        "options": ["Gladiaattoritaisteluita ja yleisöviihdettä varten", "Keisarin asuinpalatsiksi", "Suureksi viljavarastoksi", "Kirjastoksi"],
+        "options": [
+          "Gladiaattoritaisteluita ja yleisöviihdettä varten",
+          "Keisarin asuinpalatsiksi",
+          "Suureksi viljavarastoksi",
+          "Kirjastoksi"
+        ],
         "correct": "Gladiaattoritaisteluita ja yleisöviihdettä varten",
         "imageUrl": "images/history/hist_6_09.svg",
         "imageAlt": "Rooman Kolosseum ulkoa päin",
@@ -85,7 +130,12 @@
       {
         "id": "hist_6_10",
         "question": "Minkä suuren valtakunnan luhistumista vuonna 476 jKr. pidetään usein Euroopan keskiajan alkukohtana?",
-        "options": ["Länsi-Rooman keisarikunnan", "Egyptin faaraoiden valtakunnan", "Kiinan keisarikunnan", "Aleksanteri Suuren valtakunnan"],
+        "options": [
+          "Länsi-Rooman keisarikunnan",
+          "Egyptin faaraoiden valtakunnan",
+          "Kiinan keisarikunnan",
+          "Aleksanteri Suuren valtakunnan"
+        ],
         "correct": "Länsi-Rooman keisarikunnan",
         "imageUrl": "images/history/hist_6_10.svg",
         "imageAlt": "Taiteilijan näkemys Rooman tuhosta",
@@ -94,7 +144,12 @@
       {
         "id": "hist_6_11",
         "question": "Mikä oli keskiajan yhteiskuntajärjestelmä, jossa maaomistukseen perustui herrojen ja alamaisten välinen suhde?",
-        "options": ["Läänityslaitos eli feodalismi", "Teollinen järjestelmä", "Tasavalta", "Kansandemokratia"],
+        "options": [
+          "Läänityslaitos eli feodalismi",
+          "Teollinen järjestelmä",
+          "Tasavalta",
+          "Kansandemokratia"
+        ],
         "correct": "Läänityslaitos eli feodalismi",
         "imageUrl": "images/history/hist_6_11.svg",
         "imageAlt": "Keskiaikaista kuvakudosta",
@@ -103,7 +158,12 @@
       {
         "id": "hist_6_12",
         "question": "Mikä oli keskiaikaisen ritarin tärkein tehtävä ja velvollisuus yhteiskunnassa?",
-        "options": ["Palvella sotilaana ratsain ja suojella herraansa", "Harjoittaa kansainvälistä kauppaa", "Kirjoittaa historiallisia kirjoja", "Viljellä maata talonpoikien kanssa"],
+        "options": [
+          "Palvella sotilaana ratsain ja suojella herraansa",
+          "Harjoittaa kansainvälistä kauppaa",
+          "Kirjoittaa historiallisia kirjoja",
+          "Viljellä maata talonpoikien kanssa"
+        ],
         "correct": "Palvella sotilaana ratsain ja suojella herraansa",
         "imageUrl": "images/history/hist_6_12.svg",
         "imageAlt": "Ritarin haarniska ja miekka",
@@ -112,7 +172,12 @@
       {
         "id": "hist_6_13",
         "question": "Mikä keskeinen laitos huolehti keskiajalla koulutuksesta, sairaanhoidosta ja kirkoista Euroopassa?",
-        "options": ["Katolinen kirkko ja luostarit", "Kylien kauppaseurat", "Kuninkaalliset pankit", "Kyläkoulut"],
+        "options": [
+          "Katolinen kirkko ja luostarit",
+          "Kylien kauppaseurat",
+          "Kuninkaalliset pankit",
+          "Kyläkoulut"
+        ],
         "correct": "Katolinen kirkko ja luostarit",
         "imageUrl": "images/history/hist_6_13.svg",
         "imageAlt": "Keskiaikainen luostari Ranskassa",
@@ -121,7 +186,12 @@
       {
         "id": "hist_6_14",
         "question": "Mitä tarkoitettiin keskiajan kaupungeissa toimineilla killoilla?",
-        "options": ["Käsityöläisten ja kauppiaiden ammattijärjestöjä", "Sotilaiden hyökkäysjoukkoja", "Kirkon kuororyhmiä", "Kylänvanhimpien neuvostoja"],
+        "options": [
+          "Käsityöläisten ja kauppiaiden ammattijärjestöjä",
+          "Sotilaiden hyökkäysjoukkoja",
+          "Kirkon kuororyhmiä",
+          "Kylänvanhimpien neuvostoja"
+        ],
         "correct": "Käsityöläisten ja kauppiaiden ammattijärjestöjä",
         "imageUrl": "images/history/hist_6_14.svg",
         "imageAlt": "Kiltatalo",
@@ -130,7 +200,12 @@
       {
         "id": "hist_6_15",
         "question": "Mikä tuhoisa kulkutauti tappoi suuren osan Euroopan väestöstä 1300-luvun puolivälissä?",
-        "options": ["Musta surma eli rutto", "Influenssa", "Isorokko", "Malaria"],
+        "options": [
+          "Musta surma eli rutto",
+          "Influenssa",
+          "Isorokko",
+          "Malaria"
+        ],
         "correct": "Musta surma eli rutto",
         "imageUrl": "images/history/hist_6_15.svg",
         "imageAlt": "Keskiaikainen maalaus ruttotautia sairastavista",
@@ -139,7 +214,12 @@
       {
         "id": "hist_6_16",
         "question": "Minkä maan valtapiiriin ja kulttuuripiiriin Suomi liittyi keskiajalla ristiretkien ja ruotsalaisvallan myötä?",
-        "options": ["Ruotsin", "Saksan", "Tanskan", "Puolan"],
+        "options": [
+          "Ruotsin",
+          "Saksan",
+          "Tanskan",
+          "Puolan"
+        ],
         "correct": "Ruotsin",
         "imageUrl": "images/history/hist_6_16.svg",
         "imageAlt": "Turun linna",
@@ -148,7 +228,12 @@
       {
         "id": "hist_6_17",
         "question": "Mikä oli keskiajan Suomen merkittävin kaupunki ja hallinnollinen keskus?",
-        "options": ["Turku", "Helsinki", "Tampere", "Oulu"],
+        "options": [
+          "Turku",
+          "Helsinki",
+          "Tampere",
+          "Oulu"
+        ],
         "correct": "Turku",
         "imageUrl": "images/history/hist_6_17.svg",
         "imageAlt": "Turun tuomiokirkko",
@@ -157,7 +242,12 @@
       {
         "id": "hist_6_18",
         "question": "Mikä oli Hansaliitto?",
-        "options": ["Pohjois-Euroopan kaupunkien kauppaliitto", "Saksalaisten ritarien ritarikunta", "Ruotsin kuningaskunnan armeija", "Kirkon luostariliitto"],
+        "options": [
+          "Pohjois-Euroopan kaupunkien kauppaliitto",
+          "Saksalaisten ritarien ritarikunta",
+          "Ruotsin kuningaskunnan armeija",
+          "Kirkon luostariliitto"
+        ],
         "correct": "Pohjois-Euroopan kaupunkien kauppaliitto",
         "imageUrl": "images/history/hist_6_18.svg",
         "imageAlt": "Hansaliiton vaikutusalueen kartta",
@@ -166,7 +256,12 @@
       {
         "id": "hist_6_19",
         "question": "Kuka keksi 1400-luvulla irtokirjakkeita käyttävän painokoneen, joka mullisti tiedon leviämisen?",
-        "options": ["Johannes Gutenberg", "Martti Luther", "Leonardo da Vinci", "Kristoffer Kolumbus"],
+        "options": [
+          "Johannes Gutenberg",
+          "Martti Luther",
+          "Leonardo da Vinci",
+          "Kristoffer Kolumbus"
+        ],
         "correct": "Johannes Gutenberg",
         "imageUrl": "images/history/hist_6_19.svg",
         "imageAlt": "Gutenbergin painokone",
@@ -175,16 +270,156 @@
       {
         "id": "hist_6_20",
         "question": "Mitä kulttuurista heräämistä ja antiikin ihannointia kuvaavaa ajanjaksoa kutsutaan, joka seurasi keskiaikaa?",
-        "options": ["Renessanssi", "Barokki", "Valistus", "Teollinen vallankumous"],
+        "options": [
+          "Renessanssi",
+          "Barokki",
+          "Valistus",
+          "Teollinen vallankumous"
+        ],
         "correct": "Renessanssi",
         "imageUrl": "images/history/hist_6_20.svg",
         "imageAlt": "Leonardo da Vincin Mona Lisa",
         "explanation": "Renessanssi alkoi Italiassa 1300-luvulla ja toi mukanaan uudenlaisen kiinnostuksen taiteeseen, tieteeseen ja ihmisen omiin kykyihin."
       },
       {
+        "id": "hist_6_21",
+        "question": "Kuka purjehti vuonna 1492 Espanjan kuninkaallisen parin tukemana Atlantin yli Amerikkaan?",
+        "options": [
+          "Kristoffer Kolumbus",
+          "Vasco da Gama",
+          "Leif Eriksson",
+          "James Cook"
+        ],
+        "correct": "Kristoffer Kolumbus",
+        "imageUrl": "images/history/hist_6_21.svg",
+        "explanation": "Kolumbus luuli päässeensä Intiaan, minkä vuoksi Amerikan alkuperäisasukkaita alettiin kutsua intiaaneiksi."
+      },
+      {
+        "id": "hist_6_22",
+        "question": "Kuka portugalilainen löytöretkeilijä löysi meritien Eurooppasta Intiaan Afrikan eteläkärjen ympäri vuonna 1498?",
+        "options": [
+          "Vasco da Gama",
+          "Kristoffer Kolumbus",
+          "Marco Polo",
+          "Ferdinand Magellan"
+        ],
+        "correct": "Vasco da Gama",
+        "imageUrl": "images/history/hist_6_22.svg",
+        "explanation": "Meritie Intiaan toi mausteet Eurooppaan ilman välikäsiä. Portugalista tuli rikas kauppamahti."
+      },
+      {
+        "id": "hist_6_23",
+        "question": "Kenen johtama retkikunta purjehti ensimmäisenä maapallon ympäri vuosina 1519–1522?",
+        "options": [
+          "Ferdinand Magellanin",
+          "Kristoffer Kolumbuksen",
+          "Vasco da Gaman",
+          "Leif Erikssonin"
+        ],
+        "correct": "Ferdinand Magellanin",
+        "imageUrl": "images/history/hist_6_23.svg",
+        "explanation": "Magellan itse kuoli matkalla Filippiineillä, mutta osa miehistöstä palasi Espanjaan. Matka todisti, että Maa on pallo."
+      },
+      {
+        "id": "hist_6_24",
+        "question": "Kuka saksalainen munkki arvosteli katolista kirkkoa 95 teesillään vuonna 1517?",
+        "options": [
+          "Martti Luther",
+          "Mikael Agricola",
+          "Johannes Gutenberg",
+          "Leonardo da Vinci"
+        ],
+        "correct": "Martti Luther",
+        "imageUrl": "images/history/hist_6_24.svg",
+        "explanation": "Luther vastusti erityisesti anekauppaa eli syntien anteeksiannon myymistä. Hänen mukaansa ihminen pelastuu uskon kautta."
+      },
+      {
+        "id": "hist_6_25",
+        "question": "Mitä Martti Lutherin aloittamaa kirkon uudistusliikettä kutsutaan?",
+        "options": [
+          "Uskonpuhdistukseksi",
+          "Renessanssiksi",
+          "Valistukseksi",
+          "Ristiretkeksi"
+        ],
+        "correct": "Uskonpuhdistukseksi",
+        "imageUrl": "images/history/hist_6_24.svg",
+        "explanation": "Uskonpuhdistus jakoi läntisen kristikunnan katolisiin ja protestanttisiin maihin. Suomesta tuli luterilainen Ruotsin mukana."
+      },
+      {
+        "id": "hist_6_26",
+        "question": "Ketä kutsutaan suomen kirjakielen isäksi, koska hän kirjoitti ensimmäisen suomenkielisen aapisen?",
+        "options": [
+          "Mikael Agricola",
+          "Elias Lönnrot",
+          "J. V. Snellman",
+          "Aleksis Kivi"
+        ],
+        "correct": "Mikael Agricola",
+        "imageUrl": "images/history/hist_6_26.svg",
+        "explanation": "Agricolan aapinen ilmestyi noin vuonna 1543 ja Uuden testamentin suomennos 1548. Liputuspäivä 9.4. on Agricolan ja suomen kielen päivä."
+      },
+      {
+        "id": "hist_6_27",
+        "question": "Kuka Ruotsin kuningas toteutti uskonpuhdistuksen ja perusti Helsingin vuonna 1550?",
+        "options": [
+          "Kustaa Vaasa",
+          "Kustaa II Aadolf",
+          "Kaarle XII",
+          "Aleksanteri I"
+        ],
+        "correct": "Kustaa Vaasa",
+        "imageUrl": "images/history/hist_6_27.svg",
+        "explanation": "Kustaa Vaasa halusi Helsingistä kilpailijan Tallinnalle Itämeren kaupassa. Uskonpuhdistuksessa kirkon omaisuus siirtyi kruunulle."
+      },
+      {
+        "id": "hist_6_28",
+        "question": "Millä nimellä tunnettiin kolmikymmenvuotisessa sodassa taistelleet suomalaiset ratsumiehet?",
+        "options": [
+          "Hakkapeliitat",
+          "Jääkärit",
+          "Viikingit",
+          "Ritarit"
+        ],
+        "correct": "Hakkapeliitat",
+        "imageUrl": "images/history/hist_6_28.svg",
+        "explanation": "Nimi tulee heidän taisteluhuudostaan \"hakkaa päälle\". Kolmikymmenvuotinen sota käytiin vuosina 1618–1648, ja sen jälkeen Ruotsi oli suurvalta."
+      },
+      {
+        "id": "hist_6_29",
+        "question": "Mitä Venäjän miehitystä Suomessa suuren Pohjan sodan aikana vuosina 1713–1721 kutsutaan?",
+        "options": [
+          "Isovihaksi",
+          "Pikkuvihaksi",
+          "Sortokaudeksi",
+          "Nälkävuosiksi"
+        ],
+        "correct": "Isovihaksi",
+        "imageUrl": "images/history/hist_6_29.svg",
+        "explanation": "Isovihan aikana monia suomalaisia surmattiin tai vietiin orjiksi. Miehitys päättyi Uudenkaupungin rauhaan 1721."
+      },
+      {
+        "id": "hist_6_30",
+        "question": "Mikä Suomen ensimmäinen yliopisto perustettiin vuonna 1640?",
+        "options": [
+          "Turun akatemia",
+          "Helsingin yliopisto",
+          "Oulun yliopisto",
+          "Uppsalan yliopisto"
+        ],
+        "correct": "Turun akatemia",
+        "imageUrl": "images/history/hist_6_30.svg",
+        "explanation": "Turun akatemia perustettiin kenraalikuvernööri Pietari Brahen aikana. Turun palon jälkeen se siirrettiin Helsinkiin ja on nykyään Helsingin yliopisto."
+      },
+      {
         "id": "hist_6_31",
         "question": "Mikä sotilaallinen konflikti johti siihen, että Suomi liitettiin osaksi Venäjää autonomisena alueena vuonna 1809?",
-        "options": ["Suomen sota", "Ensimmäinen maailmansota", "Suuri Pohjan sota", "Kolmikymmenvuotinen sota"],
+        "options": [
+          "Suomen sota",
+          "Ensimmäinen maailmansota",
+          "Suuri Pohjan sota",
+          "Kolmikymmenvuotinen sota"
+        ],
         "correct": "Suomen sota",
         "imageUrl": "images/history/hist_6_31.svg",
         "imageAlt": "Porvoon valtiopäivät 1809",
@@ -193,7 +428,12 @@
       {
         "id": "hist_6_32",
         "question": "Missä kaupungissa järjestettiin maamapäivät vuonna 1809, joissa keisari Aleksanteri I vahvisti Suomen hallintomuodon ja oikeudet?",
-        "options": ["Porvoo", "Helsinki", "Turku", "Vaasa"],
+        "options": [
+          "Porvoo",
+          "Helsinki",
+          "Turku",
+          "Vaasa"
+        ],
         "correct": "Porvoo",
         "imageUrl": "images/history/hist_6_32.svg",
         "imageAlt": "Porvoon tuomiokirkko",
@@ -202,7 +442,12 @@
       {
         "id": "hist_6_33",
         "question": "Kuka 1800-luvun keskeinen suomalainen vaikuttaja patisti suomalaisia kehittämään omaa kansallista sivistystään ja talouttaan?",
-        "options": ["J. V. Snellman", "Elias Lönnrot", "Zacharias Topelius", "J. L. Runeberg"],
+        "options": [
+          "J. V. Snellman",
+          "Elias Lönnrot",
+          "Zacharias Topelius",
+          "J. L. Runeberg"
+        ],
         "correct": "J. V. Snellman",
         "imageUrl": "images/history/hist_6_33.svg",
         "imageAlt": "J. V. Snellman",
@@ -211,7 +456,12 @@
       {
         "id": "hist_6_34",
         "question": "Kuka kiersi kansan keskuudessa keräämässä vanhoja runoja, joista hän rakensi kansalliseepoksen?",
-        "options": ["Elias Lönnrot", "Mikael Agricola", "Aleksis Kivi", "Minna Canth"],
+        "options": [
+          "Elias Lönnrot",
+          "Mikael Agricola",
+          "Aleksis Kivi",
+          "Minna Canth"
+        ],
         "correct": "Elias Lönnrot",
         "imageUrl": "images/history/hist_6_34.svg",
         "imageAlt": "Elias Lönnrot",
@@ -220,7 +470,12 @@
       {
         "id": "hist_6_35",
         "question": "Mikä on se Elias Lönnrotin kokoama teos, jolla oli valtava merkitys suomalaisen identiteetin rakentumiselle?",
-        "options": ["Kalevala", "Seitsemän veljestä", "Maamme-laulu", "Vänrikki Stoolin tarinat"],
+        "options": [
+          "Kalevala",
+          "Seitsemän veljestä",
+          "Maamme-laulu",
+          "Vänrikki Stoolin tarinat"
+        ],
         "correct": "Kalevala",
         "imageUrl": "images/history/hist_6_35.svg",
         "imageAlt": "Kalevalan kansisivu",
@@ -229,7 +484,12 @@
       {
         "id": "hist_6_36",
         "question": "Kuka kirjoitti laulun 'Maamme' sanat sekä isänmaallisen runokokoelman Vänrikki Stoolin tarinat?",
-        "options": ["Johan Ludvig Runeberg", "Aleksis Kivi", "Eino Leino", "Zacharias Topelius"],
+        "options": [
+          "Johan Ludvig Runeberg",
+          "Aleksis Kivi",
+          "Eino Leino",
+          "Zacharias Topelius"
+        ],
         "correct": "Johan Ludvig Runeberg",
         "imageUrl": "images/history/hist_6_36.svg",
         "imageAlt": "Johan Ludvig Runeberg",
@@ -238,7 +498,12 @@
       {
         "id": "hist_6_37",
         "question": "Kuka kirjoitti suomenkielisen kaunokirjallisuuden mestariteoksen 'Seitsemän veljestä'?",
-        "options": ["Aleksis Kivi", "Minna Canth", "J. V. Snellman", "Maria Jotuni"],
+        "options": [
+          "Aleksis Kivi",
+          "Minna Canth",
+          "J. V. Snellman",
+          "Maria Jotuni"
+        ],
         "correct": "Aleksis Kivi",
         "imageUrl": "images/history/hist_6_37.svg",
         "imageAlt": "Aleksis Kiven patsas",
@@ -247,7 +512,12 @@
       {
         "id": "hist_6_38",
         "question": "Kuka suomalainen kirjailija ja yhteiskunnallinen keskustelija puolusti näytelmissään naisten oikeuksia ja heikommassa asemassa olevia?",
-        "options": ["Minna Canth", "Maria Jotuni", "Hella Wuolijoki", "Maila Talvio"],
+        "options": [
+          "Minna Canth",
+          "Maria Jotuni",
+          "Hella Wuolijoki",
+          "Maila Talvio"
+        ],
         "correct": "Minna Canth",
         "imageUrl": "images/history/hist_6_38.svg",
         "imageAlt": "Minna Canth",
@@ -256,7 +526,12 @@
       {
         "id": "hist_6_39",
         "question": "Mitä tarkoitetaan imperialismilla 1800-luvun lopun poliittisessa historiassa?",
-        "options": ["Eurooppalaisten maiden siirtomaiden valloitusta ja laajentumista Afrikkaan ja Aasiaan", "Pienten valtioiden liittoutumista yhteen", "Maailmanlaajuista rauhanliikettä", "Teollisuuskoneiden vientiä avaruuteen"],
+        "options": [
+          "Eurooppalaisten maiden siirtomaiden valloitusta ja laajentumista Afrikkaan ja Aasiaan",
+          "Pienten valtioiden liittoutumista yhteen",
+          "Maailmanlaajuista rauhanliikettä",
+          "Teollisuuskoneiden vientiä avaruuteen"
+        ],
         "correct": "Eurooppalaisten maiden siirtomaiden valloitusta ja laajentumista Afrikkaan ja Aasiaan",
         "imageUrl": "images/history/hist_6_39.svg",
         "imageAlt": "Afrikan kartta siirtomaakaudella",
@@ -265,16 +540,156 @@
       {
         "id": "hist_6_40",
         "question": "Mikä rauhansopimus solmittiin syksyllä 1809, mikä vahvisti Suomen siirtymisen osaksi Venäjää?",
-        "options": ["Haminan rauha", "Uudenkaupungin rauha", "Turun rauha", "Pähkinäsaaren rauha"],
+        "options": [
+          "Haminan rauha",
+          "Uudenkaupungin rauha",
+          "Turun rauha",
+          "Pähkinäsaaren rauha"
+        ],
         "correct": "Haminan rauha",
         "imageUrl": "images/history/hist_6_40.svg",
         "imageAlt": "Haminan rauha",
         "explanation": "Haminan rauhassa Ruotsi virallisesti luopui Suomesta ja alue liitettiin Venäjän keisarikuntaan."
       },
       {
+        "id": "hist_6_41",
+        "question": "Mikä merilinnoitus alettiin rakentaa Helsingin edustalle vuonna 1748 Ruotsin itärajan suojaksi?",
+        "options": [
+          "Viapori eli Suomenlinna",
+          "Olavinlinna",
+          "Kastelholma",
+          "Bastilji"
+        ],
+        "correct": "Viapori eli Suomenlinna",
+        "imageUrl": "images/history/hist_6_41.svg",
+        "explanation": "Viaporia rakennettiin Augustin Ehrensvärdin johdolla. Nykyään Suomenlinna kuuluu Unescon maailmanperintökohteisiin."
+      },
+      {
+        "id": "hist_6_42",
+        "question": "Minkä Suomen kivikauden kulttuurin nimi tulee saviastioiden kuviosta, joka painettiin astiaan kampaa muistuttavalla välineellä?",
+        "options": [
+          "Kampakeraaminen kulttuuri",
+          "Nuorakeraaminen kulttuuri",
+          "Pronssikulttuuri",
+          "Viikinkikulttuuri"
+        ],
+        "correct": "Kampakeraaminen kulttuuri",
+        "imageUrl": "images/history/hist_6_42.svg",
+        "explanation": "Kampakeraamisen kulttuurin ihmiset elivät Suomessa noin 4000 vuotta eaa. Heidän saviastioitaan löytyy yhä muinaisten asuinpaikkojen kaivauksista."
+      },
+      {
+        "id": "hist_6_43",
+        "question": "Mikä oli muinaisen Egyptin kuvamerkeistä koostuva kirjoitusjärjestelmä?",
+        "options": [
+          "Hieroglyfit",
+          "Nuolenpääkirjoitus",
+          "Riimut",
+          "Latinalaiset aakkoset"
+        ],
+        "correct": "Hieroglyfit",
+        "imageUrl": "images/history/hist_6_43.svg",
+        "explanation": "Hieroglyfejä kirjoitettiin temppelien seiniin ja papyrukselle. Ne opittiin lukemaan uudelleen vasta 1820-luvulla Rosettan kiven avulla."
+      },
+      {
+        "id": "hist_6_44",
+        "question": "Mikä kirjoitusjärjestelmä kehitettiin Mesopotamiassa painamalla merkkejä pehmeisiin savitauluihin?",
+        "options": [
+          "Nuolenpääkirjoitus",
+          "Hieroglyfit",
+          "Kiinalaiset kirjoitusmerkit",
+          "Riimut"
+        ],
+        "correct": "Nuolenpääkirjoitus",
+        "imageUrl": "images/history/hist_6_44.svg",
+        "explanation": "Sumerilaiset kehittivät nuolenpääkirjoituksen noin 3200 eaa. Aluksi sillä kirjattiin muistiin esimerkiksi viljavarastoja ja kauppaa."
+      },
+      {
+        "id": "hist_6_45",
+        "question": "Kenen uskottiin olevan antiikin kreikkalaisten jumalten kuningas, joka asui Olymposvuorella?",
+        "options": [
+          "Zeus",
+          "Jupiter",
+          "Odin",
+          "Ra"
+        ],
+        "correct": "Zeus",
+        "imageUrl": "images/history/hist_6_45.svg",
+        "explanation": "Zeus hallitsi taivasta ja salamoita. Roomalaisilla vastaava jumala oli Jupiter, ja olympialaiset järjestettiin Zeuksen kunniaksi."
+      },
+      {
+        "id": "hist_6_46",
+        "question": "Kuka oli Rooman ensimmäinen keisari?",
+        "options": [
+          "Augustus",
+          "Julius Caesar",
+          "Nero",
+          "Konstantinus Suuri"
+        ],
+        "correct": "Augustus",
+        "imageUrl": "images/history/hist_6_46.svg",
+        "explanation": "Augustus nousi valtaan vuonna 27 eaa. Hänen isoenonsa Julius Caesar oli mahtava diktaattori, mutta ei keisari."
+      },
+      {
+        "id": "hist_6_47",
+        "question": "Mikä uskonto levisi Rooman valtakunnassa vainoista huolimatta ja tuli lopulta sen valtionuskonnoksi?",
+        "options": [
+          "Kristinusko",
+          "Buddhalaisuus",
+          "Islam",
+          "Muinaisnorjalainen usko"
+        ],
+        "correct": "Kristinusko",
+        "imageUrl": "images/history/hist_6_47.svg",
+        "explanation": "Kristittyjä vainottiin aluksi, mutta vuonna 380 kristinuskosta tuli Rooman valtionuskonto. Varhaiset kristityt käyttivät tunnuksenaan kalaa."
+      },
+      {
+        "id": "hist_6_48",
+        "question": "Mistä viikingit olivat pääosin kotoisin?",
+        "options": [
+          "Skandinaviasta",
+          "Italiasta",
+          "Pohjois-Afrikasta",
+          "Espanjasta"
+        ],
+        "correct": "Skandinaviasta",
+        "imageUrl": "images/history/hist_6_middle_03.svg",
+        "explanation": "Viikingit tulivat nykyisen Norjan, Ruotsin ja Tanskan alueilta. He olivat ryöstöretkeilijöitä mutta myös kauppiaita ja uudisasukkaita."
+      },
+      {
+        "id": "hist_6_49",
+        "question": "Mitä Pyhälle maalle 1000–1200-luvuilla tehtyjä sotaretkiä kutsutaan?",
+        "options": [
+          "Ristiretkiksi",
+          "Löytöretkiksi",
+          "Viikinkiretkiksi",
+          "Pyhiinvaellusmatkoiksi"
+        ],
+        "correct": "Ristiretkiksi",
+        "imageUrl": "images/history/hist_6_49.svg",
+        "explanation": "Ristiretkien tavoitteena oli vallata Jerusalem ja Pyhä maa kristityille. Retket lisäsivät myös kauppaa ja kulttuurien kohtaamisia."
+      },
+      {
+        "id": "hist_6_50",
+        "question": "Mikä keskiaikainen linna perustettiin vuonna 1475 saarelle nykyisen Savonlinnan kohdalle?",
+        "options": [
+          "Olavinlinna",
+          "Turun linna",
+          "Hämeen linna",
+          "Raaseporin linna"
+        ],
+        "correct": "Olavinlinna",
+        "imageUrl": "images/history/hist_6_50.svg",
+        "explanation": "Olavinlinna rakennettiin puolustamaan Ruotsin itärajaa. Nykyään linnassa järjestetään kuuluisat oopperajuhlat."
+      },
+      {
         "id": "hist_6_antiquity_01",
         "question": "Mikä merkittävä keksintö tehtiin muinaisessa Mesopotamiassa noin 3500 vuotta ennen ajanlaskun alkua, mikä helpotti tavaroiden kuljetusta ja vaunujen rakentamista?",
-        "options": ["Pyörä", "Höyrykone", "Kompassi", "Paperi"],
+        "options": [
+          "Pyörä",
+          "Höyrykone",
+          "Kompassi",
+          "Paperi"
+        ],
         "correct": "Pyörä",
         "imageUrl": "images/history/hist_6_antiquity_01.svg",
         "imageAlt": "Muinainen sotavaunu ja pyörä",
@@ -283,7 +698,12 @@
       {
         "id": "hist_6_antiquity_02",
         "question": "Mitkä valtavat kivirakennelmat rakennettiin muinaiseen Egyptiin faaraoiden haudoiksi ja monumenteiksi?",
-        "options": ["Pyramidit", "Colosseum", "Parthenon", "Akropolis"],
+        "options": [
+          "Pyramidit",
+          "Colosseum",
+          "Parthenon",
+          "Akropolis"
+        ],
         "correct": "Pyramidit",
         "imageUrl": "images/history/hist_6_antiquity_02.svg",
         "imageAlt": "Gizan pyramidit Egyptissä",
@@ -292,7 +712,12 @@
       {
         "id": "hist_6_antiquity_03",
         "question": "Missä antiikin maassa järjestettiin ensimmäiset suuret urheilukilpailut jumalien kunniaksi vuonna 776 eaa.?",
-        "options": ["Kreikka", "Rooma", "Egypti", "Persia"],
+        "options": [
+          "Kreikka",
+          "Rooma",
+          "Egypti",
+          "Persia"
+        ],
         "correct": "Kreikka",
         "imageUrl": "images/history/hist_6_antiquity_03.svg",
         "imageAlt": "Olympian stadionin rauniot",
@@ -301,7 +726,12 @@
       {
         "id": "hist_6_antiquity_04",
         "question": "Mikä hallintomuoto kehitettiin antiikin Ateenassa, jossa kansalaiset saivat itse osallistua yhteisiin päätöksiin äänestämällä?",
-        "options": ["Demokratia", "Yksinvalta", "Feodalismi", "Sotilasdiktatuuri"],
+        "options": [
+          "Demokratia",
+          "Yksinvalta",
+          "Feodalismi",
+          "Sotilasdiktatuuri"
+        ],
         "correct": "Demokratia",
         "imageUrl": "images/history/hist_6_07.svg",
         "imageAlt": "Ateenan Akropolis",
@@ -310,7 +740,12 @@
       {
         "id": "hist_6_antiquity_05",
         "question": "Mihin tarkoitukseen roomalaiset rakensivat valtavia akvedukteja eli vesijohtoja ympäri valtakuntaansa?",
-        "options": ["Puhtaan veden kuljettamiseen kaupunkeihin kaukaisista lähteistä", "Sota-aseiksi vihollisia vastaan", "Teatteriesitysten ja näytelmien pitämiseen", "Viljan turvalliseen varastointiin"],
+        "options": [
+          "Puhtaan veden kuljettamiseen kaupunkeihin kaukaisista lähteistä",
+          "Sota-aseiksi vihollisia vastaan",
+          "Teatteriesitysten ja näytelmien pitämiseen",
+          "Viljan turvalliseen varastointiin"
+        ],
         "correct": "Puhtaan veden kuljettamiseen kaupunkeihin kaukaisista lähteistä",
         "imageUrl": "images/history/hist_6_antiquity_05.svg",
         "imageAlt": "Pont du Gard -akvedukti Ranskassa",
@@ -319,7 +754,12 @@
       {
         "id": "hist_6_antiquity_06",
         "question": "Mikä kuuluisa roomalainen kaupunki hautautui kokonaan tulivuori Vesuviuksen purkaustuhkan alle vuonna 79 jaa.?",
-        "options": ["Pompeii", "Rooma", "Ateena", "Karthago"],
+        "options": [
+          "Pompeii",
+          "Rooma",
+          "Ateena",
+          "Karthago"
+        ],
         "correct": "Pompeii",
         "imageUrl": "images/history/hist_6_antiquity_06.svg",
         "imageAlt": "Pompeijin rauniot",
@@ -328,7 +768,12 @@
       {
         "id": "hist_6_antiquity_07",
         "question": "Mitkä rakennusaineet yhdistämällä roomalaiset loivat erittäin kestävää betonia, jonka ansiosta monet rakennukset ovat säilyneet tähän päivään asti?",
-        "options": ["Tulivuoren tuhka, kalkki ja kivet", "Puu, savi ja heinä", "Pelkkä sula rauta ja kupari", "Lasi ja muovi"],
+        "options": [
+          "Tulivuoren tuhka, kalkki ja kivet",
+          "Puu, savi ja heinä",
+          "Pelkkä sula rauta ja kupari",
+          "Lasi ja muovi"
+        ],
         "correct": "Tulivuoren tuhka, kalkki ja kivet",
         "imageUrl": "images/history/hist_6_antiquity_07.svg",
         "imageAlt": "Colosseum Roomassa",
@@ -337,7 +782,12 @@
       {
         "id": "hist_6_antiquity_08",
         "question": "Mikä oli antiikin ajan suurin ja tunnetuin tiedon keskus, jossa sijaitsi kuuluisa suuri kirjasto?",
-        "options": ["Aleksandria", "Babylon", "Sparta", "Troija"],
+        "options": [
+          "Aleksandria",
+          "Babylon",
+          "Sparta",
+          "Troija"
+        ],
         "correct": "Aleksandria",
         "imageUrl": "images/history/hist_6_antiquity_08.svg",
         "imageAlt": "Moderni Aleksandrian kirjasto Egyptissä",
@@ -346,7 +796,12 @@
       {
         "id": "hist_6_middle_01",
         "question": "Kuka oli keskiaikainen linnoissa asunut ritariluokan sotilas, joka noudatti tarkkoja kunnia- ja käytössääntöjä?",
-        "options": ["Ritari", "Talonpoika", "Munkki", "Porvari"],
+        "options": [
+          "Ritari",
+          "Talonpoika",
+          "Munkki",
+          "Porvari"
+        ],
         "correct": "Ritari",
         "imageUrl": "images/history/hist_6_middle_01.svg",
         "imageAlt": "Keskiaikaisia ritareita taistelussa",
@@ -355,7 +810,12 @@
       {
         "id": "hist_6_middle_02",
         "question": "Mikä keskiaikainen laitos toimi tieteen ja oppimisen keitaana, jossa munkit kopioivat kirjoja käsin?",
-        "options": ["Luostari", "Raatihuone", "Käsityöläisten kilta", "Markkinatori"],
+        "options": [
+          "Luostari",
+          "Raatihuone",
+          "Käsityöläisten kilta",
+          "Markkinatori"
+        ],
         "correct": "Luostari",
         "imageUrl": "images/history/hist_6_middle_02.svg",
         "imageAlt": "Keskiaikainen luostari Ranskassa",
@@ -364,7 +824,12 @@
       {
         "id": "hist_6_middle_03",
         "question": "Millä matalapohjaisilla puulaivoilla viikingit tekivät rohkeita tutkimus- ja purjehdusretkiä pitkin jokia ja meriä?",
-        "options": ["Sotapursilla (Drakkar / pitkälaiva)", "Höyrylaivoilla", "Sukellusveneillä", "Raskailla rahtialuksilla"],
+        "options": [
+          "Sotapursilla (Drakkar / pitkälaiva)",
+          "Höyrylaivoilla",
+          "Sukellusveneillä",
+          "Raskailla rahtialuksilla"
+        ],
         "correct": "Sotapursilla (Drakkar / pitkälaiva)",
         "imageUrl": "images/history/hist_6_middle_03.svg",
         "imageAlt": "Osebergin viikinkilaiva Oslossa",
@@ -373,7 +838,12 @@
       {
         "id": "hist_6_middle_04",
         "question": "Mitkä ammattilaisten yhteenliittymät valvoivat tuotteiden laatua ja kaupankäyntiä keskiajan kaupungeissa?",
-        "options": ["Killat", "Klaanit", "Säädyt", "Seurakunnat"],
+        "options": [
+          "Killat",
+          "Klaanit",
+          "Säädyt",
+          "Seurakunnat"
+        ],
         "correct": "Killat",
         "imageUrl": "images/history/hist_6_14.svg",
         "imageAlt": "Keskiaikaisia kiltojen taloja Brysselissä",
@@ -382,7 +852,12 @@
       {
         "id": "hist_6_middle_05",
         "question": "Mikä tärkeä mekaaninen laite alkoi yleistyä keskiajan lopulla kirkkojen ja kaupunkien torneissa ajan seuraamiseen?",
-        "options": ["Mekanisoitu kello", "Aurinkokello", "Digitaalinen näyttö", "Pienoisradiolaite"],
+        "options": [
+          "Mekanisoitu kello",
+          "Aurinkokello",
+          "Digitaalinen näyttö",
+          "Pienoisradiolaite"
+        ],
         "correct": "Mekanisoitu kello",
         "imageUrl": "images/history/hist_6_middle_05.svg",
         "imageAlt": "Prahan astronominen kello",
@@ -391,7 +866,12 @@
       {
         "id": "hist_6_middle_06",
         "question": "Mikä oli keskiajan loppupuolella suosittu kirkkoarkkitehtuurin tyyli, jolle olivat tyypillisiä suipot holvit ja isot lasimaalaukset?",
-        "options": ["Goottilainen tyyli", "Antiikin pylväsarkkitehtuuri", "Kivikauden pyörömuotoilu", "Moderni funktionalismi"],
+        "options": [
+          "Goottilainen tyyli",
+          "Antiikin pylväsarkkitehtuuri",
+          "Kivikauden pyörömuotoilu",
+          "Moderni funktionalismi"
+        ],
         "correct": "Goottilainen tyyli",
         "imageUrl": "images/history/hist_6_middle_06.svg",
         "imageAlt": "Notre-Damen katedraali Pariisissa",
@@ -400,7 +880,12 @@
       {
         "id": "hist_6_middle_07",
         "question": "Mikä oli Aasian ja Euroopan välinen kuuluisa kauppareitistö, jota pitkin kuljetettiin silkkii, mausteita ja uusia keksintöjä?",
-        "options": ["Silkkitie", "Kuninkaantie", "Meritie", "Pohjoinen napareitti"],
+        "options": [
+          "Silkkitie",
+          "Kuninkaantie",
+          "Meritie",
+          "Pohjoinen napareitti"
+        ],
         "correct": "Silkkitie",
         "imageUrl": "images/history/hist_6_middle_07.svg",
         "imageAlt": "Silkkitien kartta",
@@ -409,7 +894,12 @@
       {
         "id": "hist_6_middle_08",
         "question": "Mikä tuhoisa kulkutauti levisi Euroopassa 1300-luvun puolivälissä ja muutti rajusti yhteiskuntaa ja työvoiman määrää?",
-        "options": ["Rutto (Musta surma)", "Isorokko", "Influenssa", "Malaria"],
+        "options": [
+          "Rutto (Musta surma)",
+          "Isorokko",
+          "Influenssa",
+          "Malaria"
+        ],
         "correct": "Rutto (Musta surma)",
         "imageUrl": "images/history/hist_6_15.svg",
         "imageAlt": "Maalaus keskiajan ruttoajasta",
@@ -418,7 +908,12 @@
       {
         "id": "hist_6_ren_01",
         "question": "Kuka keksi irtokirjaimeen perustuvan kirjapainon 1400-luvulla, mikä teki kirjojen valmistuksesta nopeaa ja edullista?",
-        "options": ["Johannes Gutenberg", "Leonardo da Vinci", "Mikael Agricola", "Martti Luther"],
+        "options": [
+          "Johannes Gutenberg",
+          "Leonardo da Vinci",
+          "Mikael Agricola",
+          "Martti Luther"
+        ],
         "correct": "Johannes Gutenberg",
         "imageUrl": "images/history/hist_6_19.svg",
         "imageAlt": "Gutenbergin kirjapainomalli",
@@ -427,7 +922,12 @@
       {
         "id": "hist_6_ren_02",
         "question": "Kuka renessanssin nerokas monilahjakkuus maalasi Mona Lisan ja suunnitteli tarkkoja piirustuksia tulevaisuuden lentolaitteista?",
-        "options": ["Leonardo da Vinci", "Michelangelo", "Rafael", "Donatello"],
+        "options": [
+          "Leonardo da Vinci",
+          "Michelangelo",
+          "Rafael",
+          "Donatello"
+        ],
         "correct": "Leonardo da Vinci",
         "imageUrl": "images/history/hist_6_ren_02.svg",
         "imageAlt": "Mona Lisa",
@@ -436,7 +936,12 @@
       {
         "id": "hist_6_ren_03",
         "question": "Mikä tähtitieteellinen oivallus syntyi renessanssin aikana, kun osoitettiin Maan kiertävän Aurinkoa eikä päinvastoin?",
-        "options": ["Aurinkokeskeinen maailmankuva", "Maakeskeinen maailmankuva", "Avaruuden pysähtyminen", "Kuun kiertoradan lakkaaminen"],
+        "options": [
+          "Aurinkokeskeinen maailmankuva",
+          "Maakeskeinen maailmankuva",
+          "Avaruuden pysähtyminen",
+          "Kuun kiertoradan lakkaaminen"
+        ],
         "correct": "Aurinkokeskeinen maailmankuva",
         "imageUrl": "images/history/hist_6_ren_03.svg",
         "imageAlt": "Kopernikaaninen aurinkokeskeinen järjestelmä",
@@ -445,7 +950,12 @@
       {
         "id": "hist_6_ren_04",
         "question": "Mikä tärkeä merenkulun työkalu auttoi löytöretkeilijöitä pitämään kurssinsa avomerellä säästä riippumatta?",
-        "options": ["Kompassi", "Kaukoputki", "Sekstantti", "Lämpömittari"],
+        "options": [
+          "Kompassi",
+          "Kaukoputki",
+          "Sekstantti",
+          "Lämpömittari"
+        ],
         "correct": "Kompassi",
         "imageUrl": "images/history/hist_6_ren_04.svg",
         "imageAlt": "Magneettinen kompassi",
@@ -454,7 +964,12 @@
       {
         "id": "hist_6_ren_05",
         "question": "Kuka englantilainen renessanssiajan nero kirjoitti maailmankuulut näytelmät 'Romeo ja Julia' sekä 'Hamlet'?",
-        "options": ["William Shakespeare", "Charles Dickens", "Mark Twain", "Dante Alighieri"],
+        "options": [
+          "William Shakespeare",
+          "Charles Dickens",
+          "Mark Twain",
+          "Dante Alighieri"
+        ],
         "correct": "William Shakespeare",
         "imageUrl": "images/history/hist_6_ren_05.svg",
         "imageAlt": "William Shakespeare",
@@ -463,7 +978,12 @@
       {
         "id": "hist_6_ren_06",
         "question": "Mikä kulttuurin ja tieteen 'uudelleensyntymisen' aikakausi alkoi 1400-luvulla Italiasta ja levisi koko Eurooppaan?",
-        "options": ["Renessanssi", "Keskiaika", "Romantiikka", "Valistus"],
+        "options": [
+          "Renessanssi",
+          "Keskiaika",
+          "Romantiikka",
+          "Valistus"
+        ],
         "correct": "Renessanssi",
         "imageUrl": "images/history/hist_6_20.svg",
         "imageAlt": "Ateenan koulu -maalaus",
@@ -472,7 +992,12 @@
       {
         "id": "hist_6_ind_01",
         "question": "Mikä mullistava voimanlähde tehostui 1700-luvun lopulla ja käynnisti teollisen vallankumouksen?",
-        "options": ["Höyrykone", "Sähkömoottori", "Polttomoottori", "Tuuliturbiini"],
+        "options": [
+          "Höyrykone",
+          "Sähkömoottori",
+          "Polttomoottori",
+          "Tuuliturbiini"
+        ],
         "correct": "Höyrykone",
         "imageUrl": "images/history/hist_6_ind_01.svg",
         "imageAlt": "James Wattin höyrykone",
@@ -481,7 +1006,12 @@
       {
         "id": "hist_6_ind_02",
         "question": "Mikä nopea kulkuväline yhdisti kaupunkeja ja teollisuusalueita, mullistaen matkustamisen ja tavaroiden kuljetuksen maalla?",
-        "options": ["Höyryveturi ja rautatie", "Moottoriajoneuvo", "Maantiepyörä", "Purjelaiva"],
+        "options": [
+          "Höyryveturi ja rautatie",
+          "Moottoriajoneuvo",
+          "Maantiepyörä",
+          "Purjelaiva"
+        ],
         "correct": "Höyryveturi ja rautatie",
         "imageUrl": "images/history/hist_6_ind_02.svg",
         "imageAlt": "Varhainen höyryveturi",
@@ -490,7 +1020,12 @@
       {
         "id": "hist_6_ind_03",
         "question": "Mihin ihmiset alkoivat muuttaa sankoin joukoin maaseudulta teollisen vallankumouksen myötä?",
-        "options": ["Kaupunkeihin tehtaiden lähelle", "Erämaahan asumaan", "Kaukaisille saarille", "Maanalaisiin tunneleihin"],
+        "options": [
+          "Kaupunkeihin tehtaiden lähelle",
+          "Erämaahan asumaan",
+          "Kaukaisille saarille",
+          "Maanalaisiin tunneleihin"
+        ],
         "correct": "Kaupunkeihin tehtaiden lähelle",
         "imageUrl": "images/history/hist_6_ind_03.svg",
         "imageAlt": "Teollinen tehdas ja työläisiä",
@@ -499,7 +1034,12 @@
       {
         "id": "hist_6_ind_04",
         "question": "Kuka keksijä toi markkinoille käytännöllisen hehkulampun, joka toi sähkövalon koteihin ja teollisuuteen?",
-        "options": ["Thomas Edison", "Alexander Graham Bell", "Guglielmo Marconi", "Louis Daguerre"],
+        "options": [
+          "Thomas Edison",
+          "Alexander Graham Bell",
+          "Guglielmo Marconi",
+          "Louis Daguerre"
+        ],
         "correct": "Thomas Edison",
         "imageUrl": "images/history/hist_6_ind_04.svg",
         "imageAlt": "Thomas Edison",
@@ -508,7 +1048,12 @@
       {
         "id": "hist_6_ind_05",
         "question": "Mikä sähkömagneettinen keksintö mahdollisti nopeat pikaviestit pitkien matkojen päähän ennen puhelimen keksimistä?",
-        "options": ["Lennätin", "Radio", "Televisio", "Gramofoni"],
+        "options": [
+          "Lennätin",
+          "Radio",
+          "Televisio",
+          "Gramofoni"
+        ],
         "correct": "Lennätin",
         "imageUrl": "images/history/hist_6_ind_05.svg",
         "imageAlt": "Lennätinlaitteisto",
@@ -517,7 +1062,12 @@
       {
         "id": "hist_6_ind_06",
         "question": "Mikä varhainen valokuvauksen menetelmä kehitettiin 1800-luvulla todellisuuden tarkkaan ikuistamiseen?",
-        "options": ["Dagerrotyypia", "Maalaustaide", "Piirustuslevy", "Röntgenkuvaus"],
+        "options": [
+          "Dagerrotyypia",
+          "Maalaustaide",
+          "Piirustuslevy",
+          "Röntgenkuvaus"
+        ],
         "correct": "Dagerrotyypia",
         "imageUrl": "images/history/hist_6_ind_06.svg",
         "imageAlt": "Louis Daguerre ja varhainen kamera",
@@ -526,7 +1076,12 @@
       {
         "id": "hist_6_ind_07",
         "question": "Mikä lihasvoimalla liikutettava kahden pyörän kulkuväline keksittiin 1800-luvulla yleiseen liikkumiseen ja vapaa-aikaan?",
-        "options": ["Polkupyörä", "Potkulauta", "Moottoripyörä", "Purjelentokone"],
+        "options": [
+          "Polkupyörä",
+          "Potkulauta",
+          "Moottoripyörä",
+          "Purjelentokone"
+        ],
         "correct": "Polkupyörä",
         "imageUrl": "images/history/hist_6_ind_07.svg",
         "imageAlt": "Polkupyörän kehitys",
@@ -535,7 +1090,12 @@
       {
         "id": "hist_6_ind_08",
         "question": "Mikä kuumalla ilmalla toimiva ilmailun esimuoto keksittiin 1700-luvun lopulla, jolla päästiin ensi kerran nousemaan taivaalle?",
-        "options": ["Kuumailmapallo", "Reaktiolentokone", "Avaruussukkula", "Helikopteri"],
+        "options": [
+          "Kuumailmapallo",
+          "Reaktiolentokone",
+          "Avaruussukkula",
+          "Helikopteri"
+        ],
         "correct": "Kuumailmapallo",
         "imageUrl": "images/history/hist_6_ind_08.svg",
         "imageAlt": "Montgolfierin kuumailmapallo 1783",
@@ -1083,6 +1643,214 @@
         "correct": "6. joulukuuta 1917",
         "imageUrl": "images/history/hist_7_41.svg",
         "explanation": "Itsenäisyysjulistuksen hyväksymispäivää juhlitaan Suomen itsenäisyyspäivänä. Neuvosto-Venäjä tunnusti itsenäisyyden 31.12.1917."
+      },
+      {
+        "id": "hist_7_42",
+        "question": "Mikä ranskalainen kuningas tunnettiin Aurinkokuninkaana ja rakennutti Versailles’n loistolinnan?",
+        "options": [
+          "Ludvig XIV",
+          "Ludvig XVI",
+          "Napoleon Bonaparte",
+          "Kaarle Suuri"
+        ],
+        "correct": "Ludvig XIV",
+        "imageUrl": "images/history/hist_7_42.svg",
+        "explanation": "Ludvig XIV hallitsi yli 70 vuotta (1643–1715). Versailles’n palatsi oli hänen valtansa ja Ranskan loiston näyteikkuna."
+      },
+      {
+        "id": "hist_7_43",
+        "question": "Mitä hallitsijan rajatonta valtaa, joka ei ollut sidottu kansan tahtoon, kutsuttiin 1600–1700-luvuilla?",
+        "options": [
+          "Yksinvallaksi eli absolutismiksi",
+          "Demokratiaksi",
+          "Vallan kolmijaoksi",
+          "Parlamentarismiksi"
+        ],
+        "correct": "Yksinvallaksi eli absolutismiksi",
+        "imageUrl": "images/history/hist_7_43.svg",
+        "explanation": "Yksinvaltias sääti lait, keräsi verot ja johti armeijaa. Hallitsijan uskottiin saaneen valtansa Jumalalta."
+      },
+      {
+        "id": "hist_7_44",
+        "question": "Kuka Venäjän tsaari perusti Pietarin kaupungin vuonna 1703 ja uudisti Venäjää länsimaiseen suuntaan?",
+        "options": [
+          "Pietari Suuri",
+          "Nikolai II",
+          "Aleksanteri I",
+          "Iivana Julma"
+        ],
+        "correct": "Pietari Suuri",
+        "imageUrl": "images/history/hist_7_44.svg",
+        "explanation": "Pietari Suuri voitti Ruotsin suuressa Pohjan sodassa. Pietarista tuli Venäjän uusi pääkaupunki ja \"ikkuna Eurooppaan\"."
+      },
+      {
+        "id": "hist_7_45",
+        "question": "Mikä Ranskan vallankumouksen aikana vuonna 1789 hyväksytty asiakirja julisti ihmisten syntyvän vapaina ja tasa-arvoisina?",
+        "options": [
+          "Ihmis- ja kansalaisoikeuksien julistus",
+          "Helmikuun manifesti",
+          "Kommunistinen manifesti",
+          "Magna Carta"
+        ],
+        "correct": "Ihmis- ja kansalaisoikeuksien julistus",
+        "imageUrl": "images/history/hist_7_45.svg",
+        "explanation": "Julistus perustui valistuksen ajatuksiin. Se vaikutti myöhemmin YK:n ihmisoikeuksien julistukseen vuonna 1948."
+      },
+      {
+        "id": "hist_7_46",
+        "question": "Kuka sai vuonna 1876 patentin puhelimelle?",
+        "options": [
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "James Watt",
+          "Henry Ford"
+        ],
+        "correct": "Alexander Graham Bell",
+        "imageUrl": "images/history/hist_7_46.svg",
+        "explanation": "Puhelin mullisti viestinnän, koska ääni kulki nyt sähköisesti johtoja pitkin. Suomeen ensimmäiset puhelimet tulivat jo 1877."
+      },
+      {
+        "id": "hist_7_47",
+        "question": "Kuka amerikkalainen tehtailija aloitti autojen liukuhihnatuotannon vuonna 1913?",
+        "options": [
+          "Henry Ford",
+          "Karl Benz",
+          "Alexander Graham Bell",
+          "Wilbur Wright"
+        ],
+        "correct": "Henry Ford",
+        "imageUrl": "images/history/hist_7_47.svg",
+        "explanation": "Liukuhihna teki Ford T-mallista niin edullisen, että tavallisillakin perheillä oli varaa autoon."
+      },
+      {
+        "id": "hist_7_48",
+        "question": "Ketkä tekivät ensimmäisen moottorikäyttöisen lentokoneen ohjatun lennon vuonna 1903?",
+        "options": [
+          "Wrightin veljekset",
+          "Montgolfierin veljekset",
+          "Grimmin veljekset",
+          "Lumièren veljekset"
+        ],
+        "correct": "Wrightin veljekset",
+        "imageUrl": "images/history/hist_7_48.svg",
+        "explanation": "Orville ja Wilbur Wrightin ensimmäinen lento Kitty Hawkissa kesti vain 12 sekuntia. Montgolfierin veljekset puolestaan lennättivät kuumailmapalloja."
+      },
+      {
+        "id": "hist_7_49",
+        "question": "Mikä kaupunki määrättiin Suomen pääkaupungiksi vuonna 1812 Turun sijaan?",
+        "options": [
+          "Helsinki",
+          "Tampere",
+          "Viipuri",
+          "Porvoo"
+        ],
+        "correct": "Helsinki",
+        "imageUrl": "images/history/hist_7_49.svg",
+        "explanation": "Keisari Aleksanteri I halusi pääkaupungin lähemmäs Pietaria ja kauemmas Ruotsista. Helsingin keskusta rakennettiin uudelleen empiretyyliin."
+      },
+      {
+        "id": "hist_7_50",
+        "question": "Mikä suuronnettomuus tuhosi suurimman osan Turusta syksyllä 1827?",
+        "options": [
+          "Turun palo",
+          "Maanjäristys",
+          "Tulva",
+          "Isoviha"
+        ],
+        "correct": "Turun palo",
+        "imageUrl": "images/history/hist_6_29.svg",
+        "explanation": "Palon jälkeen myös yliopisto siirrettiin Turusta Helsinkiin vuonna 1828."
+      },
+      {
+        "id": "hist_7_51",
+        "question": "Mikä vuonna 1856 avattu kanava yhdisti Saimaan järvialueen Suomenlahteen?",
+        "options": [
+          "Saimaan kanava",
+          "Suezin kanava",
+          "Panaman kanava",
+          "Keiteleen kanava"
+        ],
+        "correct": "Saimaan kanava",
+        "imageUrl": "images/history/hist_7_51.svg",
+        "explanation": "Saimaan kanava helpotti puutavaran ja muiden tuotteiden kuljettamista Itä-Suomesta maailmalle Viipurin kautta."
+      },
+      {
+        "id": "hist_7_52",
+        "question": "Kuka sävelsi Maamme-laulun, joka esitettiin ensimmäisen kerran ylioppilaiden kevätjuhlassa vuonna 1848?",
+        "options": [
+          "Fredrik Pacius",
+          "Jean Sibelius",
+          "Johan Ludvig Runeberg",
+          "Elias Lönnrot"
+        ],
+        "correct": "Fredrik Pacius",
+        "imageUrl": "images/history/hist_7_52.svg",
+        "explanation": "Maammen sanat kirjoitti J. L. Runeberg ja sävellyksen Fredrik Pacius. Siitä tuli vähitellen Suomen kansallislaulu."
+      },
+      {
+        "id": "hist_7_53",
+        "question": "Kuka oli Venäjän viimeinen keisari, jonka aikana Suomessa elettiin sortokausia ja joka luopui vallasta vuonna 1917?",
+        "options": [
+          "Nikolai II",
+          "Aleksanteri II",
+          "Pietari Suuri",
+          "Vladimir Lenin"
+        ],
+        "correct": "Nikolai II",
+        "imageUrl": "images/history/hist_7_53.svg",
+        "explanation": "Nikolai II luopui vallasta maaliskuun vallankumouksessa 1917. Hänen aikanaan Suomen autonomiaa pyrittiin kaventamaan venäläistämisellä."
+      },
+      {
+        "id": "hist_7_54",
+        "question": "Kenet Eugen Schauman ampui Helsingissä vuonna 1904?",
+        "options": [
+          "Kenraalikuvernööri Nikolai Bobrikovin",
+          "Keisari Nikolai II:n",
+          "J. V. Snellmanin",
+          "Keisari Aleksanteri II:n"
+        ],
+        "correct": "Kenraalikuvernööri Nikolai Bobrikovin",
+        "imageUrl": "images/history/hist_7_54.svg",
+        "explanation": "Bobrikov oli ensimmäisen sortokauden venäläistämispolitiikan johtohahmo. Schauman ampui myös itsensä heti teon jälkeen."
+      },
+      {
+        "id": "hist_7_55",
+        "question": "Kuinka monta kansanedustajaa valittiin Suomen ensimmäiseen yksikamariseen eduskuntaan vuonna 1907?",
+        "options": [
+          "200",
+          "100",
+          "50",
+          "400"
+        ],
+        "correct": "200",
+        "imageUrl": "images/history/hist_7_55.svg",
+        "explanation": "Eduskunnassa on ollut 200 kansanedustajaa vuodesta 1907 lähtien. Jo ensimmäisessä eduskunnassa istui 19 naista."
+      },
+      {
+        "id": "hist_7_56",
+        "question": "Mitkä maat taistelivat ensimmäisessä maailmansodassa Saksan rinnalla keskusvaltoina?",
+        "options": [
+          "Itävalta-Unkari, Osmanien valtakunta ja Bulgaria",
+          "Ranska, Iso-Britannia ja Venäjä",
+          "Ruotsi, Norja ja Tanska",
+          "Yhdysvallat, Japani ja Italia"
+        ],
+        "correct": "Itävalta-Unkari, Osmanien valtakunta ja Bulgaria",
+        "imageUrl": "images/history/hist_7_39.svg",
+        "explanation": "Keskusvaltoja vastaan taistelivat ympärysvallat, kuten Ranska, Iso-Britannia ja Venäjä. Yhdysvallat liittyi niiden puolelle vuonna 1917."
+      },
+      {
+        "id": "hist_7_57",
+        "question": "Missä maassa suomalaiset jääkärit saivat salaa sotilaskoulutuksen ensimmäisen maailmansodan aikana?",
+        "options": [
+          "Saksassa",
+          "Ruotsissa",
+          "Venäjällä",
+          "Ranskassa"
+        ],
+        "correct": "Saksassa",
+        "imageUrl": "images/history/hist_7_39.svg",
+        "explanation": "Noin 2000 suomalaista nuorta miestä lähti salaa Saksaan. Tavoitteena oli irrottaa Suomi Venäjästä, ja jääkärit palasivat Suomeen 1918."
       }
     ],
     "8": [
