@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img">
+  <defs>
+    <radialGradient id="bg-hist_8_72" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#e8d6b0"/>
+      <stop offset="1" stop-color="#b08a5a"/>
+    </radialGradient>
+    <radialGradient id="vig-hist_8_72" cx="50%" cy="50%" r="70%">
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3b2410" stop-opacity="0.45"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8edf0"/><stop offset="0.5" stop-color="#9aa6ad"/><stop offset="1" stop-color="#5b666d"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6c77a"/><stop offset="0.5" stop-color="#c98a3c"/><stop offset="1" stop-color="#7a4a1c"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a5a2b"/><stop offset="0.5" stop-color="#b07a3e"/><stop offset="1" stop-color="#6b4220"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9b3a6"/><stop offset="0.6" stop-color="#7d776b"/><stop offset="1" stop-color="#4d483f"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fae4a"/><stop offset="1" stop-color="#4e6b26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-hist_8_72)"/>
+  <g stroke="#2b1a0c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+    <rect x="0" y="280" width="640" height="80" fill="#7a5a3a"/>
+    <rect x="60" y="250" width="520" height="24" fill="url(#wood)"/>
+    <path d="M160 250 V130 Q160 70 250 70 Q340 70 340 130 V250 Z" fill="url(#wood)"/>
+    <path d="M190 130 Q190 100 250 100 Q310 100 310 130 V190 H190 Z" fill="#d9c49a"/><path d="M210 110 V190 M230 104 V190 M250 100 V190 M270 104 V190 M290 110 V190" stroke="#8a6a3a" stroke-width="3"/>
+    <circle cx="215" cy="220" r="12" fill="#3a2514"/><circle cx="285" cy="220" r="12" fill="#3a2514"/>
+    <path d="M420 230 Q420 170 470 170 Q520 170 520 230" fill="none" stroke-width="6"/><rect x="406" y="220" width="28" height="30" rx="8" fill="#3a3a3a"/><rect x="506" y="220" width="28" height="30" rx="8" fill="#3a3a3a"/>
+    <path d="M345 210 q20 -20 40 0 q20 20 40 0" fill="none" stroke="#f2c14e" stroke-width="3"/>
+    <rect x="460" y="70" width="90" height="70" fill="#e8dcc0"/><rect x="460" y="70" width="90" height="70" fill="none" stroke="#8a5a2b" stroke-width="6"/>
+  </g>
+  <rect width="640" height="360" fill="url(#vig-hist_8_72)"/>
+  <rect x="8" y="8" width="624" height="344" rx="18" fill="none" stroke="#5a3a1a" stroke-width="6"/>
+  <rect x="18" y="18" width="604" height="324" rx="12" fill="none" stroke="#c9a15a" stroke-width="2" stroke-dasharray="2 8"/>
+</svg>

@@ -15,6 +15,12 @@ import images9 from './images-9.mjs';
 import { grade9Images } from './add-grade9.mjs';
 import imagesMore89 from './images-more-8-9.mjs';
 import { more89Images } from './add-more-8-9.mjs';
+import invA from './images-inv-A.mjs';
+import invB from './images-inv-B.mjs';
+import invC from './images-inv-C.mjs';
+import invD from './images-inv-D.mjs';
+import invE from './images-inv-E.mjs';
+import invF from './images-inv-F.mjs';
 
 const ground = `    <path d="M0 270 Q160 245 320 262 T640 255 V360 H0 Z" fill="url(#grass)"/>`;
 
@@ -112,7 +118,7 @@ const images = {
 };
 
 // Muut kuvat: [runko, {sky}] -parit omista tiedostoistaan
-for (const mod of [images6a, images6b, images6c, images7, imagesMore, images8, images9, imagesMore89]) {
+for (const mod of [images6a, images6b, images6c, images7, imagesMore, images8, images9, imagesMore89, invA, invB, invC, invD, invE, invF]) {
   for (const [id, def] of Object.entries(mod)) {
     if (def) images[id] = frame(id, def[0], def[1]);
   }
@@ -133,19 +139,17 @@ const aliases = {
   ...grade8Images,
   ...grade9Images,
   ...more89Images,
+  // Keksintökysymykset, joille sopii jo olemassa oleva kuva
+  hist_7_63: 'hist_9_39',
+  hist_7_70: 'hist_8_05',
+  hist_9_74: 'hist_9_53',
 };
-
-const outDir = path.join(process.cwd(), 'public', 'images', 'history');
-fs.mkdirSync(outDir, { recursive: true });
-for (const [id, svg] of Object.entries(images)) {
-  fs.writeFileSync(path.join(outDir, `${id}.svg`), svg);
-}
-console.log(`✓ ${Object.keys(images).length} kuvaa kirjoitettu`);
 
 // Päivitä questions.json: jokaiselle kysymykselle imageUrl heti "correct"-rivin perään
 const dataPath = path.join(process.cwd(), 'src', 'data', 'questions.json');
 let currentId = '';
 const missing = [];
+const used = new Set();
 const lines = fs.readFileSync(dataPath, 'utf8').split('\n').filter((l) => !/"imageUrl":/.test(l));
 const out = [];
 for (const line of lines) {
@@ -157,6 +161,7 @@ for (const line of lines) {
     if (images[file]) {
       const indent = line.match(/^\s*/)[0];
       out.push(`${indent}"imageUrl": "images/history/${file}.svg",`);
+      used.add(file);
     } else {
       missing.push(currentId);
     }
@@ -166,3 +171,12 @@ const json = out.join('\n');
 JSON.parse(json); // varmistus: tiedosto on yhä kelvollista JSONia
 fs.writeFileSync(dataPath, json);
 console.log(missing.length ? `⚠ ilman kuvaa: ${missing.join(', ')}` : '✓ kaikilla kysymyksillä on kuva');
+
+// Kirjoita vain kysymysten käyttämät kuvat ja poista käyttämättömät
+const outDir = path.join(process.cwd(), 'public', 'images', 'history');
+fs.mkdirSync(outDir, { recursive: true });
+for (const f of fs.readdirSync(outDir)) {
+  if (f.endsWith('.svg') && !used.has(f.slice(0, -4))) fs.unlinkSync(path.join(outDir, f));
+}
+for (const id of used) fs.writeFileSync(path.join(outDir, `${id}.svg`), images[id]);
+console.log(`✓ ${used.size} kuvaa kirjoitettu`);

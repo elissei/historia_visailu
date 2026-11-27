@@ -72,188 +72,6 @@
         "explanation": "Rautamalmia oli saatavilla laajalti (Suomessakin), ja raudasta valmistetut työkalut olivat erittäin kestäviä."
       },
       {
-        "id": "hist_6_06",
-        "question": "Mikä oli nimitys Antiikin Kreikan itsehallinnollisille kaupunkivaltioille, kuten Ateenalle ja Spartalle?",
-        "options": [
-          "Polis",
-          "Imperiumi",
-          "Kunta",
-          "Lääni"
-        ],
-        "correct": "Polis",
-        "imageUrl": "images/history/hist_6_06.svg",
-        "imageAlt": "Ateenan Akropolis ja Parthenonin temppeli",
-        "explanation": "Antiikin Kreikka ei ollut yhtenäinen valtio, vaan koostui sadoista itsenäisistä kaupunkivaltioista eli poliksista."
-      },
-      {
-        "id": "hist_6_07",
-        "question": "Mitä hallintomuotoa kehitettiin Antiikin Ateenassa, jossa vapaat miespuoliset kansalaiset pääsivät äänestämään päätöksistä?",
-        "options": [
-          "Demokratiaa (kansanvaltaa)",
-          "Keisarikuntaa",
-          "Sotilasdiktatuuria",
-          "Monarkiaa"
-        ],
-        "correct": "Demokratiaa (kansanvaltaa)",
-        "imageUrl": "images/history/hist_6_07.svg",
-        "imageAlt": "Pnyx-kukkula Ateenassa, jossa kansankokoukset pidettiin",
-        "explanation": "Ateenassa syntyi suora demokratia, jossa kansalaiset kokoontuivat äänestämään laeista ja sotapäätöksistä."
-      },
-      {
-        "id": "hist_6_08",
-        "question": "Mikä mahtava neuvosto teki tärkeitä päätöksiä Antiikin Rooman tasavallassa ja koostui rikkaista sukuisista miehistä?",
-        "options": [
-          "Senaatti",
-          "Eduskunta",
-          "Kaupunginvaltuusto",
-          "Ministeriö"
-        ],
-        "correct": "Senaatti",
-        "imageUrl": "images/history/hist_6_08.svg",
-        "imageAlt": "Rooman foorumi, jossa senaatti kokoontui",
-        "explanation": "Rooman senaatti hallitsi valtio-omaisuutta, ulkopolitiikkaa ja valvoi virkamiesten toimintaa tasavallan aikana."
-      },
-      {
-        "id": "hist_6_09",
-        "question": "Mihin tarkoitukseen kuuluisa Rooman Kolosseum-amfiteatteri pääasiassa rakennettiin?",
-        "options": [
-          "Gladiaattoritaisteluita ja yleisöviihdettä varten",
-          "Keisarin asuinpalatsiksi",
-          "Suureksi viljavarastoksi",
-          "Kirjastoksi"
-        ],
-        "correct": "Gladiaattoritaisteluita ja yleisöviihdettä varten",
-        "imageUrl": "images/history/hist_6_09.svg",
-        "imageAlt": "Rooman Kolosseum ulkoa päin",
-        "explanation": "Kolosseumille mahtui kymmeniä tuhansia katsojia seuraamaan gladiaattorinäytöksiä ja eläintaisteluita."
-      },
-      {
-        "id": "hist_6_10",
-        "question": "Minkä suuren valtakunnan luhistumista vuonna 476 jKr. pidetään usein Euroopan keskiajan alkukohtana?",
-        "options": [
-          "Länsi-Rooman keisarikunnan",
-          "Egyptin faaraoiden valtakunnan",
-          "Kiinan keisarikunnan",
-          "Aleksanteri Suuren valtakunnan"
-        ],
-        "correct": "Länsi-Rooman keisarikunnan",
-        "imageUrl": "images/history/hist_6_10.svg",
-        "imageAlt": "Taiteilijan näkemys Rooman tuhosta",
-        "explanation": "Länsi-Rooman luhistuminen päätti antiikin aikakauden Euroopassa ja käynnisti tuhatvuotisen keskiajan."
-      },
-      {
-        "id": "hist_6_11",
-        "question": "Mikä oli keskiajan yhteiskuntajärjestelmä, jossa maaomistukseen perustui herrojen ja alamaisten välinen suhde?",
-        "options": [
-          "Läänityslaitos eli feodalismi",
-          "Teollinen järjestelmä",
-          "Tasavalta",
-          "Kansandemokratia"
-        ],
-        "correct": "Läänityslaitos eli feodalismi",
-        "imageUrl": "images/history/hist_6_11.svg",
-        "imageAlt": "Keskiaikaista kuvakudosta",
-        "explanation": "Feodalismissa kuningas tai hallitsija antoi maata läänitykseksi aatelisille vastineeksi sotilaallisesta palveluksesta ja uskollisuudesta."
-      },
-      {
-        "id": "hist_6_12",
-        "question": "Mikä oli keskiaikaisen ritarin tärkein tehtävä ja velvollisuus yhteiskunnassa?",
-        "options": [
-          "Palvella sotilaana ratsain ja suojella herraansa",
-          "Harjoittaa kansainvälistä kauppaa",
-          "Kirjoittaa historiallisia kirjoja",
-          "Viljellä maata talonpoikien kanssa"
-        ],
-        "correct": "Palvella sotilaana ratsain ja suojella herraansa",
-        "imageUrl": "images/history/hist_6_12.svg",
-        "imageAlt": "Ritarin haarniska ja miekka",
-        "explanation": "Ritarit olivat raskaasti aseistettuja ja panssaroituja ratsusotilaita, jotka noudattivat ritarillisuuden ihanteita."
-      },
-      {
-        "id": "hist_6_13",
-        "question": "Mikä keskeinen laitos huolehti keskiajalla koulutuksesta, sairaanhoidosta ja kirkoista Euroopassa?",
-        "options": [
-          "Katolinen kirkko ja luostarit",
-          "Kylien kauppaseurat",
-          "Kuninkaalliset pankit",
-          "Kyläkoulut"
-        ],
-        "correct": "Katolinen kirkko ja luostarit",
-        "imageUrl": "images/history/hist_6_13.svg",
-        "imageAlt": "Keskiaikainen luostari Ranskassa",
-        "explanation": "Luostarit olivat keskiajan tieteen, lääkinnän ja kirjallisuuden keskuksia, joissa munkit ja nunnat kopioivat kirjoja käsin."
-      },
-      {
-        "id": "hist_6_14",
-        "question": "Mitä tarkoitettiin keskiajan kaupungeissa toimineilla killoilla?",
-        "options": [
-          "Käsityöläisten ja kauppiaiden ammattijärjestöjä",
-          "Sotilaiden hyökkäysjoukkoja",
-          "Kirkon kuororyhmiä",
-          "Kylänvanhimpien neuvostoja"
-        ],
-        "correct": "Käsityöläisten ja kauppiaiden ammattijärjestöjä",
-        "imageUrl": "images/history/hist_6_14.svg",
-        "imageAlt": "Kiltatalo",
-        "explanation": "Killat valvoivat tuotteiden laatua, hintoja ja ammatin oppimista (kisälli- ja mestarijärjestelmä)."
-      },
-      {
-        "id": "hist_6_15",
-        "question": "Mikä tuhoisa kulkutauti tappoi suuren osan Euroopan väestöstä 1300-luvun puolivälissä?",
-        "options": [
-          "Musta surma eli rutto",
-          "Influenssa",
-          "Isorokko",
-          "Malaria"
-        ],
-        "correct": "Musta surma eli rutto",
-        "imageUrl": "images/history/hist_6_15.svg",
-        "imageAlt": "Keskiaikainen maalaus ruttotautia sairastavista",
-        "explanation": "Musta surma levisi kirppujen ja rottien välityksellä ja hävitti jopa kolmasosan Euroopan väestöstä."
-      },
-      {
-        "id": "hist_6_16",
-        "question": "Minkä maan valtapiiriin ja kulttuuripiiriin Suomi liittyi keskiajalla ristiretkien ja ruotsalaisvallan myötä?",
-        "options": [
-          "Ruotsin",
-          "Saksan",
-          "Tanskan",
-          "Puolan"
-        ],
-        "correct": "Ruotsin",
-        "imageUrl": "images/history/hist_6_16.svg",
-        "imageAlt": "Turun linna",
-        "explanation": "Suomesta tuli osa Ruotsin kuningaskuntaa keskiajalla, mikä toi maahan länsimaisen katolisen kulttuurin, hallinnon ja lakijärjestelmän."
-      },
-      {
-        "id": "hist_6_17",
-        "question": "Mikä oli keskiajan Suomen merkittävin kaupunki ja hallinnollinen keskus?",
-        "options": [
-          "Turku",
-          "Helsinki",
-          "Tampere",
-          "Oulu"
-        ],
-        "correct": "Turku",
-        "imageUrl": "images/history/hist_6_17.svg",
-        "imageAlt": "Turun tuomiokirkko",
-        "explanation": "Turku oli Suomen ensimmäinen kaupunki, hiippakunnan keskus ja Turun linnan myötä valtakunnan itäinen tukikohta."
-      },
-      {
-        "id": "hist_6_18",
-        "question": "Mikä oli Hansaliitto?",
-        "options": [
-          "Pohjois-Euroopan kaupunkien kauppaliitto",
-          "Saksalaisten ritarien ritarikunta",
-          "Ruotsin kuningaskunnan armeija",
-          "Kirkon luostariliitto"
-        ],
-        "correct": "Pohjois-Euroopan kaupunkien kauppaliitto",
-        "imageUrl": "images/history/hist_6_18.svg",
-        "imageAlt": "Hansaliiton vaikutusalueen kartta",
-        "explanation": "Hansaliitto hallitsi Itämeren ja Pohjanmeren kauppaa keskiajalla, ja sen jäsenenä oli myös suomalaisia kaupunkeja."
-      },
-      {
         "id": "hist_6_19",
         "question": "Kuka keksi 1400-luvulla irtokirjakkeita käyttävän painokoneen, joka mullisti tiedon leviämisen?",
         "options": [
@@ -266,303 +84,6 @@
         "imageUrl": "images/history/hist_6_19.svg",
         "imageAlt": "Gutenbergin painokone",
         "explanation": "Painokoneen ansiosta kirjoja pystyttiin valmistamaan nopeasti ja halvalla, mikä lisäsi lukutaitoa ja tiedon leviämistä."
-      },
-      {
-        "id": "hist_6_20",
-        "question": "Mitä kulttuurista heräämistä ja antiikin ihannointia kuvaavaa ajanjaksoa kutsutaan, joka seurasi keskiaikaa?",
-        "options": [
-          "Renessanssi",
-          "Barokki",
-          "Valistus",
-          "Teollinen vallankumous"
-        ],
-        "correct": "Renessanssi",
-        "imageUrl": "images/history/hist_6_20.svg",
-        "imageAlt": "Leonardo da Vincin Mona Lisa",
-        "explanation": "Renessanssi alkoi Italiassa 1300-luvulla ja toi mukanaan uudenlaisen kiinnostuksen taiteeseen, tieteeseen ja ihmisen omiin kykyihin."
-      },
-      {
-        "id": "hist_6_21",
-        "question": "Kuka purjehti vuonna 1492 Espanjan kuninkaallisen parin tukemana Atlantin yli Amerikkaan?",
-        "options": [
-          "Kristoffer Kolumbus",
-          "Vasco da Gama",
-          "Leif Eriksson",
-          "James Cook"
-        ],
-        "correct": "Kristoffer Kolumbus",
-        "imageUrl": "images/history/hist_6_21.svg",
-        "explanation": "Kolumbus luuli päässeensä Intiaan, minkä vuoksi Amerikan alkuperäisasukkaita alettiin kutsua intiaaneiksi."
-      },
-      {
-        "id": "hist_6_22",
-        "question": "Kuka portugalilainen löytöretkeilijä löysi meritien Eurooppasta Intiaan Afrikan eteläkärjen ympäri vuonna 1498?",
-        "options": [
-          "Vasco da Gama",
-          "Kristoffer Kolumbus",
-          "Marco Polo",
-          "Ferdinand Magellan"
-        ],
-        "correct": "Vasco da Gama",
-        "imageUrl": "images/history/hist_6_22.svg",
-        "explanation": "Meritie Intiaan toi mausteet Eurooppaan ilman välikäsiä. Portugalista tuli rikas kauppamahti."
-      },
-      {
-        "id": "hist_6_23",
-        "question": "Kenen johtama retkikunta purjehti ensimmäisenä maapallon ympäri vuosina 1519–1522?",
-        "options": [
-          "Ferdinand Magellanin",
-          "Kristoffer Kolumbuksen",
-          "Vasco da Gaman",
-          "Leif Erikssonin"
-        ],
-        "correct": "Ferdinand Magellanin",
-        "imageUrl": "images/history/hist_6_23.svg",
-        "explanation": "Magellan itse kuoli matkalla Filippiineillä, mutta osa miehistöstä palasi Espanjaan. Matka todisti, että Maa on pallo."
-      },
-      {
-        "id": "hist_6_24",
-        "question": "Kuka saksalainen munkki arvosteli katolista kirkkoa 95 teesillään vuonna 1517?",
-        "options": [
-          "Martti Luther",
-          "Mikael Agricola",
-          "Johannes Gutenberg",
-          "Leonardo da Vinci"
-        ],
-        "correct": "Martti Luther",
-        "imageUrl": "images/history/hist_6_24.svg",
-        "explanation": "Luther vastusti erityisesti anekauppaa eli syntien anteeksiannon myymistä. Hänen mukaansa ihminen pelastuu uskon kautta."
-      },
-      {
-        "id": "hist_6_25",
-        "question": "Mitä Martti Lutherin aloittamaa kirkon uudistusliikettä kutsutaan?",
-        "options": [
-          "Uskonpuhdistukseksi",
-          "Renessanssiksi",
-          "Valistukseksi",
-          "Ristiretkeksi"
-        ],
-        "correct": "Uskonpuhdistukseksi",
-        "imageUrl": "images/history/hist_6_24.svg",
-        "explanation": "Uskonpuhdistus jakoi läntisen kristikunnan katolisiin ja protestanttisiin maihin. Suomesta tuli luterilainen Ruotsin mukana."
-      },
-      {
-        "id": "hist_6_26",
-        "question": "Ketä kutsutaan suomen kirjakielen isäksi, koska hän kirjoitti ensimmäisen suomenkielisen aapisen?",
-        "options": [
-          "Mikael Agricola",
-          "Elias Lönnrot",
-          "J. V. Snellman",
-          "Aleksis Kivi"
-        ],
-        "correct": "Mikael Agricola",
-        "imageUrl": "images/history/hist_6_26.svg",
-        "explanation": "Agricolan aapinen ilmestyi noin vuonna 1543 ja Uuden testamentin suomennos 1548. Liputuspäivä 9.4. on Agricolan ja suomen kielen päivä."
-      },
-      {
-        "id": "hist_6_27",
-        "question": "Kuka Ruotsin kuningas toteutti uskonpuhdistuksen ja perusti Helsingin vuonna 1550?",
-        "options": [
-          "Kustaa Vaasa",
-          "Kustaa II Aadolf",
-          "Kaarle XII",
-          "Aleksanteri I"
-        ],
-        "correct": "Kustaa Vaasa",
-        "imageUrl": "images/history/hist_6_27.svg",
-        "explanation": "Kustaa Vaasa halusi Helsingistä kilpailijan Tallinnalle Itämeren kaupassa. Uskonpuhdistuksessa kirkon omaisuus siirtyi kruunulle."
-      },
-      {
-        "id": "hist_6_28",
-        "question": "Millä nimellä tunnettiin kolmikymmenvuotisessa sodassa taistelleet suomalaiset ratsumiehet?",
-        "options": [
-          "Hakkapeliitat",
-          "Jääkärit",
-          "Viikingit",
-          "Ritarit"
-        ],
-        "correct": "Hakkapeliitat",
-        "imageUrl": "images/history/hist_6_28.svg",
-        "explanation": "Nimi tulee heidän taisteluhuudostaan \"hakkaa päälle\". Kolmikymmenvuotinen sota käytiin vuosina 1618–1648, ja sen jälkeen Ruotsi oli suurvalta."
-      },
-      {
-        "id": "hist_6_29",
-        "question": "Mitä Venäjän miehitystä Suomessa suuren Pohjan sodan aikana vuosina 1713–1721 kutsutaan?",
-        "options": [
-          "Isovihaksi",
-          "Pikkuvihaksi",
-          "Sortokaudeksi",
-          "Nälkävuosiksi"
-        ],
-        "correct": "Isovihaksi",
-        "imageUrl": "images/history/hist_6_29.svg",
-        "explanation": "Isovihan aikana monia suomalaisia surmattiin tai vietiin orjiksi. Miehitys päättyi Uudenkaupungin rauhaan 1721."
-      },
-      {
-        "id": "hist_6_30",
-        "question": "Mikä Suomen ensimmäinen yliopisto perustettiin vuonna 1640?",
-        "options": [
-          "Turun akatemia",
-          "Helsingin yliopisto",
-          "Oulun yliopisto",
-          "Uppsalan yliopisto"
-        ],
-        "correct": "Turun akatemia",
-        "imageUrl": "images/history/hist_6_30.svg",
-        "explanation": "Turun akatemia perustettiin kenraalikuvernööri Pietari Brahen aikana. Turun palon jälkeen se siirrettiin Helsinkiin ja on nykyään Helsingin yliopisto."
-      },
-      {
-        "id": "hist_6_31",
-        "question": "Mikä sotilaallinen konflikti johti siihen, että Suomi liitettiin osaksi Venäjää autonomisena alueena vuonna 1809?",
-        "options": [
-          "Suomen sota",
-          "Ensimmäinen maailmansota",
-          "Suuri Pohjan sota",
-          "Kolmikymmenvuotinen sota"
-        ],
-        "correct": "Suomen sota",
-        "imageUrl": "images/history/hist_6_31.svg",
-        "imageAlt": "Porvoon valtiopäivät 1809",
-        "explanation": "Ruotsin ja Venäjän välisen Suomen sodan (1808–1809) seurauksena Ruotsi joutui luovuttamaan Suomen alueet Venäjän keisarikunnalle."
-      },
-      {
-        "id": "hist_6_32",
-        "question": "Missä kaupungissa järjestettiin maamapäivät vuonna 1809, joissa keisari Aleksanteri I vahvisti Suomen hallintomuodon ja oikeudet?",
-        "options": [
-          "Porvoo",
-          "Helsinki",
-          "Turku",
-          "Vaasa"
-        ],
-        "correct": "Porvoo",
-        "imageUrl": "images/history/hist_6_32.svg",
-        "imageAlt": "Porvoon tuomiokirkko",
-        "explanation": "Porvoon valtiopäivillä keisari antoi vakuutuksen, että Suomen usko, lait ja oikeudet säilytetään ennallaan."
-      },
-      {
-        "id": "hist_6_33",
-        "question": "Kuka 1800-luvun keskeinen suomalainen vaikuttaja patisti suomalaisia kehittämään omaa kansallista sivistystään ja talouttaan?",
-        "options": [
-          "J. V. Snellman",
-          "Elias Lönnrot",
-          "Zacharias Topelius",
-          "J. L. Runeberg"
-        ],
-        "correct": "J. V. Snellman",
-        "imageUrl": "images/history/hist_6_33.svg",
-        "imageAlt": "J. V. Snellman",
-        "explanation": "Snellman oli merkittävä valistaja ja filosofi, joka korosti suomen kielen nostamista sivistyskieleksi."
-      },
-      {
-        "id": "hist_6_34",
-        "question": "Kuka kiersi kansan keskuudessa keräämässä vanhoja runoja, joista hän rakensi kansalliseepoksen?",
-        "options": [
-          "Elias Lönnrot",
-          "Mikael Agricola",
-          "Aleksis Kivi",
-          "Minna Canth"
-        ],
-        "correct": "Elias Lönnrot",
-        "imageUrl": "images/history/hist_6_34.svg",
-        "imageAlt": "Elias Lönnrot",
-        "explanation": "Lönnrot teki pitkiä runonkeruumatkoja ja kokosi suomalaisen taruston yhteen Kalevalaksi."
-      },
-      {
-        "id": "hist_6_35",
-        "question": "Mikä on se Elias Lönnrotin kokoama teos, jolla oli valtava merkitys suomalaisen identiteetin rakentumiselle?",
-        "options": [
-          "Kalevala",
-          "Seitsemän veljestä",
-          "Maamme-laulu",
-          "Vänrikki Stoolin tarinat"
-        ],
-        "correct": "Kalevala",
-        "imageUrl": "images/history/hist_6_35.svg",
-        "imageAlt": "Kalevalan kansisivu",
-        "explanation": "Vuonna 1835 ensimmäisen kerran julkaistu Kalevala nosti suomalaisen mytologian maailmankartalle."
-      },
-      {
-        "id": "hist_6_36",
-        "question": "Kuka kirjoitti laulun 'Maamme' sanat sekä isänmaallisen runokokoelman Vänrikki Stoolin tarinat?",
-        "options": [
-          "Johan Ludvig Runeberg",
-          "Aleksis Kivi",
-          "Eino Leino",
-          "Zacharias Topelius"
-        ],
-        "correct": "Johan Ludvig Runeberg",
-        "imageUrl": "images/history/hist_6_36.svg",
-        "imageAlt": "Johan Ludvig Runeberg",
-        "explanation": "Runeberg tunnettiin Suomen kansallisrunoilijana, jonka teokset vahvistivat isänmaanrakkautta."
-      },
-      {
-        "id": "hist_6_37",
-        "question": "Kuka kirjoitti suomenkielisen kaunokirjallisuuden mestariteoksen 'Seitsemän veljestä'?",
-        "options": [
-          "Aleksis Kivi",
-          "Minna Canth",
-          "J. V. Snellman",
-          "Maria Jotuni"
-        ],
-        "correct": "Aleksis Kivi",
-        "imageUrl": "images/history/hist_6_37.svg",
-        "imageAlt": "Aleksis Kiven patsas",
-        "explanation": "Aleksis Kivi loi teoksellaan pohjan suomenkieliselle romaanikirjallisuudelle."
-      },
-      {
-        "id": "hist_6_38",
-        "question": "Kuka suomalainen kirjailija ja yhteiskunnallinen keskustelija puolusti näytelmissään naisten oikeuksia ja heikommassa asemassa olevia?",
-        "options": [
-          "Minna Canth",
-          "Maria Jotuni",
-          "Hella Wuolijoki",
-          "Maila Talvio"
-        ],
-        "correct": "Minna Canth",
-        "imageUrl": "images/history/hist_6_38.svg",
-        "imageAlt": "Minna Canth",
-        "explanation": "Kuopiosta käsin vaikuttanut Canth otti teoksissaan rohkeasti kantaa aikansa epäkohtiin."
-      },
-      {
-        "id": "hist_6_39",
-        "question": "Mitä tarkoitetaan imperialismilla 1800-luvun lopun poliittisessa historiassa?",
-        "options": [
-          "Eurooppalaisten maiden siirtomaiden valloitusta ja laajentumista Afrikkaan ja Aasiaan",
-          "Pienten valtioiden liittoutumista yhteen",
-          "Maailmanlaajuista rauhanliikettä",
-          "Teollisuuskoneiden vientiä avaruuteen"
-        ],
-        "correct": "Eurooppalaisten maiden siirtomaiden valloitusta ja laajentumista Afrikkaan ja Aasiaan",
-        "imageUrl": "images/history/hist_6_39.svg",
-        "imageAlt": "Afrikan kartta siirtomaakaudella",
-        "explanation": "Suurvallat kilpailivat raaka-aineista ja markkinoista alistamalla haltuunsa valtavia alueita muilta mantereilta."
-      },
-      {
-        "id": "hist_6_40",
-        "question": "Mikä rauhansopimus solmittiin syksyllä 1809, mikä vahvisti Suomen siirtymisen osaksi Venäjää?",
-        "options": [
-          "Haminan rauha",
-          "Uudenkaupungin rauha",
-          "Turun rauha",
-          "Pähkinäsaaren rauha"
-        ],
-        "correct": "Haminan rauha",
-        "imageUrl": "images/history/hist_6_40.svg",
-        "imageAlt": "Haminan rauha",
-        "explanation": "Haminan rauhassa Ruotsi virallisesti luopui Suomesta ja alue liitettiin Venäjän keisarikuntaan."
-      },
-      {
-        "id": "hist_6_41",
-        "question": "Mikä merilinnoitus alettiin rakentaa Helsingin edustalle vuonna 1748 Ruotsin itärajan suojaksi?",
-        "options": [
-          "Viapori eli Suomenlinna",
-          "Olavinlinna",
-          "Kastelholma",
-          "Bastilji"
-        ],
-        "correct": "Viapori eli Suomenlinna",
-        "imageUrl": "images/history/hist_6_41.svg",
-        "explanation": "Viaporia rakennettiin Augustin Ehrensvärdin johdolla. Nykyään Suomenlinna kuuluu Unescon maailmanperintökohteisiin."
       },
       {
         "id": "hist_6_42",
@@ -604,84 +125,6 @@
         "explanation": "Sumerilaiset kehittivät nuolenpääkirjoituksen noin 3200 eaa. Aluksi sillä kirjattiin muistiin esimerkiksi viljavarastoja ja kauppaa."
       },
       {
-        "id": "hist_6_45",
-        "question": "Kenen uskottiin olevan antiikin kreikkalaisten jumalten kuningas, joka asui Olymposvuorella?",
-        "options": [
-          "Zeus",
-          "Jupiter",
-          "Odin",
-          "Ra"
-        ],
-        "correct": "Zeus",
-        "imageUrl": "images/history/hist_6_45.svg",
-        "explanation": "Zeus hallitsi taivasta ja salamoita. Roomalaisilla vastaava jumala oli Jupiter, ja olympialaiset järjestettiin Zeuksen kunniaksi."
-      },
-      {
-        "id": "hist_6_46",
-        "question": "Kuka oli Rooman ensimmäinen keisari?",
-        "options": [
-          "Augustus",
-          "Julius Caesar",
-          "Nero",
-          "Konstantinus Suuri"
-        ],
-        "correct": "Augustus",
-        "imageUrl": "images/history/hist_6_46.svg",
-        "explanation": "Augustus nousi valtaan vuonna 27 eaa. Hänen isoenonsa Julius Caesar oli mahtava diktaattori, mutta ei keisari."
-      },
-      {
-        "id": "hist_6_47",
-        "question": "Mikä uskonto levisi Rooman valtakunnassa vainoista huolimatta ja tuli lopulta sen valtionuskonnoksi?",
-        "options": [
-          "Kristinusko",
-          "Buddhalaisuus",
-          "Islam",
-          "Muinaisnorjalainen usko"
-        ],
-        "correct": "Kristinusko",
-        "imageUrl": "images/history/hist_6_47.svg",
-        "explanation": "Kristittyjä vainottiin aluksi, mutta vuonna 380 kristinuskosta tuli Rooman valtionuskonto. Varhaiset kristityt käyttivät tunnuksenaan kalaa."
-      },
-      {
-        "id": "hist_6_48",
-        "question": "Mistä viikingit olivat pääosin kotoisin?",
-        "options": [
-          "Skandinaviasta",
-          "Italiasta",
-          "Pohjois-Afrikasta",
-          "Espanjasta"
-        ],
-        "correct": "Skandinaviasta",
-        "imageUrl": "images/history/hist_6_middle_03.svg",
-        "explanation": "Viikingit tulivat nykyisen Norjan, Ruotsin ja Tanskan alueilta. He olivat ryöstöretkeilijöitä mutta myös kauppiaita ja uudisasukkaita."
-      },
-      {
-        "id": "hist_6_49",
-        "question": "Mitä Pyhälle maalle 1000–1200-luvuilla tehtyjä sotaretkiä kutsutaan?",
-        "options": [
-          "Ristiretkiksi",
-          "Löytöretkiksi",
-          "Viikinkiretkiksi",
-          "Pyhiinvaellusmatkoiksi"
-        ],
-        "correct": "Ristiretkiksi",
-        "imageUrl": "images/history/hist_6_49.svg",
-        "explanation": "Ristiretkien tavoitteena oli vallata Jerusalem ja Pyhä maa kristityille. Retket lisäsivät myös kauppaa ja kulttuurien kohtaamisia."
-      },
-      {
-        "id": "hist_6_50",
-        "question": "Mikä keskiaikainen linna perustettiin vuonna 1475 saarelle nykyisen Savonlinnan kohdalle?",
-        "options": [
-          "Olavinlinna",
-          "Turun linna",
-          "Hämeen linna",
-          "Raaseporin linna"
-        ],
-        "correct": "Olavinlinna",
-        "imageUrl": "images/history/hist_6_50.svg",
-        "explanation": "Olavinlinna rakennettiin puolustamaan Ruotsin itärajaa. Nykyään linnassa järjestetään kuuluisat oopperajuhlat."
-      },
-      {
         "id": "hist_6_antiquity_01",
         "question": "Mikä merkittävä keksintö tehtiin muinaisessa Mesopotamiassa noin 3500 vuotta ennen ajanlaskun alkua, mikä helpotti tavaroiden kuljetusta ja vaunujen rakentamista?",
         "options": [
@@ -710,34 +153,6 @@
         "explanation": "Egyptiläiset pyramidit ovat säilyneet tuhansia vuosia osoituksena muinaisen kansan hämmästyttävästä arkkitehtuurista ja rakennustaidosta."
       },
       {
-        "id": "hist_6_antiquity_03",
-        "question": "Missä antiikin maassa järjestettiin ensimmäiset suuret urheilukilpailut jumalien kunniaksi vuonna 776 eaa.?",
-        "options": [
-          "Kreikka",
-          "Rooma",
-          "Egypti",
-          "Persia"
-        ],
-        "correct": "Kreikka",
-        "imageUrl": "images/history/hist_6_antiquity_03.svg",
-        "imageAlt": "Olympian stadionin rauniot",
-        "explanation": "Antiikin kreikkalaiset aloittivat olympiakisat Olympian pyhäkössä, ja niissä miteltiin urheilun ohella myös taidoissa ja taiteessa."
-      },
-      {
-        "id": "hist_6_antiquity_04",
-        "question": "Mikä hallintomuoto kehitettiin antiikin Ateenassa, jossa kansalaiset saivat itse osallistua yhteisiin päätöksiin äänestämällä?",
-        "options": [
-          "Demokratia",
-          "Yksinvalta",
-          "Feodalismi",
-          "Sotilasdiktatuuri"
-        ],
-        "correct": "Demokratia",
-        "imageUrl": "images/history/hist_6_07.svg",
-        "imageAlt": "Ateenan Akropolis",
-        "explanation": "Ateenalainen demokratia oli varhainen malli kansanvallasta, jossa vapaat miehet kokoontuivat päättämään asioista yhdessä."
-      },
-      {
         "id": "hist_6_antiquity_05",
         "question": "Mihin tarkoitukseen roomalaiset rakensivat valtavia akvedukteja eli vesijohtoja ympäri valtakuntaansa?",
         "options": [
@@ -750,20 +165,6 @@
         "imageUrl": "images/history/hist_6_antiquity_05.svg",
         "imageAlt": "Pont du Gard -akvedukti Ranskassa",
         "explanation": "Akveduktit toivat vettä suihkulähteisiin, kylpylöihin ja kotitalouksiin, mikä paransi merkittävästi kaupunkilaisten hygieniaa."
-      },
-      {
-        "id": "hist_6_antiquity_06",
-        "question": "Mikä kuuluisa roomalainen kaupunki hautautui kokonaan tulivuori Vesuviuksen purkaustuhkan alle vuonna 79 jaa.?",
-        "options": [
-          "Pompeii",
-          "Rooma",
-          "Ateena",
-          "Karthago"
-        ],
-        "correct": "Pompeii",
-        "imageUrl": "images/history/hist_6_antiquity_06.svg",
-        "imageAlt": "Pompeijin rauniot",
-        "explanation": "Vesuviuksen purkaus säilytti Pompeiin paksun tuhkan alla koskemattomana, tarjoten nykytutkijoille ainutlaatuisen ikkuna roomalaiseen arkeen."
       },
       {
         "id": "hist_6_antiquity_07",
@@ -794,34 +195,6 @@
         "explanation": "Egyptissä sijainnut Aleksandria keräsi yhteen aikansa oppineita ja kirjallisuutta kaikkialta silloisesta maailmasta."
       },
       {
-        "id": "hist_6_middle_01",
-        "question": "Kuka oli keskiaikainen linnoissa asunut ritariluokan sotilas, joka noudatti tarkkoja kunnia- ja käytössääntöjä?",
-        "options": [
-          "Ritari",
-          "Talonpoika",
-          "Munkki",
-          "Porvari"
-        ],
-        "correct": "Ritari",
-        "imageUrl": "images/history/hist_6_middle_01.svg",
-        "imageAlt": "Keskiaikaisia ritareita taistelussa",
-        "explanation": "Ritarit olivat panssaroituja ratsusotilaita, joilla oli keskeinen rooli keskiajan feodaaliyhteiskunnassa ja puolustuksessa."
-      },
-      {
-        "id": "hist_6_middle_02",
-        "question": "Mikä keskiaikainen laitos toimi tieteen ja oppimisen keitaana, jossa munkit kopioivat kirjoja käsin?",
-        "options": [
-          "Luostari",
-          "Raatihuone",
-          "Käsityöläisten kilta",
-          "Markkinatori"
-        ],
-        "correct": "Luostari",
-        "imageUrl": "images/history/hist_6_middle_02.svg",
-        "imageAlt": "Keskiaikainen luostari Ranskassa",
-        "explanation": "Ennen kirjapainon keksimistä luostarit pitivät yllä lukutaitoa ja pelastivat jälkipolville antiikin tieteellisiä teoksia."
-      },
-      {
         "id": "hist_6_middle_03",
         "question": "Millä matalapohjaisilla puulaivoilla viikingit tekivät rohkeita tutkimus- ja purjehdusretkiä pitkin jokia ja meriä?",
         "options": [
@@ -834,20 +207,6 @@
         "imageUrl": "images/history/hist_6_middle_03.svg",
         "imageAlt": "Osebergin viikinkilaiva Oslossa",
         "explanation": "Viikinkien pitkälaivat olivat ketteriä, sillä ne pystyivät liikkumaan sekä avomerellä että matalissa jokivesissä."
-      },
-      {
-        "id": "hist_6_middle_04",
-        "question": "Mitkä ammattilaisten yhteenliittymät valvoivat tuotteiden laatua ja kaupankäyntiä keskiajan kaupungeissa?",
-        "options": [
-          "Killat",
-          "Klaanit",
-          "Säädyt",
-          "Seurakunnat"
-        ],
-        "correct": "Killat",
-        "imageUrl": "images/history/hist_6_14.svg",
-        "imageAlt": "Keskiaikaisia kiltojen taloja Brysselissä",
-        "explanation": "Killat kouluttivat uusia käsityöläisiä kisälleistä mestareiksi ja huolehtivat ammattikunnan yhteisistä eduista."
       },
       {
         "id": "hist_6_middle_05",
@@ -876,48 +235,6 @@
         "imageUrl": "images/history/hist_6_middle_06.svg",
         "imageAlt": "Notre-Damen katedraali Pariisissa",
         "explanation": "Goottilaiset katedraalit kurkottivat korkeuksiin ja niiden suuret värilliset lasi-ikkunat loivat saliin taivaallisen valon."
-      },
-      {
-        "id": "hist_6_middle_07",
-        "question": "Mikä oli Aasian ja Euroopan välinen kuuluisa kauppareitistö, jota pitkin kuljetettiin silkkii, mausteita ja uusia keksintöjä?",
-        "options": [
-          "Silkkitie",
-          "Kuninkaantie",
-          "Meritie",
-          "Pohjoinen napareitti"
-        ],
-        "correct": "Silkkitie",
-        "imageUrl": "images/history/hist_6_middle_07.svg",
-        "imageAlt": "Silkkitien kartta",
-        "explanation": "Silkkitie mahdollisti paitsi tavaroiden vaihtamisen myös sen, että kulttuurivaikutteet ja keksinnöt levisivät maanosasta toiseen."
-      },
-      {
-        "id": "hist_6_middle_08",
-        "question": "Mikä tuhoisa kulkutauti levisi Euroopassa 1300-luvun puolivälissä ja muutti rajusti yhteiskuntaa ja työvoiman määrää?",
-        "options": [
-          "Rutto (Musta surma)",
-          "Isorokko",
-          "Influenssa",
-          "Malaria"
-        ],
-        "correct": "Rutto (Musta surma)",
-        "imageUrl": "images/history/hist_6_15.svg",
-        "imageAlt": "Maalaus keskiajan ruttoajasta",
-        "explanation": "Musta surma oli historian tuhoisimpia epidemioita, jonka seurauksena työvoimapula paransi monien eloon jääneiden asemaa."
-      },
-      {
-        "id": "hist_6_ren_01",
-        "question": "Kuka keksi irtokirjaimeen perustuvan kirjapainon 1400-luvulla, mikä teki kirjojen valmistuksesta nopeaa ja edullista?",
-        "options": [
-          "Johannes Gutenberg",
-          "Leonardo da Vinci",
-          "Mikael Agricola",
-          "Martti Luther"
-        ],
-        "correct": "Johannes Gutenberg",
-        "imageUrl": "images/history/hist_6_19.svg",
-        "imageAlt": "Gutenbergin kirjapainomalli",
-        "explanation": "Kirjapainotaidon myötä tieto ja kirjoitetut tarinat levisivät kansan keskuuteen ennennäkemättömällä vauhdilla."
       },
       {
         "id": "hist_6_ren_02",
@@ -960,34 +277,6 @@
         "imageUrl": "images/history/hist_6_ren_04.svg",
         "imageAlt": "Magneettinen kompassi",
         "explanation": "Magneettisen neulan ansiosta merenkulkijat saattoivat luotettavasti navigoida myös silloin, kun taivas oli pilvessä."
-      },
-      {
-        "id": "hist_6_ren_05",
-        "question": "Kuka englantilainen renessanssiajan nero kirjoitti maailmankuulut näytelmät 'Romeo ja Julia' sekä 'Hamlet'?",
-        "options": [
-          "William Shakespeare",
-          "Charles Dickens",
-          "Mark Twain",
-          "Dante Alighieri"
-        ],
-        "correct": "William Shakespeare",
-        "imageUrl": "images/history/hist_6_ren_05.svg",
-        "imageAlt": "William Shakespeare",
-        "explanation": "Shakespeare on historian arvostetuimpia näytelmäkirjailijoita, jonka luomat tarinat ja hahmot elävät yhä vahvoina."
-      },
-      {
-        "id": "hist_6_ren_06",
-        "question": "Mikä kulttuurin ja tieteen 'uudelleensyntymisen' aikakausi alkoi 1400-luvulla Italiasta ja levisi koko Eurooppaan?",
-        "options": [
-          "Renessanssi",
-          "Keskiaika",
-          "Romantiikka",
-          "Valistus"
-        ],
-        "correct": "Renessanssi",
-        "imageUrl": "images/history/hist_6_20.svg",
-        "imageAlt": "Ateenan koulu -maalaus",
-        "explanation": "Renessanssin aikana ihannoitiin antiikin ihanteita, ihmisen luovuutta, taidetta ja itsenäistä ajattelua."
       },
       {
         "id": "hist_6_ind_01",
@@ -1100,165 +389,165 @@
         "imageUrl": "images/history/hist_6_ind_08.svg",
         "imageAlt": "Montgolfierin kuumailmapallo 1783",
         "explanation": "Kuumailmapallon lennot herättivät valtavaa ihmetystä ja antoivat sysäyksen ihmiskunnan pitkäaikaiselle lentohaaveelle."
+      },
+      {
+        "id": "hist_6_51",
+        "question": "Minkä luonnonvoiman hallitseminen satojatuhansia vuosia sitten antoi ihmisille lämpöä, valoa ja mahdollisuuden kypsentää ruokaa?",
+        "options": [
+          "Tulen",
+          "Sähkön",
+          "Tuulen",
+          "Magnetismin"
+        ],
+        "correct": "Tulen",
+        "imageUrl": "images/history/hist_6_51.svg",
+        "explanation": "Tulen avulla ihmiset pystyivät elämään kylmillä alueilla, pitämään pedot loitolla ja tekemään ruoasta helpommin sulavaa."
+      },
+      {
+        "id": "hist_6_52",
+        "question": "Mikä talviliikkumisen väline on keksitty Pohjois-Euroopassa jo kivikaudella, ja siitä on löydetty tuhansia vuosia vanhoja kappaleita myös Suomesta?",
+        "options": [
+          "Sukset",
+          "Luistimet",
+          "Kelkka-auto",
+          "Lumikengät metallista"
+        ],
+        "correct": "Sukset",
+        "imageUrl": "images/history/hist_6_52.svg",
+        "explanation": "Sukset helpottivat metsästystä ja liikkumista lumessa. Suomesta on löydetty kivikautisia suksen kappaleita soista, joissa puu on säilynyt."
+      },
+      {
+        "id": "hist_6_53",
+        "question": "Mikä maanviljelyn työkalu keksittiin tuhansia vuosia sitten maan kääntämiseen ennen kylvöä?",
+        "options": [
+          "Aura",
+          "Viikate",
+          "Traktori",
+          "Kirves"
+        ],
+        "correct": "Aura",
+        "imageUrl": "images/history/hist_6_53.svg",
+        "explanation": "Aluksi auraa veti ihminen, myöhemmin härät ja hevoset. Auran ansiosta peltoa voitiin viljellä paljon aiempaa laajemmin."
+      },
+      {
+        "id": "hist_6_54",
+        "question": "Minkä kalenterin muinaiset egyptiläiset laativat seuraamalla Niilin tulvia ja tähtiä?",
+        "options": [
+          "365 päivän vuoden",
+          "10 päivän vuoden",
+          "100 päivän vuoden",
+          "1000 päivän vuoden"
+        ],
+        "correct": "365 päivän vuoden",
+        "imageUrl": "images/history/hist_6_54.svg",
+        "explanation": "Egyptiläisten piti tietää, milloin Niili tulvii ja pellot voi kylvää. Heidän kalenterinsa on nykyisen kalenterimme esikuva."
+      },
+      {
+        "id": "hist_6_55",
+        "question": "Mikä kauppakansa kehitti noin 1000 eaa. aakkoset, joissa jokainen merkki tarkoittaa yhtä äännettä?",
+        "options": [
+          "Foinikialaiset",
+          "Egyptiläiset",
+          "Viikingit",
+          "Kiinalaiset"
+        ],
+        "correct": "Foinikialaiset",
+        "imageUrl": "images/history/hist_6_55.svg",
+        "explanation": "Aakkosia oli helpompi oppia kuin satoja kuvamerkkejä. Kreikkalaiset ja roomalaiset muokkasivat niistä omat aakkosensa, joista meidän kirjaimemme ovat peräisin."
+      },
+      {
+        "id": "hist_6_56",
+        "question": "Mitä Lyydian valtakunnassa nykyisen Turkin alueella keksittiin noin 600 eaa.?",
+        "options": [
+          "Metallikolikot",
+          "Paperiraha",
+          "Pankkikortti",
+          "Postimerkki"
+        ],
+        "correct": "Metallikolikot",
+        "imageUrl": "images/history/hist_6_56.svg",
+        "explanation": "Ennen kolikoita käytiin vaihtokauppaa. Kolikoiden arvo oli helppo tunnistaa, mikä vauhditti kauppaa."
+      },
+      {
+        "id": "hist_6_57",
+        "question": "Kuka kreikkalainen keksijä huudahti kylvyssä \"Heureka!\" oivallettuaan, miten nesteeseen upotettu kappale käyttäytyy?",
+        "options": [
+          "Arkhimedes",
+          "Sokrates",
+          "Pythagoras",
+          "Homeros"
+        ],
+        "correct": "Arkhimedes",
+        "imageUrl": "images/history/hist_6_57.svg",
+        "explanation": "Arkhimedes keksi nosteen periaatteen. Hän tutki myös vipuja ja suunnitteli vettä nostavan ruuvin."
+      },
+      {
+        "id": "hist_6_58",
+        "question": "Mistä maasta on peräisin numero nolla, jota ilman nykyinen laskeminen olisi hankalaa?",
+        "options": [
+          "Intiasta",
+          "Roomasta",
+          "Suomesta",
+          "Englannista"
+        ],
+        "correct": "Intiasta",
+        "imageUrl": "images/history/hist_6_58.svg",
+        "explanation": "Arabialaiset oppineet levittivät intialaiset numerot Eurooppaan. Roomalaisilla numeroilla, kuten XIV, laskeminen oli paljon työläämpää."
+      },
+      {
+        "id": "hist_6_59",
+        "question": "Missä maassa paperi keksittiin noin 2000 vuotta sitten?",
+        "options": [
+          "Kiinassa",
+          "Egyptissä",
+          "Ranskassa",
+          "Suomessa"
+        ],
+        "correct": "Kiinassa",
+        "imageUrl": "images/history/hist_6_59.svg",
+        "explanation": "Paperia tehtiin kasvikuiduista. Taito levisi Eurooppaan vasta keskiajalla, ja ennen sitä kirjoitettiin esimerkiksi pergamentille eli eläimen nahalle."
+      },
+      {
+        "id": "hist_6_60",
+        "question": "Mikä Kiinassa 800-luvulla keksitty aine levisi myöhemmin Eurooppaan ja muutti sodankäynnin?",
+        "options": [
+          "Ruuti",
+          "Muovi",
+          "Bensiini",
+          "Betoni"
+        ],
+        "correct": "Ruuti",
+        "imageUrl": "images/history/hist_6_60.svg",
+        "explanation": "Kiinalaiset käyttivät ruutia aluksi ilotulitteisiin. Ruudin ansiosta keksittiin myöhemmin tykit ja kiväärit."
+      },
+      {
+        "id": "hist_6_61",
+        "question": "Mikä tuulen voimalla toimiva laite jauhoi viljaa jauhoiksi keskiajan Euroopassa?",
+        "options": [
+          "Tuulimylly",
+          "Höyrykone",
+          "Vesijohto",
+          "Polkupyörä"
+        ],
+        "correct": "Tuulimylly",
+        "imageUrl": "images/history/hist_6_61.svg",
+        "explanation": "Tuulimyllyt ja vesimyllyt korvasivat raskaan käsin jauhamisen. Ne olivat keskiajan tärkeimpiä koneita."
+      },
+      {
+        "id": "hist_6_62",
+        "question": "Mikä näköä parantava keksintö tehtiin Italiassa 1200-luvun lopulla?",
+        "options": [
+          "Silmälasit",
+          "Kaukoputki",
+          "Mikroskooppi",
+          "Piilolinssit"
+        ],
+        "correct": "Silmälasit",
+        "imageUrl": "images/history/hist_6_62.svg",
+        "explanation": "Silmälasien ansiosta esimerkiksi munkit ja käsityöläiset pystyivät jatkamaan tarkkaa työtään vanhanakin."
       }
     ],
     "7": [
-      {
-        "id": "hist_7_01",
-        "question": "Mikä tapahtuma liittyy usein keskiajan alkuun Euroopassa?",
-        "options": [
-          "Länsi-Rooman keisarikunnan tuho",
-          "Teollinen vallankumous",
-          "Ranskan vallankumous",
-          "Ensimmäinen maailmansota"
-        ],
-        "correct": "Länsi-Rooman keisarikunnan tuho",
-        "imageUrl": "images/history/hist_6_10.svg",
-        "explanation": "Länsi-Rooman valtion hajoaminen 400-luvulla pidetään usein keskiajan syntymisen symbolina Euroopassa."
-      },
-      {
-        "id": "hist_7_02",
-        "question": "Mikä piirsi suuren osan keskiajan Euroopan rajauksista?",
-        "options": [
-          "Feodalismin hallintajärjestelmä",
-          "Tietokoneet",
-          "Ilmastonmuutos",
-          "Avaruustutkimus"
-        ],
-        "correct": "Feodalismin hallintajärjestelmä",
-        "imageUrl": "images/history/hist_6_11.svg",
-        "explanation": "Feodalismin yhteiskunta perustui maaomistukseen ja paikallisten herrojen valtaan, mikä muodosti keskiajan poliittisen rakenteen."
-      },
-      {
-        "id": "hist_7_03",
-        "question": "Mikä 1700-luvun aatesuunta korosti järjen käyttöä, tiedettä ja ihmisten tasa-arvoa?",
-        "options": [
-          "Valistus",
-          "Romantiikka",
-          "Feodalismi",
-          "Keskiaika"
-        ],
-        "correct": "Valistus",
-        "imageUrl": "images/history/hist_7_03.svg",
-        "explanation": "Valistusajattelijat uskoivat, että järjen ja tieteen avulla yhteiskuntaa voidaan parantaa. Aatteet vaikuttivat myöhemmin vallankumouksiin."
-      },
-      {
-        "id": "hist_7_04",
-        "question": "Kuka ranskalainen ajattelija esitti, että valtiovalta tulee jakaa lainsäädäntö-, toimeenpano- ja tuomiovaltaan?",
-        "options": [
-          "Montesquieu",
-          "Napoleon Bonaparte",
-          "Ludvig XVI",
-          "Kristoffer Kolumbus"
-        ],
-        "correct": "Montesquieu",
-        "imageUrl": "images/history/hist_7_04.svg",
-        "explanation": "Montesquieun vallan kolmijako-oppi on edelleen monen demokratian, myös Suomen, perusta."
-      },
-      {
-        "id": "hist_7_05",
-        "question": "Minä vuonna Pohjois-Amerikan siirtokunnat julistautuivat itsenäisiksi Isosta-Britanniasta?",
-        "options": [
-          "1776",
-          "1492",
-          "1789",
-          "1917"
-        ],
-        "correct": "1776",
-        "imageUrl": "images/history/hist_7_05.svg",
-        "explanation": "Itsenäisyysjulistus hyväksyttiin 4. heinäkuuta 1776. Päivää juhlitaan yhä Yhdysvaltain kansallispäivänä."
-      },
-      {
-        "id": "hist_7_06",
-        "question": "Kuka oli Yhdysvaltain ensimmäinen presidentti?",
-        "options": [
-          "George Washington",
-          "Abraham Lincoln",
-          "Thomas Edison",
-          "Benjamin Franklin"
-        ],
-        "correct": "George Washington",
-        "imageUrl": "images/history/hist_7_06.svg",
-        "explanation": "George Washington johti siirtokuntien armeijaa itsenäisyyssodassa ja valittiin presidentiksi vuonna 1789."
-      },
-      {
-        "id": "hist_7_07",
-        "question": "Minkä pariisilaisen vankilalinnoituksen valtaus 14. heinäkuuta 1789 aloitti Ranskan vallankumouksen?",
-        "options": [
-          "Bastiljin",
-          "Lontoon Towerin",
-          "Kremlin",
-          "Kolosseumin"
-        ],
-        "correct": "Bastiljin",
-        "imageUrl": "images/history/hist_7_07.svg",
-        "explanation": "Bastilji oli kuninkaanvallan symboli. Sen valtauspäivä on nykyään Ranskan kansallispäivä."
-      },
-      {
-        "id": "hist_7_08",
-        "question": "Mikä oli Ranskan vallankumouksen tunnettu iskulause?",
-        "options": [
-          "Vapaus, veljeys, tasa-arvo",
-          "Leipää ja sirkushuveja",
-          "Jumala, kuningas, isänmaa",
-          "Yksi kaikkien, kaikki yhden puolesta"
-        ],
-        "correct": "Vapaus, veljeys, tasa-arvo",
-        "imageUrl": "images/history/hist_7_08.svg",
-        "explanation": "Iskulause kiteytti vallankumouksen tavoitteet: kansalaisten vapauden, yhteisvastuun ja tasa-arvon lain edessä."
-      },
-      {
-        "id": "hist_7_09",
-        "question": "Mikä Ranskan kuningas teloitettiin giljotiinilla vuonna 1793?",
-        "options": [
-          "Ludvig XVI",
-          "Ludvig XIV",
-          "Kaarle Suuri",
-          "Napoleon Bonaparte"
-        ],
-        "correct": "Ludvig XVI",
-        "imageUrl": "images/history/hist_7_09.svg",
-        "explanation": "Ludvig XVI tuomittiin maanpetoksesta, ja Ranskasta tuli tasavalta."
-      },
-      {
-        "id": "hist_7_10",
-        "question": "Kuka ranskalainen kenraali kruunasi itsensä keisariksi vuonna 1804?",
-        "options": [
-          "Napoleon Bonaparte",
-          "Ludvig XVI",
-          "Otto von Bismarck",
-          "Aleksanteri I"
-        ],
-        "correct": "Napoleon Bonaparte",
-        "imageUrl": "images/history/hist_7_10.svg",
-        "explanation": "Napoleon valloitti suuren osan Euroopasta. Hänen sotansa vaikuttivat myös Suomeen, sillä Suomen sota liittyi niihin."
-      },
-      {
-        "id": "hist_7_11",
-        "question": "Missä taistelussa Napoleon kärsi lopullisen tappionsa vuonna 1815?",
-        "options": [
-          "Waterloossa",
-          "Hastingsissa",
-          "Poltavassa",
-          "Verdunissa"
-        ],
-        "correct": "Waterloossa",
-        "imageUrl": "images/history/hist_7_11.svg",
-        "explanation": "Waterloon taistelu nykyisessä Belgiassa päätti Napoleonin vallan, ja hänet karkotettiin Saint Helenan saarelle."
-      },
-      {
-        "id": "hist_7_12",
-        "question": "Mitä Yhdysvaltain sisällissodan (1861–1865) jälkeen lakkautettiin koko maassa?",
-        "options": [
-          "Orjuus",
-          "Presidentin virka",
-          "Rautatiet",
-          "Kouluopetus"
-        ],
-        "correct": "Orjuus",
-        "imageUrl": "images/history/hist_7_12.svg",
-        "explanation": "Pohjoisvaltiot voittivat sodan, ja orjuus kiellettiin perustuslain muutoksella vuonna 1865. Presidenttinä oli Abraham Lincoln."
-      },
       {
         "id": "hist_7_13",
         "question": "Mistä maasta teollinen vallankumous lähti liikkeelle 1700-luvulla?",
@@ -1312,32 +601,6 @@
         "explanation": "Työpäivät saattoivat kestää 12–16 tuntia, ja pieniäkin lapsia työskenteli tehtaissa. Lait alkoivat vähitellen rajoittaa lapsityötä."
       },
       {
-        "id": "hist_7_17",
-        "question": "Miten työläiset alkoivat parantaa asemaansa 1800-luvulla?",
-        "options": [
-          "Perustamalla ammattiyhdistyksiä ja lakkoilemalla",
-          "Muuttamalla linnoihin",
-          "Ryhtymällä ritareiksi",
-          "Kieltäytymällä kaikesta palkasta"
-        ],
-        "correct": "Perustamalla ammattiyhdistyksiä ja lakkoilemalla",
-        "imageUrl": "images/history/hist_6_ind_03.svg",
-        "explanation": "Työväenliike vaati lyhyempää työaikaa, parempaa palkkaa ja äänioikeutta. Yhdessä toimiminen antoi työläisille neuvotteluvoimaa."
-      },
-      {
-        "id": "hist_7_18",
-        "question": "Kuka kirjoitti yhdessä Friedrich Engelsin kanssa Kommunistisen manifestin vuonna 1848?",
-        "options": [
-          "Karl Marx",
-          "Adam Smith",
-          "Charles Darwin",
-          "Otto von Bismarck"
-        ],
-        "correct": "Karl Marx",
-        "imageUrl": "images/history/hist_7_18.svg",
-        "explanation": "Marx arvosteli kapitalismia ja ennusti työläisten nousevan vallankumoukseen. Hänen ajatuksensa vaikuttivat suuresti 1900-luvun historiaan."
-      },
-      {
         "id": "hist_7_19",
         "question": "Kuka luonnontieteilijä esitti evoluutioteorian kirjassaan Lajien synty vuonna 1859?",
         "options": [
@@ -1349,73 +612,6 @@
         "correct": "Charles Darwin",
         "imageUrl": "images/history/hist_7_19.svg",
         "explanation": "Darwinin mukaan lajit muuttuvat vähitellen luonnonvalinnan kautta. Teoria herätti aikanaan kiivasta keskustelua."
-      },
-      {
-        "id": "hist_7_20",
-        "question": "Mitä kansallisuusaate eli nationalismi 1800-luvulla tarkoitti?",
-        "options": [
-          "Ajatusta, että jokaisella kansalla tulisi olla oma valtio, kieli ja kulttuuri",
-          "Ajatusta, että kaikkien valtioiden pitäisi yhdistyä",
-          "Kuninkaan jumalallista valtaa",
-          "Maanviljelyn kieltämistä"
-        ],
-        "correct": "Ajatusta, että jokaisella kansalla tulisi olla oma valtio, kieli ja kulttuuri",
-        "imageUrl": "images/history/hist_7_20.svg",
-        "explanation": "Kansallisuusaate yhdisti ihmisiä yhteisen kielen, historian ja kulttuurin ympärille. Se johti esimerkiksi Italian ja Saksan yhdistymiseen."
-      },
-      {
-        "id": "hist_7_21",
-        "question": "Kuka Preussin pääministeri yhdisti Saksan keisarikunnaksi vuonna 1871?",
-        "options": [
-          "Otto von Bismarck",
-          "Giuseppe Garibaldi",
-          "Napoleon Bonaparte",
-          "Karl Marx"
-        ],
-        "correct": "Otto von Bismarck",
-        "imageUrl": "images/history/hist_7_21.svg",
-        "explanation": "Bismarckia kutsuttiin \"rautakansleriksi\". Hän yhdisti Saksan sotien ja taitavan diplomatian avulla."
-      },
-      {
-        "id": "hist_7_22",
-        "question": "Kuka vapaustaistelija johti punapaitoja Italian yhdistämisessä 1800-luvulla?",
-        "options": [
-          "Giuseppe Garibaldi",
-          "Otto von Bismarck",
-          "Leonardo da Vinci",
-          "Julius Caesar"
-        ],
-        "correct": "Giuseppe Garibaldi",
-        "imageUrl": "images/history/hist_7_22.svg",
-        "explanation": "Garibaldin joukot valtasivat Sisilian ja Etelä-Italian, ja Italian kuningaskunta perustettiin vuonna 1861."
-      },
-      {
-        "id": "hist_7_23",
-        "question": "Mitä Ison-Britannian siirtomaata kutsuttiin imperiumin kruununjalokiveksi?",
-        "options": [
-          "Intiaa",
-          "Kanadaa",
-          "Australiaa",
-          "Egyptiä"
-        ],
-        "correct": "Intiaa",
-        "imageUrl": "images/history/hist_6_39.svg",
-        "imageAlt": "Maapallo, jolle on pystytetty siirtomaavaltojen lippuja",
-        "explanation": "Intia oli väkirikas ja tuotti Britannialle paljon vaurautta, esimerkiksi puuvillaa ja teetä. Se itsenäistyi vuonna 1947."
-      },
-      {
-        "id": "hist_7_24",
-        "question": "Missä kaupungissa Euroopan suurvallat sopivat vuosina 1884–1885 Afrikan jakamisesta keskenään?",
-        "options": [
-          "Berliinissä",
-          "Helsingissä",
-          "Roomassa",
-          "Kairossa"
-        ],
-        "correct": "Berliinissä",
-        "imageUrl": "images/history/hist_6_39.svg",
-        "imageAlt": "Maapallo, jolle on pystytetty siirtomaavaltojen lippuja",
-        "explanation": "Berliinin konferenssissa afrikkalaisia ei kuultu lainkaan. Rajat vedettiin usein viivoittimella kansojen ja heimojen yli."
       },
       {
         "id": "hist_7_25",
@@ -1430,271 +626,6 @@
         "imageUrl": "images/history/hist_6_ind_02.svg",
         "imageAlt": "Höyryveturi kiskoilla",
         "explanation": "Ensimmäinen rata oli noin 100 kilometriä pitkä. Rautatiet nopeuttivat liikkumista ja edistivät teollisuuden kasvua."
-      },
-      {
-        "id": "hist_7_26",
-        "question": "Minä vuonna Suomi sai oman rahan, markan?",
-        "options": [
-          "1860",
-          "1809",
-          "1917",
-          "2002"
-        ],
-        "correct": "1860",
-        "imageUrl": "images/history/hist_7_26.svg",
-        "explanation": "Oma raha vahvisti Suomen asemaa erillisenä osana Venäjän keisarikuntaa. Markka oli käytössä euroon asti, vuoteen 2002."
-      },
-      {
-        "id": "hist_7_27",
-        "question": "Kuka keisari antoi vuonna 1863 kieliasetuksen, jonka mukaan suomesta tuli ruotsin rinnalle virallinen kieli?",
-        "options": [
-          "Aleksanteri II",
-          "Aleksanteri I",
-          "Nikolai II",
-          "Pietari Suuri"
-        ],
-        "correct": "Aleksanteri II",
-        "imageUrl": "images/history/hist_7_27.svg",
-        "explanation": "Aleksanteri II oli suomalaisten keskuudessa pidetty hallitsija. Hänen patsaansa seisoo Helsingin Senaatintorilla."
-      },
-      {
-        "id": "hist_7_28",
-        "question": "Ketä kutsutaan suomalaisen kansakoulun isäksi?",
-        "options": [
-          "Uno Cygnaeus",
-          "Elias Lönnrot",
-          "J. L. Runeberg",
-          "Mikael Agricola"
-        ],
-        "correct": "Uno Cygnaeus",
-        "imageUrl": "images/history/hist_7_28.svg",
-        "explanation": "Cygnaeus suunnitteli kansakoulujärjestelmän, jossa opetettiin myös käsitöitä. Kansakouluasetus annettiin vuonna 1866."
-      },
-      {
-        "id": "hist_7_29",
-        "question": "Mitkä vuodet tunnetaan Suomen suurina nälkävuosina, jolloin kymmeniätuhansia ihmisiä kuoli?",
-        "options": [
-          "1866–1868",
-          "1918–1920",
-          "1700–1702",
-          "1939–1940"
-        ],
-        "correct": "1866–1868",
-        "imageUrl": "images/history/hist_7_29.svg",
-        "explanation": "Katovuodet ja kylmät säät tuhosivat sadon. Nälkään ja tauteihin kuoli arviolta yli 100 000 ihmistä."
-      },
-      {
-        "id": "hist_7_30",
-        "question": "Mikä torppari oli?",
-        "options": [
-          "Vuokraviljelijä, joka maksoi vuokransa usein tekemällä töitä talolle",
-          "Kaupungin pormestari",
-          "Kirkon pappi",
-          "Laivan kapteeni"
-        ],
-        "correct": "Vuokraviljelijä, joka maksoi vuokransa usein tekemällä töitä talolle",
-        "imageUrl": "images/history/hist_7_30.svg",
-        "explanation": "Torpparit viljelivät talon maata omassa torpassaan. Torpparikysymys ratkaistiin vasta itsenäisessä Suomessa vuonna 1918, kun torppia sai lunastaa omiksi."
-      },
-      {
-        "id": "hist_7_31",
-        "question": "Mihin suuri osa suomalaisista siirtolaisista muutti 1800-luvun lopulla ja 1900-luvun alussa?",
-        "options": [
-          "Pohjois-Amerikkaan",
-          "Australiaan",
-          "Japaniin",
-          "Etelämantereelle"
-        ],
-        "correct": "Pohjois-Amerikkaan",
-        "imageUrl": "images/history/hist_6_18.svg",
-        "imageAlt": "Purjelaiva satamassa",
-        "explanation": "Noin 300 000 suomalaista muutti Yhdysvaltoihin ja Kanadaan työn ja paremman elämän perässä."
-      },
-      {
-        "id": "hist_7_32",
-        "question": "Kuka taiteilija maalasi Kalevala-aiheisia teoksia, kuten Sammon puolustuksen?",
-        "options": [
-          "Akseli Gallen-Kallela",
-          "Albert Edelfelt",
-          "Leonardo da Vinci",
-          "Helene Schjerfbeck"
-        ],
-        "correct": "Akseli Gallen-Kallela",
-        "imageUrl": "images/history/hist_6_35.svg",
-        "imageAlt": "Kantele",
-        "explanation": "Gallen-Kallela oli kansallisromantiikan tärkeimpiä taiteilijoita. Hän kuvasi Kalevalan sankareita voimakkain värein."
-      },
-      {
-        "id": "hist_7_33",
-        "question": "Mikä vuonna 1899 annettu asiakirja aloitti ensimmäisen sortokauden?",
-        "options": [
-          "Helmikuun manifesti",
-          "Itsenäisyysjulistus",
-          "Kalevala",
-          "Haminan rauhansopimus"
-        ],
-        "correct": "Helmikuun manifesti",
-        "imageUrl": "images/history/hist_6_40.svg",
-        "imageAlt": "Asiakirja, sinetti ja sulkakynä",
-        "explanation": "Manifestin mukaan Venäjän lait saattoivat koskea Suomea ilman Suomen omien valtiopäivien hyväksyntää. Suomalaiset kokivat sen laittomaksi."
-      },
-      {
-        "id": "hist_7_34",
-        "question": "Mikä oli vuonna 1899 kerätty suuri adressi?",
-        "options": [
-          "Keisarille viety vetoomus, jossa oli yli 500 000 nimeä",
-          "Uusi suomalainen sanomalehti",
-          "Suomen ensimmäinen kirja",
-          "Rautatien rakennussuunnitelma"
-        ],
-        "correct": "Keisarille viety vetoomus, jossa oli yli 500 000 nimeä",
-        "imageUrl": "images/history/hist_6_40.svg",
-        "imageAlt": "Asiakirja, sinetti ja sulkakynä",
-        "explanation": "Nimiä kerättiin kahdessa viikossa ympäri maata hiihtäen ja kävellen. Keisari Nikolai II ei kuitenkaan ottanut lähetystöä vastaan."
-      },
-      {
-        "id": "hist_7_35",
-        "question": "Mikä vuonna 1905 tapahtunut koko maan kattava lakko johti eduskuntauudistukseen?",
-        "options": [
-          "Suurlakko",
-          "Ranskan vallankumous",
-          "Talvisota",
-          "Bastiljin valtaus"
-        ],
-        "correct": "Suurlakko",
-        "imageUrl": "images/history/hist_7_35.svg",
-        "explanation": "Suurlakon aikana Suomessa pysähtyi lähes kaikki. Lakko pakotti keisarin myöntymään uudistuksiin."
-      },
-      {
-        "id": "hist_7_36",
-        "question": "Minä vuonna suomalaiset naiset saivat äänioikeuden ja oikeuden asettua ehdolle vaaleissa ensimmäisinä Euroopassa?",
-        "options": [
-          "1906",
-          "1809",
-          "1863",
-          "1945"
-        ],
-        "correct": "1906",
-        "imageUrl": "images/history/hist_6_07.svg",
-        "imageAlt": "Kansalaiset äänestävät kädet ylhäällä",
-        "explanation": "Vuoden 1906 eduskuntauudistuksessa kaikki aikuiset saivat yhtäläisen äänioikeuden. Vuonna 1907 eduskuntaan valittiin 19 naista."
-      },
-      {
-        "id": "hist_7_37",
-        "question": "Kuinka monesta säädystä vanhat valtiopäivät koostuivat ennen vuoden 1906 eduskuntauudistusta?",
-        "options": [
-          "Neljästä",
-          "Kahdesta",
-          "Kymmenestä",
-          "Yhdestä"
-        ],
-        "correct": "Neljästä",
-        "imageUrl": "images/history/hist_7_37.svg",
-        "explanation": "Säätyjä olivat aatelisto, papisto, porvaristo ja talonpojat. Suurella osalla kansasta, kuten torppareilla ja työläisillä, ei ollut edustusta."
-      },
-      {
-        "id": "hist_7_38",
-        "question": "Minkä tapahtuman Sarajevossa kesäkuussa 1914 katsotaan laukaisseen ensimmäisen maailmansodan?",
-        "options": [
-          "Itävalta-Unkarin kruununperillisen murhan",
-          "Berliinin muurin murtumisen",
-          "Kuninkaan kruunajaisten",
-          "Suuren tulipalon"
-        ],
-        "correct": "Itävalta-Unkarin kruununperillisen murhan",
-        "imageUrl": "images/history/hist_7_38.svg",
-        "explanation": "Arkkiherttua Frans Ferdinandin murha johti sodanjulistuksiin, ja liittosuhteiden vuoksi suurvallat vetäytyivät sotaan yksi toisensa jälkeen."
-      },
-      {
-        "id": "hist_7_39",
-        "question": "Millaista sodankäyntiä ensimmäisen maailmansodan länsirintamalla tyypillisesti käytiin?",
-        "options": [
-          "Juoksuhautasotaa",
-          "Ritarien kaksintaisteluja",
-          "Pelkkää merisotaa",
-          "Taisteluja jousilla ja nuolilla"
-        ],
-        "correct": "Juoksuhautasotaa",
-        "imageUrl": "images/history/hist_7_39.svg",
-        "explanation": "Sotilaat kaivautuivat pitkiin juoksuhautoihin. Rintamalinjat liikkuivat vuosien ajan vain vähän, vaikka taisteluissa kuoli miljoonia."
-      },
-      {
-        "id": "hist_7_40",
-        "question": "Kuka johti bolševikkeja, jotka nousivat valtaan Venäjällä lokakuun vallankumouksessa 1917?",
-        "options": [
-          "Vladimir Lenin",
-          "Nikolai II",
-          "Aleksanteri II",
-          "Napoleon Bonaparte"
-        ],
-        "correct": "Vladimir Lenin",
-        "imageUrl": "images/history/hist_7_40.svg",
-        "explanation": "Bolševikit perustivat myöhemmin Neuvostoliiton. Venäjän sekasorto antoi Suomelle tilaisuuden julistautua itsenäiseksi."
-      },
-      {
-        "id": "hist_7_41",
-        "question": "Minä päivänä Suomen eduskunta hyväksyi itsenäisyysjulistuksen?",
-        "options": [
-          "6. joulukuuta 1917",
-          "1. toukokuuta 1905",
-          "14. heinäkuuta 1789",
-          "29. maaliskuuta 1809"
-        ],
-        "correct": "6. joulukuuta 1917",
-        "imageUrl": "images/history/hist_7_41.svg",
-        "explanation": "Itsenäisyysjulistuksen hyväksymispäivää juhlitaan Suomen itsenäisyyspäivänä. Neuvosto-Venäjä tunnusti itsenäisyyden 31.12.1917."
-      },
-      {
-        "id": "hist_7_42",
-        "question": "Mikä ranskalainen kuningas tunnettiin Aurinkokuninkaana ja rakennutti Versailles’n loistolinnan?",
-        "options": [
-          "Ludvig XIV",
-          "Ludvig XVI",
-          "Napoleon Bonaparte",
-          "Kaarle Suuri"
-        ],
-        "correct": "Ludvig XIV",
-        "imageUrl": "images/history/hist_7_42.svg",
-        "explanation": "Ludvig XIV hallitsi yli 70 vuotta (1643–1715). Versailles’n palatsi oli hänen valtansa ja Ranskan loiston näyteikkuna."
-      },
-      {
-        "id": "hist_7_43",
-        "question": "Mitä hallitsijan rajatonta valtaa, joka ei ollut sidottu kansan tahtoon, kutsuttiin 1600–1700-luvuilla?",
-        "options": [
-          "Yksinvallaksi eli absolutismiksi",
-          "Demokratiaksi",
-          "Vallan kolmijaoksi",
-          "Parlamentarismiksi"
-        ],
-        "correct": "Yksinvallaksi eli absolutismiksi",
-        "imageUrl": "images/history/hist_7_43.svg",
-        "explanation": "Yksinvaltias sääti lait, keräsi verot ja johti armeijaa. Hallitsijan uskottiin saaneen valtansa Jumalalta."
-      },
-      {
-        "id": "hist_7_44",
-        "question": "Kuka Venäjän tsaari perusti Pietarin kaupungin vuonna 1703 ja uudisti Venäjää länsimaiseen suuntaan?",
-        "options": [
-          "Pietari Suuri",
-          "Nikolai II",
-          "Aleksanteri I",
-          "Iivana Julma"
-        ],
-        "correct": "Pietari Suuri",
-        "imageUrl": "images/history/hist_7_44.svg",
-        "explanation": "Pietari Suuri voitti Ruotsin suuressa Pohjan sodassa. Pietarista tuli Venäjän uusi pääkaupunki ja \"ikkuna Eurooppaan\"."
-      },
-      {
-        "id": "hist_7_45",
-        "question": "Mikä Ranskan vallankumouksen aikana vuonna 1789 hyväksytty asiakirja julisti ihmisten syntyvän vapaina ja tasa-arvoisina?",
-        "options": [
-          "Ihmis- ja kansalaisoikeuksien julistus",
-          "Helmikuun manifesti",
-          "Kommunistinen manifesti",
-          "Magna Carta"
-        ],
-        "correct": "Ihmis- ja kansalaisoikeuksien julistus",
-        "imageUrl": "images/history/hist_7_45.svg",
-        "explanation": "Julistus perustui valistuksen ajatuksiin. Se vaikutti myöhemmin YK:n ihmisoikeuksien julistukseen vuonna 1948."
       },
       {
         "id": "hist_7_46",
@@ -1736,32 +667,6 @@
         "explanation": "Orville ja Wilbur Wrightin ensimmäinen lento Kitty Hawkissa kesti vain 12 sekuntia. Montgolfierin veljekset puolestaan lennättivät kuumailmapalloja."
       },
       {
-        "id": "hist_7_49",
-        "question": "Mikä kaupunki määrättiin Suomen pääkaupungiksi vuonna 1812 Turun sijaan?",
-        "options": [
-          "Helsinki",
-          "Tampere",
-          "Viipuri",
-          "Porvoo"
-        ],
-        "correct": "Helsinki",
-        "imageUrl": "images/history/hist_7_49.svg",
-        "explanation": "Keisari Aleksanteri I halusi pääkaupungin lähemmäs Pietaria ja kauemmas Ruotsista. Helsingin keskusta rakennettiin uudelleen empiretyyliin."
-      },
-      {
-        "id": "hist_7_50",
-        "question": "Mikä suuronnettomuus tuhosi suurimman osan Turusta syksyllä 1827?",
-        "options": [
-          "Turun palo",
-          "Maanjäristys",
-          "Tulva",
-          "Isoviha"
-        ],
-        "correct": "Turun palo",
-        "imageUrl": "images/history/hist_6_29.svg",
-        "explanation": "Palon jälkeen myös yliopisto siirrettiin Turusta Helsinkiin vuonna 1828."
-      },
-      {
         "id": "hist_7_51",
         "question": "Mikä vuonna 1856 avattu kanava yhdisti Saimaan järvialueen Suomenlahteen?",
         "options": [
@@ -1775,82 +680,394 @@
         "explanation": "Saimaan kanava helpotti puutavaran ja muiden tuotteiden kuljettamista Itä-Suomesta maailmalle Viipurin kautta."
       },
       {
-        "id": "hist_7_52",
-        "question": "Kuka sävelsi Maamme-laulun, joka esitettiin ensimmäisen kerran ylioppilaiden kevätjuhlassa vuonna 1848?",
+        "id": "hist_7_58",
+        "question": "Kuka italialainen tiedemies havaitsi kaukoputkellaan Jupiterin kuut vuonna 1610?",
         "options": [
-          "Fredrik Pacius",
-          "Jean Sibelius",
-          "Johan Ludvig Runeberg",
-          "Elias Lönnrot"
+          "Galileo Galilei",
+          "Isaac Newton",
+          "Leonardo da Vinci",
+          "Kristoffer Kolumbus"
         ],
-        "correct": "Fredrik Pacius",
-        "imageUrl": "images/history/hist_7_52.svg",
-        "explanation": "Maammen sanat kirjoitti J. L. Runeberg ja sävellyksen Fredrik Pacius. Siitä tuli vähitellen Suomen kansallislaulu."
+        "correct": "Galileo Galilei",
+        "imageUrl": "images/history/hist_7_58.svg",
+        "explanation": "Galileo paransi kaukoputkea ja tutki taivasta. Havainnot tukivat ajatusta, että Maa kiertää Aurinkoa."
       },
       {
-        "id": "hist_7_53",
-        "question": "Kuka oli Venäjän viimeinen keisari, jonka aikana Suomessa elettiin sortokausia ja joka luopui vallasta vuonna 1917?",
+        "id": "hist_7_59",
+        "question": "Minkä laitteen Blaise Pascal rakensi 1640-luvulla auttaakseen isäänsä verojen laskemisessa?",
         "options": [
-          "Nikolai II",
-          "Aleksanteri II",
-          "Pietari Suuri",
-          "Vladimir Lenin"
+          "Mekaanisen laskukoneen",
+          "Höyrykoneen",
+          "Kaukoputken",
+          "Lämpömittarin"
         ],
-        "correct": "Nikolai II",
-        "imageUrl": "images/history/hist_7_53.svg",
-        "explanation": "Nikolai II luopui vallasta maaliskuun vallankumouksessa 1917. Hänen aikanaan Suomen autonomiaa pyrittiin kaventamaan venäläistämisellä."
+        "correct": "Mekaanisen laskukoneen",
+        "imageUrl": "images/history/hist_7_59.svg",
+        "explanation": "Laskukone osasi laskea yhteen ja vähentää hammasrattaiden avulla. Se oli tietokoneiden kaukainen esi-isä."
       },
       {
-        "id": "hist_7_54",
-        "question": "Kenet Eugen Schauman ampui Helsingissä vuonna 1904?",
+        "id": "hist_7_60",
+        "question": "Mitä Evangelista Torricellin vuonna 1643 keksimällä barometrilla mitataan?",
         "options": [
-          "Kenraalikuvernööri Nikolai Bobrikovin",
-          "Keisari Nikolai II:n",
-          "J. V. Snellmanin",
-          "Keisari Aleksanteri II:n"
+          "Ilmanpainetta",
+          "Lämpötilaa",
+          "Tuulen nopeutta",
+          "Maanjäristyksiä"
         ],
-        "correct": "Kenraalikuvernööri Nikolai Bobrikovin",
-        "imageUrl": "images/history/hist_7_54.svg",
-        "explanation": "Bobrikov oli ensimmäisen sortokauden venäläistämispolitiikan johtohahmo. Schauman ampui myös itsensä heti teon jälkeen."
+        "correct": "Ilmanpainetta",
+        "imageUrl": "images/history/hist_7_60.svg",
+        "explanation": "Ilmanpaineen muutoksista voi ennustaa säätä. Barometri oli tärkeä keksintö sääennusteiden kehitykselle."
       },
       {
-        "id": "hist_7_55",
-        "question": "Kuinka monta kansanedustajaa valittiin Suomen ensimmäiseen yksikamariseen eduskuntaan vuonna 1907?",
+        "id": "hist_7_61",
+        "question": "Mitä hollantilainen Antoni van Leeuwenhoek näki ensimmäisenä ihmisenä 1670-luvulla itse rakentamallaan mikroskoopilla?",
         "options": [
-          "200",
-          "100",
-          "50",
-          "400"
+          "Bakteereja ja muita pieneliöitä",
+          "Jupiterin kuut",
+          "Atomeja",
+          "Sähkövirran"
         ],
-        "correct": "200",
-        "imageUrl": "images/history/hist_7_55.svg",
-        "explanation": "Eduskunnassa on ollut 200 kansanedustajaa vuodesta 1907 lähtien. Jo ensimmäisessä eduskunnassa istui 19 naista."
+        "correct": "Bakteereja ja muita pieneliöitä",
+        "imageUrl": "images/history/hist_7_61.svg",
+        "explanation": "Hän kutsui näkemiään pieneliöitä \"eläimenpoikasiksi\". Löytö avasi kokonaan uuden mikroskooppisen maailman."
       },
       {
-        "id": "hist_7_56",
-        "question": "Mitkä maat taistelivat ensimmäisessä maailmansodassa Saksan rinnalla keskusvaltoina?",
+        "id": "hist_7_62",
+        "question": "Kuka englantilainen tiedemies esitti painovoimalain vuonna 1687?",
         "options": [
-          "Itävalta-Unkari, Osmanien valtakunta ja Bulgaria",
-          "Ranska, Iso-Britannia ja Venäjä",
-          "Ruotsi, Norja ja Tanska",
-          "Yhdysvallat, Japani ja Italia"
+          "Isaac Newton",
+          "Galileo Galilei",
+          "Charles Darwin",
+          "James Watt"
         ],
-        "correct": "Itävalta-Unkari, Osmanien valtakunta ja Bulgaria",
-        "imageUrl": "images/history/hist_7_39.svg",
-        "explanation": "Keskusvaltoja vastaan taistelivat ympärysvallat, kuten Ranska, Iso-Britannia ja Venäjä. Yhdysvallat liittyi niiden puolelle vuonna 1917."
+        "correct": "Isaac Newton",
+        "imageUrl": "images/history/hist_7_62.svg",
+        "explanation": "Tarinan mukaan omenan putoaminen sai Newtonin pohtimaan painovoimaa. Hän selitti, miksi planeetat kiertävät Aurinkoa."
       },
       {
-        "id": "hist_7_57",
-        "question": "Missä maassa suomalaiset jääkärit saivat salaa sotilaskoulutuksen ensimmäisen maailmansodan aikana?",
+        "id": "hist_7_63",
+        "question": "Kuka ruotsalainen tiedemies kehitti vuonna 1742 lämpötila-asteikon, jota käytämme Suomessa yhä?",
         "options": [
-          "Saksassa",
-          "Ruotsissa",
-          "Venäjällä",
-          "Ranskassa"
+          "Anders Celsius",
+          "Daniel Fahrenheit",
+          "Alfred Nobel",
+          "Carl von Linné"
         ],
-        "correct": "Saksassa",
-        "imageUrl": "images/history/hist_7_39.svg",
-        "explanation": "Noin 2000 suomalaista nuorta miestä lähti salaa Saksaan. Tavoitteena oli irrottaa Suomi Venäjästä, ja jääkärit palasivat Suomeen 1918."
+        "correct": "Anders Celsius",
+        "imageUrl": "images/history/hist_9_39.svg",
+        "explanation": "Celsiuksen asteikossa vesi jäätyy nollassa ja kiehuu sadassa asteessa. Alun perin asteikko oli tosin toisin päin."
+      },
+      {
+        "id": "hist_7_64",
+        "question": "Minkä keksinnön Benjamin Franklin teki tutkittuaan salamaa leijan avulla 1700-luvulla?",
+        "options": [
+          "Ukkosenjohdattimen",
+          "Hehkulampun",
+          "Lennättimen",
+          "Pariston"
+        ],
+        "correct": "Ukkosenjohdattimen",
+        "imageUrl": "images/history/hist_7_64.svg",
+        "explanation": "Ukkosenjohdatin johtaa salaman maahan, jolloin rakennus ei syty palamaan. Se pelasti lukemattomia taloja ja kirkkoja."
+      },
+      {
+        "id": "hist_7_65",
+        "question": "Kuka englantilainen lääkäri kehitti vuonna 1796 ensimmäisen rokotteen isorokkoa vastaan?",
+        "options": [
+          "Edward Jenner",
+          "Louis Pasteur",
+          "Alexander Fleming",
+          "Florence Nightingale"
+        ],
+        "correct": "Edward Jenner",
+        "imageUrl": "images/history/hist_7_65.svg",
+        "explanation": "Jenner huomasi, että lehmärokkoa sairastaneet eivät saaneet isorokkoa. Rokotteiden ansiosta isorokko on nykyään hävitetty maailmasta."
+      },
+      {
+        "id": "hist_7_66",
+        "question": "Minkä italialainen Alessandro Volta keksi vuonna 1800?",
+        "options": [
+          "Sähköpariston",
+          "Hehkulampun",
+          "Radion",
+          "Kompassin"
+        ],
+        "correct": "Sähköpariston",
+        "imageUrl": "images/history/hist_7_66.svg",
+        "explanation": "Voltan paristo tuotti ensimmäistä kertaa tasaista sähkövirtaa. Jännitteen yksikkö voltti on nimetty hänen mukaansa."
+      },
+      {
+        "id": "hist_7_67",
+        "question": "Mikä kulkuneuvo yleistyi Robert Fultonin vuonna 1807 rakentaman aluksen myötä?",
+        "options": [
+          "Höyrylaiva",
+          "Purjelentokone",
+          "Sukellusvene",
+          "Polkupyörä"
+        ],
+        "correct": "Höyrylaiva",
+        "imageUrl": "images/history/hist_7_67.svg",
+        "explanation": "Höyrylaiva pystyi kulkemaan vastavirtaan ja tuulesta riippumatta. Se nopeutti matkustamista joilla ja merillä."
+      },
+      {
+        "id": "hist_7_68",
+        "question": "Mikä 1800-luvun alussa keksitty tapa mahdollisti ruoan säilyttämisen kuukausia tiiviisti suljetussa astiassa?",
+        "options": [
+          "Säilykkeet",
+          "Pakastin",
+          "Mikroaaltouuni",
+          "Jääkaappi"
+        ],
+        "correct": "Säilykkeet",
+        "imageUrl": "images/history/hist_7_68.svg",
+        "explanation": "Ranskalainen Nicolas Appert keksi säilöä ruokaa kuumentamalla sen suljetuissa astioissa. Peltipurkit yleistyivät pian merimiesten ja sotilaiden muonana."
+      },
+      {
+        "id": "hist_7_69",
+        "question": "Minkä kirjoitusjärjestelmän ranskalainen Louis Braille kehitti 1820-luvulla?",
+        "options": [
+          "Sokeiden pistekirjoituksen",
+          "Pikakirjoituksen",
+          "Morseaakkoset",
+          "Nuottikirjoituksen"
+        ],
+        "correct": "Sokeiden pistekirjoituksen",
+        "imageUrl": "images/history/hist_7_69.svg",
+        "explanation": "Braille sokeutui itse lapsena. Pistekirjoitusta luetaan sormilla tunnustelemalla, ja sitä käytetään yhä kaikkialla maailmassa."
+      },
+      {
+        "id": "hist_7_70",
+        "question": "Kuka skotlantilainen perusti Tampereelle vuonna 1820 puuvillatehtaan, josta kasvoi Suomen suurin teollisuuslaitos?",
+        "options": [
+          "James Finlayson",
+          "James Watt",
+          "Henry Ford",
+          "Fredrik Idestam"
+        ],
+        "correct": "James Finlayson",
+        "imageUrl": "images/history/hist_8_05.svg",
+        "explanation": "Tammerkosken vesivoima pyöritti tehtaan koneita. Tampereesta tuli Suomen tärkein teollisuuskaupunki."
+      },
+      {
+        "id": "hist_7_71",
+        "question": "Mitä englantilainen Michael Faraday keksi 1830-luvulla?",
+        "options": [
+          "Miten liike ja magneetti saadaan tuottamaan sähköä",
+          "Miten paperia valmistetaan puusta",
+          "Miten valokuva otetaan",
+          "Miten rokote tehdään"
+        ],
+        "correct": "Miten liike ja magneetti saadaan tuottamaan sähköä",
+        "imageUrl": "images/history/hist_7_71.svg",
+        "explanation": "Faradayn löytö on sähkögeneraattorien ja sähkömoottorien perusta. Lähes kaikki sähkö tuotetaan yhä hänen keksimällään periaatteella."
+      },
+      {
+        "id": "hist_7_72",
+        "question": "Minkä merkkijärjestelmän Samuel Morse kehitti lennätinviestejä varten?",
+        "options": [
+          "Pisteistä ja viivoista koostuvat morseaakkoset",
+          "Pistekirjoituksen",
+          "Hieroglyfit",
+          "Viivakoodin"
+        ],
+        "correct": "Pisteistä ja viivoista koostuvat morseaakkoset",
+        "imageUrl": "images/history/hist_7_72.svg",
+        "explanation": "Esimerkiksi hätäviesti SOS on morseaakkosilla kolme pistettä, kolme viivaa ja kolme pistettä."
+      },
+      {
+        "id": "hist_7_73",
+        "question": "Mitä Charles Goodyear keksi vuonna 1839 kuumentamalla kumia rikin kanssa?",
+        "options": [
+          "Kestävän kumin, josta voitiin tehdä esimerkiksi renkaita",
+          "Muovin",
+          "Nailonin",
+          "Lasin"
+        ],
+        "correct": "Kestävän kumin, josta voitiin tehdä esimerkiksi renkaita",
+        "imageUrl": "images/history/hist_7_73.svg",
+        "explanation": "Käsittelemätön luonnonkumi suli kuumalla ja haurastui pakkasella. Vulkanoitu kumi mahdollisti myöhemmin autonrenkaat ja kumisaappaat."
+      },
+      {
+        "id": "hist_7_74",
+        "question": "Mikä keksintö otettiin käyttöön Isossa-Britanniassa vuonna 1840 kirjeiden postimaksuksi?",
+        "options": [
+          "Postimerkki",
+          "Sähköposti",
+          "Lennätin",
+          "Postinumero"
+        ],
+        "correct": "Postimerkki",
+        "imageUrl": "images/history/hist_7_74.svg",
+        "explanation": "Ensimmäisessä postimerkissä oli kuningatar Viktorian kuva. Kirjeiden lähettäminen halpeni ja yleistyi nopeasti."
+      },
+      {
+        "id": "hist_7_75",
+        "question": "Mikä 1840-luvulla käyttöön otettu keksintö teki leikkauksista kivuttomia?",
+        "options": [
+          "Nukutus eli anestesia",
+          "Röntgenkuvaus",
+          "Penisilliini",
+          "Kipsi"
+        ],
+        "correct": "Nukutus eli anestesia",
+        "imageUrl": "images/history/hist_7_75.svg",
+        "explanation": "Ennen nukutusta potilaat olivat leikkauksissa hereillä. Eetterillä nukuttaminen mullisti kirurgian."
+      },
+      {
+        "id": "hist_7_76",
+        "question": "Mitä Elisha Otis keksi 1850-luvulla, mikä teki pilvenpiirtäjät mahdollisiksi?",
+        "options": [
+          "Turvallisen hissin, joka ei putoa köyden katketessa",
+          "Teräsbetonin",
+          "Liukuportaat",
+          "Sähkövalon"
+        ],
+        "correct": "Turvallisen hissin, joka ei putoa köyden katketessa",
+        "imageUrl": "images/history/hist_7_76.svg",
+        "explanation": "Otis esitteli keksintöään katkaisemalla hissin köyden yleisön edessä. Hissi pysähtyi turvajarrun ansiosta."
+      },
+      {
+        "id": "hist_7_77",
+        "question": "Mistä raaka-aineesta paperia alettiin valmistaa 1800-luvulla, mikä loi pohjan Suomen metsäteollisuudelle?",
+        "options": [
+          "Puusta",
+          "Kivestä",
+          "Villasta",
+          "Savesta"
+        ],
+        "correct": "Puusta",
+        "imageUrl": "images/history/hist_7_77.svg",
+        "explanation": "Aiemmin paperia tehtiin vanhoista lumpuista eli kangasrievuista. Puusta valmistettu paperi oli halpaa, ja sanomalehdet yleistyivät."
+      },
+      {
+        "id": "hist_7_78",
+        "question": "Kuka ranskalainen tiedemies keksi 1860-luvulla, että kuumentaminen tappaa maidon ja viinin bakteerit?",
+        "options": [
+          "Louis Pasteur",
+          "Edward Jenner",
+          "Marie Curie",
+          "Charles Darwin"
+        ],
+        "correct": "Louis Pasteur",
+        "imageUrl": "images/history/hist_7_78.svg",
+        "explanation": "Menetelmää kutsutaan pastöroinniksi. Pasteur osoitti myös, että monet taudit johtuvat pieneliöistä."
+      },
+      {
+        "id": "hist_7_79",
+        "question": "Minkä ruotsalainen Alfred Nobel keksi vuonna 1867?",
+        "options": [
+          "Dynamiitin",
+          "Ruudin",
+          "Höyrykoneen",
+          "Hehkulampun"
+        ],
+        "correct": "Dynamiitin",
+        "imageUrl": "images/history/hist_7_79.svg",
+        "explanation": "Dynamiittia käytettiin esimerkiksi tunneleiden ja kanavien räjäyttämiseen. Omaisuudellaan Nobel perusti Nobelin palkinnot."
+      },
+      {
+        "id": "hist_7_80",
+        "question": "Kuka venäläinen kemisti laati vuonna 1869 alkuaineiden jaksollisen järjestelmän?",
+        "options": [
+          "Dmitri Mendelejev",
+          "Alfred Nobel",
+          "Marie Curie",
+          "Isaac Newton"
+        ],
+        "correct": "Dmitri Mendelejev",
+        "imageUrl": "images/history/hist_7_80.svg",
+        "explanation": "Mendelejev jätti taulukkoonsa aukkoja alkuaineille, joita ei vielä tunnettu. Ne löydettiin myöhemmin juuri niin kuin hän oli ennustanut."
+      },
+      {
+        "id": "hist_7_81",
+        "question": "Minkä laitteen Thomas Edison keksi vuonna 1877 äänen tallentamiseen ja toistamiseen?",
+        "options": [
+          "Fonografin",
+          "Radion",
+          "Puhelimen",
+          "Television"
+        ],
+        "correct": "Fonografin",
+        "imageUrl": "images/history/hist_7_81.svg",
+        "explanation": "Fonografi tallensi äänen urina pyörivälle lieriölle. Ensimmäiseksi Edison äänitti lastenlaulun."
+      },
+      {
+        "id": "hist_7_82",
+        "question": "Missä suomalaisessa kaupungissa syttyi vuonna 1882 Pohjoismaiden ensimmäinen sähkövalo tehdaskäytössä?",
+        "options": [
+          "Tampereella",
+          "Turussa",
+          "Oulussa",
+          "Porvoossa"
+        ],
+        "correct": "Tampereella",
+        "imageUrl": "images/history/hist_7_82.svg",
+        "explanation": "Sähkölamput sytytettiin Finlaysonin tehtaan kutomosaliin. Ne olivat turvallisempia kuin tulipaloja aiheuttaneet öljylamput."
+      },
+      {
+        "id": "hist_7_83",
+        "question": "Kuka saksalainen rakensi vuonna 1886 ensimmäisen bensiinimoottorilla kulkevan auton?",
+        "options": [
+          "Karl Benz",
+          "Henry Ford",
+          "Rudolf Diesel",
+          "James Watt"
+        ],
+        "correct": "Karl Benz",
+        "imageUrl": "images/history/hist_7_83.svg",
+        "explanation": "Benzin kolmipyöräinen auto kulki noin 16 kilometriä tunnissa. Hänen vaimonsa Bertha teki sillä ensimmäisen pitkän automatkan."
+      },
+      {
+        "id": "hist_7_84",
+        "question": "Mikä vuonna 1889 valmistunut rautarakennelma oli pitkään maailman korkein rakennus?",
+        "options": [
+          "Eiffel-torni",
+          "Big Ben",
+          "Vapaudenpatsas",
+          "Pisan torni"
+        ],
+        "correct": "Eiffel-torni",
+        "imageUrl": "images/history/hist_7_84.svg",
+        "explanation": "Torni rakennettiin Pariisin maailmannäyttelyyn esittelemään raudan ja tekniikan mahdollisuuksia. Monet pariisilaiset pitivät sitä aluksi rumana."
+      },
+      {
+        "id": "hist_7_85",
+        "question": "Mitkä ranskalaiset veljekset näyttivät vuonna 1895 ensimmäisen maksullisen elokuvanäytöksen?",
+        "options": [
+          "Lumièren veljekset",
+          "Wrightin veljekset",
+          "Grimmin veljekset",
+          "Marxin veljekset"
+        ],
+        "correct": "Lumièren veljekset",
+        "imageUrl": "images/history/hist_7_85.svg",
+        "explanation": "Yksi ensimmäisistä elokuvista näytti junan saapumista asemalle. Tarinan mukaan osa yleisöstä säikähti junaa."
+      },
+      {
+        "id": "hist_7_86",
+        "question": "Kuka saksalainen fyysikko löysi vuonna 1895 säteet, joilla voi kuvata ihmisen luut?",
+        "options": [
+          "Wilhelm Röntgen",
+          "Albert Einstein",
+          "Louis Pasteur",
+          "Alessandro Volta"
+        ],
+        "correct": "Wilhelm Röntgen",
+        "imageUrl": "images/history/hist_7_86.svg",
+        "explanation": "Ensimmäinen röntgenkuva esitti Röntgenin vaimon kättä ja sormusta. Röntgenkuvaus mullisti lääketieteen nopeasti."
+      },
+      {
+        "id": "hist_7_87",
+        "question": "Kuka italialainen keksijä kehitti 1890-luvulla langattoman radiolennättimen?",
+        "options": [
+          "Guglielmo Marconi",
+          "Alexander Graham Bell",
+          "Samuel Morse",
+          "Thomas Edison"
+        ],
+        "correct": "Guglielmo Marconi",
+        "imageUrl": "images/history/hist_7_87.svg",
+        "explanation": "Vuonna 1901 Marconin radioviesti ylitti Atlantin. Radiosta tuli pian laivojen tärkein hätäviestin väline."
       }
     ],
     "8": [
@@ -1868,865 +1085,514 @@
         "explanation": "Teollinen vallankumous siirsi monia töitä maataloudesta teollisuuteen ja kasvatti kaupunkien väestöä."
       },
       {
-        "id": "hist_8_02",
-        "question": "Kuka johti senaattia, joka antoi Suomen itsenäisyysjulistuksen joulukuussa 1917?",
+        "id": "hist_8_61",
+        "question": "Mitä amerikkalainen Willis Carrier keksi vuonna 1902?",
         "options": [
-          "P. E. Svinhufvud",
-          "K. J. Ståhlberg",
-          "C. G. E. Mannerheim",
-          "Urho Kekkonen"
+          "Ilmastointilaitteen",
+          "Pölynimurin",
+          "Jääkaapin",
+          "Hehkulampun"
         ],
-        "correct": "P. E. Svinhufvud",
-        "imageUrl": "images/history/hist_7_41.svg",
-        "explanation": "Svinhufvudin senaatti antoi julistuksen eduskunnalle 4. joulukuuta, ja eduskunta hyväksyi sen 6. joulukuuta 1917."
+        "correct": "Ilmastointilaitteen",
+        "imageUrl": "images/history/hist_8_61.svg",
+        "explanation": "Ilmastointi kehitettiin alun perin kirjapainoon, jotta paperi ei kostuisi. Myöhemmin siitä tuli tavallinen kodeissa ja autoissa."
       },
       {
-        "id": "hist_8_03",
-        "question": "Mitkä osapuolet taistelivat toisiaan vastaan Suomen sisällissodassa vuonna 1918?",
+        "id": "hist_8_62",
+        "question": "Kuka fyysikko esitti vuonna 1905 suhteellisuusteorian ja kaavan E = mc²?",
         "options": [
-          "Valkoiset ja punaiset",
-          "Suomi ja Ruotsi",
-          "Talonpojat ja aatelisto",
-          "Siniset ja vihreät"
+          "Albert Einstein",
+          "Isaac Newton",
+          "Marie Curie",
+          "Niels Bohr"
         ],
-        "correct": "Valkoiset ja punaiset",
-        "imageUrl": "images/history/hist_8_03.svg",
-        "explanation": "Valkoisia tukivat porvaristo ja suuri osa talollisista, punaisia työläiset ja torpparit. Sota kesti tammikuusta toukokuuhun 1918."
+        "correct": "Albert Einstein",
+        "imageUrl": "images/history/hist_8_62.svg",
+        "explanation": "Einsteinin mukaan aika ja tila eivät ole kaikille samanlaisia. Hänen teoriansa ovat esimerkiksi satelliittipaikannuksen perusta."
       },
       {
-        "id": "hist_8_04",
-        "question": "Kuka johti valkoisten armeijaa Suomen sisällissodassa?",
+        "id": "hist_8_63",
+        "question": "Mikä ensimmäinen täysin keinotekoinen muovi keksittiin vuonna 1907?",
         "options": [
-          "C. G. E. Mannerheim",
-          "P. E. Svinhufvud",
-          "Vladimir Lenin",
-          "K. J. Ståhlberg"
+          "Bakeliitti",
+          "Nailon",
+          "Kumi",
+          "Lasi"
         ],
-        "correct": "C. G. E. Mannerheim",
-        "imageUrl": "images/history/hist_8_04.svg",
-        "explanation": "Mannerheim oli palvellut Venäjän armeijassa kenraalina. Myöhemmin hän johti Suomen armeijaa myös talvi- ja jatkosodassa."
+        "correct": "Bakeliitti",
+        "imageUrl": "images/history/hist_8_63.svg",
+        "explanation": "Bakeliitista tehtiin esimerkiksi puhelimia, radioita ja sähkökatkaisijoita. Muovien aikakausi oli alkanut."
       },
       {
-        "id": "hist_8_05",
-        "question": "Mikä oli Suomen sisällissodan suurin ja ratkaisevin taistelu keväällä 1918?",
+        "id": "hist_8_64",
+        "question": "Mitä saksalainen Melitta Bentz keksi vuonna 1908 kotikeittiössään?",
         "options": [
-          "Tampereen taistelu",
-          "Waterloon taistelu",
-          "Talvisodan Suomussalmen taistelu",
-          "Porvoon taistelu"
+          "Kahvinsuodatinpaperin",
+          "Teepussin",
+          "Pakastimen",
+          "Leivänpaahtimen"
         ],
-        "correct": "Tampereen taistelu",
-        "imageUrl": "images/history/hist_8_05.svg",
-        "explanation": "Valkoiset valtasivat punaisten hallussa olleen Tampereen huhtikuun alussa 1918. Taistelun jälkeen punaisten tappio oli selvä."
+        "correct": "Kahvinsuodatinpaperin",
+        "imageUrl": "images/history/hist_8_64.svg",
+        "explanation": "Bentz teki ensimmäisen suodattimen poikansa koulupaperista. Suodatinkahvi on yhä Suomen suosituin tapa keittää kahvia."
       },
       {
-        "id": "hist_8_06",
-        "question": "Minkä maan joukot nousivat maihin Hankoon ja valtasivat Helsingin valkoisten tueksi keväällä 1918?",
+        "id": "hist_8_65",
+        "question": "Mitä Haberin ja Boschin keksimällä menetelmällä on valmistettu vuodesta 1909 lähtien?",
         "options": [
-          "Saksan",
-          "Ruotsin",
-          "Ison-Britannian",
-          "Venäjän"
+          "Keinolannoitetta ilman typestä",
+          "Bensiiniä öljystä",
+          "Terästä raudasta",
+          "Paperia puusta"
         ],
-        "correct": "Saksan",
-        "imageUrl": "images/history/hist_8_06.svg",
-        "explanation": "Saksalainen Itämeren divisioona valtasi Helsingin huhtikuussa 1918. Saksan tuki sitoi Suomen hetkeksi Saksan vaikutuspiiriin."
+        "correct": "Keinolannoitetta ilman typestä",
+        "imageUrl": "images/history/hist_8_65.svg",
+        "explanation": "Keinolannoitteiden ansiosta pelloilta saadaan paljon suurempia satoja. Ilman niitä maapallo ei pystyisi ruokkimaan nykyistä väestöään."
       },
       {
-        "id": "hist_8_07",
-        "question": "Mitä monille punaisille tapahtui sisällissodan päätyttyä?",
+        "id": "hist_8_66",
+        "question": "Kuka tiedemies sai Nobelin palkinnon sekä fysiikasta että kemiasta radioaktiivisuuden tutkimuksistaan?",
         "options": [
-          "Heidät suljettiin vankileireille, joilla tuhansia kuoli nälkään ja tauteihin",
-          "Heidät palkittiin mitaleilla",
-          "He muuttivat kaikki Ruotsiin",
-          "Heistä tuli senaattoreita"
+          "Marie Curie",
+          "Albert Einstein",
+          "Alfred Nobel",
+          "Lise Meitner"
         ],
-        "correct": "Heidät suljettiin vankileireille, joilla tuhansia kuoli nälkään ja tauteihin",
-        "imageUrl": "images/history/hist_8_07.svg",
-        "explanation": "Vankileireillä oli kymmeniätuhansia punavankeja. Sodan haavat jakoivat suomalaisia vielä vuosikymmeniä."
+        "correct": "Marie Curie",
+        "imageUrl": "images/history/hist_8_66.svg",
+        "explanation": "Curie oli ensimmäinen nainen, joka sai Nobelin palkinnon. Hän löysi alkuaineet polonium ja radium."
       },
       {
-        "id": "hist_8_08",
-        "question": "Minkä valtiomuodon Suomi sai vuoden 1919 hallitusmuodossa?",
+        "id": "hist_8_67",
+        "question": "Minkä \"uppoamattomaksi\" kutsutun matkustajalaivan haaksirikko vuonna 1912 johti uusiin turvallisuussääntöihin?",
         "options": [
-          "Tasavallan",
-          "Kuningaskunnan",
-          "Keisarikunnan",
-          "Diktatuurin"
+          "Titanicin",
+          "Mayflowerin",
+          "Estonian",
+          "Vasan"
         ],
-        "correct": "Tasavallan",
-        "imageUrl": "images/history/hist_7_04.svg",
-        "explanation": "Vuonna 1918 Suomelle valittiin jo saksalainen kuningas, mutta Saksan hävittyä maailmansodan hanke kaatui ja Suomesta tuli tasavalta."
+        "correct": "Titanicin",
+        "imageUrl": "images/history/hist_8_67.svg",
+        "explanation": "Pelastusveneitä ei ollut kaikille. Onnettomuuden jälkeen laivoille määrättiin veneet kaikille ja jatkuva radiopäivystys."
       },
       {
-        "id": "hist_8_09",
-        "question": "Kuka oli itsenäisen Suomen ensimmäinen presidentti?",
+        "id": "hist_8_68",
+        "question": "Mikä vaatteiden kiinnitin patentoitiin nykyisessä muodossaan vuonna 1913?",
         "options": [
-          "K. J. Ståhlberg",
-          "P. E. Svinhufvud",
-          "C. G. E. Mannerheim",
-          "Risto Ryti"
+          "Vetoketju",
+          "Tarranauha",
+          "Nappi",
+          "Hakaneula"
         ],
-        "correct": "K. J. Ståhlberg",
-        "imageUrl": "images/history/hist_7_04.svg",
-        "explanation": "Kaarlo Juho Ståhlberg oli hallitusmuodon pääarkkitehti ja toimi presidenttinä vuosina 1919–1925."
+        "correct": "Vetoketju",
+        "imageUrl": "images/history/hist_8_68.svg",
+        "explanation": "Vetoketjua käytettiin aluksi kengissä ja tupakkakukkaroissa. Vaatteisiin se yleistyi 1930-luvulla."
       },
       {
-        "id": "hist_8_10",
-        "question": "Minkä alueen Suomi sai Tarton rauhassa vuonna 1920, jolloin se ulottui Jäämerelle asti?",
+        "id": "hist_8_69",
+        "question": "Mikä keksintö alkoi ohjata autoliikennettä risteyksissä 1910- ja 1920-luvuilla?",
         "options": [
-          "Petsamon",
-          "Ahvenanmaan",
-          "Karjalan kannaksen",
-          "Viron"
+          "Sähköiset liikennevalot",
+          "Tutka",
+          "Nopeuskamera",
+          "Navigaattori"
         ],
-        "correct": "Petsamon",
-        "imageUrl": "images/history/hist_8_10.svg",
-        "explanation": "Tarton rauhassa Suomi ja Neuvosto-Venäjä sopivat rajastaan. Petsamo menetettiin toisen maailmansodan jälkeen."
+        "correct": "Sähköiset liikennevalot",
+        "imageUrl": "images/history/hist_8_69.svg",
+        "explanation": "Autojen määrän kasvaessa risteyksiin tarvittiin ohjausta. Punainen, keltainen ja vihreä valo tarkoittavat samaa lähes kaikkialla maailmassa."
       },
       {
-        "id": "hist_8_11",
-        "question": "Minkä alueen kuulumisesta Suomelle Kansainliitto päätti vuonna 1921?",
+        "id": "hist_8_70",
+        "question": "Minkä sairauden hoitoon insuliini löydettiin Kanadassa vuonna 1921?",
         "options": [
-          "Ahvenanmaan",
-          "Petsamon",
-          "Itä-Karjalan",
-          "Gotlannin"
+          "Diabeteksen",
+          "Tuberkuloosin",
+          "Influenssan",
+          "Malarian"
         ],
-        "correct": "Ahvenanmaan",
-        "imageUrl": "images/history/hist_8_11.svg",
-        "explanation": "Ahvenanmaalaiset olisivat halunneet liittyä Ruotsiin. Saaret jäivät Suomelle, mutta ne saivat itsehallinnon ja ruotsin kielen aseman turvatuksi."
+        "correct": "Diabeteksen",
+        "imageUrl": "images/history/hist_8_70.svg",
+        "explanation": "Ennen insuliinia tyypin 1 diabetes johti nopeasti kuolemaan. Insuliinin ansiosta diabeetikot voivat elää tavallista elämää."
       },
       {
-        "id": "hist_8_12",
-        "question": "Mikä vuonna 1921 voimaan tullut laki velvoitti kaikki lapset käymään koulua?",
+        "id": "hist_8_71",
+        "question": "Minkä nimisenä Suomen lentoyhtiö Finnair perustettiin vuonna 1923?",
         "options": [
-          "Oppivelvollisuuslaki",
-          "Kieltolaki",
-          "Torpparilaki",
-          "Kieliasetus"
+          "Aero Oy",
+          "Suomen Ilmalaiva Oy",
+          "Lento-Suomi",
+          "Nokia Air"
         ],
-        "correct": "Oppivelvollisuuslaki",
-        "imageUrl": "images/history/hist_7_28.svg",
-        "explanation": "Oppivelvollisuuslaki takasi jokaiselle lapselle maksuttoman kansakoulun. Se oli tärkeä askel kohti tasa-arvoista koulutusta."
+        "correct": "Aero Oy",
+        "imageUrl": "images/history/hist_8_71.svg",
+        "explanation": "Ensimmäiset koneet olivat vesitasoja, jotka lensivät Helsingistä Tallinnaan. Finnair on yksi maailman vanhimmista yhä toimivista lentoyhtiöistä."
       },
       {
-        "id": "hist_8_13",
-        "question": "Mikä vuonna 1918 annettu laki antoi torppareille oikeuden lunastaa viljelemänsä maa omakseen?",
+        "id": "hist_8_72",
+        "question": "Mikä yhtiö aloitti Suomessa säännölliset radiolähetykset vuonna 1926?",
         "options": [
-          "Torpparilaki",
-          "Oppivelvollisuuslaki",
-          "Kieltolaki",
-          "Hallitusmuoto"
+          "Yleisradio",
+          "Nokia",
+          "Finnair",
+          "Fazer"
         ],
-        "correct": "Torpparilaki",
-        "imageUrl": "images/history/hist_7_30.svg",
-        "explanation": "Torpparivapautuksessa noin 100 000 vuokraviljelijää sai oman tilan. Se rauhoitti maaseudun oloja sisällissodan jälkeen."
+        "correct": "Yleisradio",
+        "imageUrl": "images/history/hist_8_72.svg",
+        "explanation": "Radio toi uutiset, musiikin ja kuunnelmat koteihin. Moni rakensi itse kidekoneen, jolla kuunneltiin lähetyksiä kuulokkeilla."
       },
       {
-        "id": "hist_8_14",
-        "question": "Mitä Suomessa vuosina 1919–1932 voimassa ollut kieltolaki kielsi?",
+        "id": "hist_8_73",
+        "question": "Kuka skotlantilainen esitteli vuonna 1926 ensimmäisen toimivan television?",
         "options": [
-          "Alkoholijuomien valmistuksen ja myynnin",
-          "Kahvin juomisen",
-          "Tupakoinnin kouluissa",
-          "Ulkomaanmatkat"
+          "John Logie Baird",
+          "Guglielmo Marconi",
+          "Thomas Edison",
+          "Alexander Graham Bell"
         ],
-        "correct": "Alkoholijuomien valmistuksen ja myynnin",
-        "imageUrl": "images/history/hist_8_14.svg",
-        "explanation": "Kieltolaki ei toiminut: salakuljetus ja trokaus lisääntyivät. Laki kumottiin kansanäänestyksen jälkeen vuonna 1932."
+        "correct": "John Logie Baird",
+        "imageUrl": "images/history/hist_8_73.svg",
+        "explanation": "Bairdin television kuva oli pieni ja epätarkka. Suomessa säännölliset televisiolähetykset alkoivat vasta vuonna 1958."
       },
       {
-        "id": "hist_8_15",
-        "question": "Mikä 1930-luvun alun äärioikeistolainen liike vastusti kommunismia, teki väkivaltaisia kyydityksiä ja päätyi Mäntsälän kapinaan?",
+        "id": "hist_8_74",
+        "question": "Mitä amerikkalainen Robert Goddard laukaisi ensimmäisenä maailmassa vuonna 1926?",
         "options": [
-          "Lapuan liike",
-          "Suojeluskunta",
-          "Jääkäriliike",
-          "Fennomaanit"
+          "Nestemäisellä polttoaineella toimivan raketin",
+          "Satelliitin",
+          "Helikopterin",
+          "Kuumailmapallon"
         ],
-        "correct": "Lapuan liike",
-        "imageUrl": "images/history/hist_8_15.svg",
-        "explanation": "Mäntsälän kapina vuonna 1932 kuitenkin kukistui ilman verenvuodatusta. Demokratia kesti Suomessa, vaikka se kaatui monessa muussa Euroopan maassa."
+        "correct": "Nestemäisellä polttoaineella toimivan raketin",
+        "imageUrl": "images/history/hist_8_74.svg",
+        "explanation": "Raketti nousi vain 12 metrin korkeuteen. Silti Goddardin keksinnöt johtivat aikanaan avaruusraketteihin."
       },
       {
-        "id": "hist_8_16",
-        "question": "Kuka suomalainen juoksija voitti 1920-luvun olympialaisissa yhteensä yhdeksän kultamitalia?",
+        "id": "hist_8_75",
+        "question": "Mikä vuonna 1927 ensi-iltansa saanut elokuva oli ensimmäinen pitkä äänielokuva?",
         "options": [
+          "Jazzlaulaja",
+          "Tähtien sota",
+          "Lumikki",
+          "Titanic"
+        ],
+        "correct": "Jazzlaulaja",
+        "imageUrl": "images/history/hist_8_75.svg",
+        "explanation": "Ennen äänielokuvia elokuvat olivat mykkiä, ja salissa soitti usein pianisti. Äänielokuva syrjäytti mykkäelokuvat muutamassa vuodessa."
+      },
+      {
+        "id": "hist_8_76",
+        "question": "Kuka lensi vuonna 1927 ensimmäisenä yksin ja välilaskuitta Atlantin yli?",
+        "options": [
+          "Charles Lindbergh",
+          "Wrightin veljekset",
+          "Amelia Earhart",
+          "Juri Gagarin"
+        ],
+        "correct": "Charles Lindbergh",
+        "imageUrl": "images/history/hist_8_76.svg",
+        "explanation": "Lento New Yorkista Pariisiin kesti noin 33,5 tuntia. Se innosti ihmisiä uskomaan lentoliikenteen tulevaisuuteen."
+      },
+      {
+        "id": "hist_8_77",
+        "question": "Kuka löysi vuonna 1928 penisilliinin, ensimmäisen antibiootin?",
+        "options": [
+          "Alexander Fleming",
+          "Louis Pasteur",
+          "Edward Jenner",
+          "Marie Curie"
+        ],
+        "correct": "Alexander Fleming",
+        "imageUrl": "images/history/hist_8_77.svg",
+        "explanation": "Fleming huomasi homeen tappaneen bakteereja maljalla. Penisilliini on pelastanut kymmeniä miljoonia ihmishenkiä."
+      },
+      {
+        "id": "hist_8_78",
+        "question": "Mikä Walt Disneyn hahmo esiintyi vuonna 1928 yhdessä ensimmäisistä äänellisistä piirretyistä?",
+        "options": [
+          "Mikki Hiiri",
+          "Aku Ankka",
+          "Muumipeikko",
+          "Hessu Hopo"
+        ],
+        "correct": "Mikki Hiiri",
+        "imageUrl": "images/history/hist_8_78.svg",
+        "explanation": "Piirretyssä Steamboat Willie kuva ja ääni oli sovitettu tarkasti yhteen. Se teki Disneyn studiosta kuuluisan."
+      },
+      {
+        "id": "hist_8_79",
+        "question": "Mitä tähtitieteilijä Edwin Hubble havaitsi vuonna 1929?",
+        "options": [
+          "Että maailmankaikkeus laajenee",
+          "Että Maa on litteä",
+          "Että Kuussa on vettä",
+          "Että Aurinko kiertää Maata"
+        ],
+        "correct": "Että maailmankaikkeus laajenee",
+        "imageUrl": "images/history/hist_8_79.svg",
+        "explanation": "Hubble huomasi kaukaisten galaksien loittonevan meistä. Havainnosta syntyi ajatus alkuräjähdyksestä."
+      },
+      {
+        "id": "hist_8_80",
+        "question": "Mikä Suomen suurin vesivoimalaitos valmistui vuonna 1929?",
+        "options": [
+          "Imatrankosken voimalaitos",
+          "Loviisan voimalaitos",
+          "Saimaan kanava",
+          "Olkiluodon voimalaitos"
+        ],
+        "correct": "Imatrankosken voimalaitos",
+        "imageUrl": "images/history/hist_8_80.svg",
+        "explanation": "Imatran voimala toi sähköä tehtaisiin ja koteihin eri puolille Suomea. Kuuluisa koski valjastettiin samalla sähköntuotantoon."
+      },
+      {
+        "id": "hist_8_81",
+        "question": "Mikä menetelmä yleistyi 1920-luvulla, kun Clarence Birdseye keksi pakastaa ruokaa nopeasti?",
+        "options": [
+          "Pakasteet",
+          "Säilykkeet",
+          "Suolaus",
+          "Savustus"
+        ],
+        "correct": "Pakasteet",
+        "imageUrl": "images/history/hist_8_81.svg",
+        "explanation": "Birdseye sai idean nähtyään inuiittien pakastavan kalaa kovassa pakkasessa. Nopeasti pakastettu ruoka säilyi maukkaana."
+      },
+      {
+        "id": "hist_8_82",
+        "question": "Minkä nimiset kuorma-autot ja linja-autot alkoi valmistaa vuonna 1931 perustettu Suomen Autoteollisuus?",
+        "options": [
+          "Sisu",
+          "Volvo",
+          "Saab",
+          "Valmet"
+        ],
+        "correct": "Sisu",
+        "imageUrl": "images/history/hist_8_82.svg",
+        "explanation": "Sisuja valmistetaan yhä. Myöhemmin niistä tuli tunnettuja erityisesti raskaina työkoneina ja panssariajoneuvoina."
+      },
+      {
+        "id": "hist_8_83",
+        "question": "Kuka suomalainen arkkitehti suunnitteli 1930-luvulla taivutetusta koivusta tehtyjä huonekaluja, kuten kolmijalkaisen jakkaran?",
+        "options": [
+          "Alvar Aalto",
+          "Eliel Saarinen",
+          "Kaj Franck",
+          "Armi Ratia"
+        ],
+        "correct": "Alvar Aalto",
+        "imageUrl": "images/history/hist_8_83.svg",
+        "explanation": "Aalto ja hänen vaimonsa Aino Aalto perustivat Artek-yhtiön. Jakkaraa valmistetaan yhä ja sitä myydään ympäri maailmaa."
+      },
+      {
+        "id": "hist_8_84",
+        "question": "Minkä soittimen sähköinen versio kehitettiin 1930-luvulla?",
+        "options": [
+          "Kitaran",
+          "Viulun",
+          "Pianon",
+          "Huilun"
+        ],
+        "correct": "Kitaran",
+        "imageUrl": "images/history/hist_8_84.svg",
+        "explanation": "Sähkökitaran ääntä voitiin vahvistaa niin, että se kuului isossa orkesterissa. Siitä tuli myöhemmin rock-musiikin tärkein soitin."
+      },
+      {
+        "id": "hist_8_85",
+        "question": "Mikä yhtiön DuPont vuonna 1935 keksimä muovikuitu korvasi silkin esimerkiksi sukkahousuissa?",
+        "options": [
+          "Nailon",
+          "Bakeliitti",
+          "Puuvilla",
+          "Villa"
+        ],
+        "correct": "Nailon",
+        "imageUrl": "images/history/hist_8_85.svg",
+        "explanation": "Nailonsukat olivat aluksi niin haluttuja, että kauppoihin muodostui jonoja. Nailonista tehtiin myös köysiä, harjoja ja laskuvarjoja."
+      },
+      {
+        "id": "hist_8_86",
+        "question": "Mikä 1930-luvulla kehitetty laite havaitsee lentokoneet ja laivat radioaaltojen avulla?",
+        "options": [
+          "Tutka",
+          "Kaikuluotain",
+          "Kaukoputki",
+          "Röntgenlaite"
+        ],
+        "correct": "Tutka",
+        "imageUrl": "images/history/hist_8_86.svg",
+        "explanation": "Tutka lähettää radioaaltoja ja kuuntelee niiden heijastuksia. Nykyään sitä käytetään esimerkiksi lennonjohdossa ja sääennusteissa."
+      },
+      {
+        "id": "hist_8_87",
+        "question": "Kuka brittiläinen matemaatikko kuvasi vuonna 1936 teoreettisen koneen, jota pidetään tietokoneen periaatteen perustana?",
+        "options": [
+          "Alan Turing",
+          "Albert Einstein",
+          "Bill Gates",
+          "Blaise Pascal"
+        ],
+        "correct": "Alan Turing",
+        "imageUrl": "images/history/hist_8_87.svg",
+        "explanation": "Turingin kone oli ajatusmalli laitteesta, joka voi suorittaa mitä tahansa laskentaohjeita. Turingia pidetään tietojenkäsittelytieteen isänä."
+      },
+      {
+        "id": "hist_8_88",
+        "question": "Mikä ilmalaiva tuhoutui tulipalossa vuonna 1937, mikä lopetti ilmalaivojen matkustajaliikenteen?",
+        "options": [
+          "Hindenburg",
+          "Titanic",
+          "Concorde",
+          "Apollo"
+        ],
+        "correct": "Hindenburg",
+        "imageUrl": "images/history/hist_8_88.svg",
+        "explanation": "Ilmalaiva oli täytetty helposti syttyvällä vetykaasulla. Onnettomuuden jälkeen matkustajat siirtyivät lentokoneisiin."
+      },
+      {
+        "id": "hist_8_89",
+        "question": "Mitä Lise Meitner ja Otto Hahn selvittivät vuonna 1938?",
+        "options": [
+          "Että uraaniatomi voi haljeta ja vapauttaa valtavasti energiaa",
+          "Että valo on aaltoliikettä",
+          "Että maapallo on pyöreä",
+          "Miten sähkö syntyy salamassa"
+        ],
+        "correct": "Että uraaniatomi voi haljeta ja vapauttaa valtavasti energiaa",
+        "imageUrl": "images/history/hist_8_89.svg",
+        "explanation": "Ilmiötä kutsutaan fissioksi. Sitä hyödynnetään nykyään ydinvoimaloissa sähkön tuottamiseen."
+      },
+      {
+        "id": "hist_8_90",
+        "question": "Minkä kirjoitusvälineen unkarilainen László Bíró patentoi vuonna 1938?",
+        "options": [
+          "Kuulakärkikynän",
+          "Lyijykynän",
+          "Täytekynän",
+          "Kirjoituskoneen"
+        ],
+        "correct": "Kuulakärkikynän",
+        "imageUrl": "images/history/hist_8_90.svg",
+        "explanation": "Bíró oli toimittaja, jota harmitti täytekynän tahriva muste. Kuulakärkikynän kärjessä pyörivä pieni kuula levittää musteen tasaisesti."
+      },
+      {
+        "id": "hist_8_91",
+        "question": "Minkä lentolaitteen Igor Sikorsky kehitti käyttökelpoiseksi vuonna 1939?",
+        "options": [
+          "Helikopterin",
+          "Suihkukoneen",
+          "Purjekoneen",
+          "Ilmalaivan"
+        ],
+        "correct": "Helikopterin",
+        "imageUrl": "images/history/hist_8_91.svg",
+        "explanation": "Helikopteri pystyy nousemaan suoraan ylös ja leijumaan paikallaan. Siksi se sopii hyvin pelastus- ja sairaankuljetustehtäviin."
+      },
+      {
+        "id": "hist_8_92",
+        "question": "Minkä lentokonemoottorin Frank Whittle ja Hans von Ohain kehittivät toisistaan tietämättä 1930-luvulla?",
+        "options": [
+          "Suihkumoottorin",
+          "Höyrykoneen",
+          "Sähkömoottorin",
+          "Dieselmoottorin"
+        ],
+        "correct": "Suihkumoottorin",
+        "imageUrl": "images/history/hist_8_92.svg",
+        "explanation": "Suihkumoottori imee ilmaa, puristaa sen ja puhaltaa sen kovaa vauhtia ulos. Nykyiset matkustajakoneet lentävät suihkumoottoreilla."
+      },
+      {
+        "id": "hist_8_93",
+        "question": "Mikä keittiölaite keksittiin vuonna 1945, kun insinööri huomasi tutkalaitteen sulattaneen suklaapatukan taskussaan?",
+        "options": [
+          "Mikroaaltouuni",
+          "Jääkaappi",
+          "Kahvinkeitin",
+          "Astianpesukone"
+        ],
+        "correct": "Mikroaaltouuni",
+        "imageUrl": "images/history/hist_8_93.svg",
+        "explanation": "Percy Spencer kokeili seuraavaksi popcornia, joka poksahteli. Ensimmäiset mikroaaltouunit olivat jääkaapin kokoisia."
+      },
+      {
+        "id": "hist_8_94",
+        "question": "Mikä suomalainen kemisti sai Nobelin palkinnon vuonna 1945 keksittyään tavan säilöä tuoretta rehua karjalle?",
+        "options": [
+          "A. I. Virtanen",
+          "Alvar Aalto",
           "Paavo Nurmi",
-          "Lasse Virén",
-          "Hannes Kolehmainen",
-          "Kimi Räikkönen"
+          "Elias Lönnrot"
         ],
-        "correct": "Paavo Nurmi",
-        "imageUrl": "images/history/hist_8_16.svg",
-        "explanation": "Paavo Nurmea kutsuttiin \"Lentäväksi suomalaiseksi\". Urheilumenestys teki nuorta valtiota tunnetuksi maailmalla."
+        "correct": "A. I. Virtanen",
+        "imageUrl": "images/history/hist_8_94.svg",
+        "explanation": "AIV-rehu säilyi talven yli happamana. Lehmät saivat ravinteikasta ruokaa myös talvella, ja maidon laatu parani."
       },
       {
-        "id": "hist_8_17",
-        "question": "Mikä kansainvälinen järjestö perustettiin vuonna 1920 ylläpitämään rauhaa ensimmäisen maailmansodan jälkeen?",
+        "id": "hist_8_95",
+        "question": "Mikä oli Yhdysvalloissa 1940-luvulla rakennettu ENIAC?",
         "options": [
-          "Kansainliitto",
-          "Yhdistyneet kansakunnat",
-          "Euroopan unioni",
-          "Nato"
+          "Yksi ensimmäisistä elektronisista tietokoneista",
+          "Ensimmäinen avaruusraketti",
+          "Suuri radioteleskooppi",
+          "Sähköauto"
         ],
-        "correct": "Kansainliitto",
-        "imageUrl": "images/history/hist_8_17.svg",
-        "explanation": "Kansainliitolla ei ollut omaa armeijaa, eivätkä kaikki suurvallat, kuten Yhdysvallat, olleet mukana. Se ei pystynyt estämään uutta maailmansotaa."
+        "correct": "Yksi ensimmäisistä elektronisista tietokoneista",
+        "imageUrl": "images/history/hist_8_95.svg",
+        "explanation": "ENIAC painoi noin 27 tonnia ja täytti kokonaisen huoneen. Silti se oli laskutehoiltaan heikompi kuin nykyinen taskulaskin."
       },
       {
-        "id": "hist_8_18",
-        "question": "Mikä vuonna 1919 solmittu rauhansopimus päätti ensimmäisen maailmansodan Saksan osalta?",
+        "id": "hist_8_96",
+        "question": "Mikä vuonna 1947 keksitty pieni elektroniikan osa korvasi suuret radioputket ja mahdollisti pienet laitteet?",
         "options": [
-          "Versailles’n rauha",
-          "Tarton rauha",
-          "Haminan rauha",
-          "Moskovan rauha"
+          "Transistori",
+          "Hehkulamppu",
+          "Paristo",
+          "Kondensaattori"
         ],
-        "correct": "Versailles’n rauha",
-        "imageUrl": "images/history/hist_6_40.svg",
-        "explanation": "Saksa menetti alueita ja joutui maksamaan suuria sotakorvauksia. Monet saksalaiset kokivat rauhan nöyryyttävänä, mitä Hitler käytti myöhemmin hyväkseen."
+        "correct": "Transistori",
+        "imageUrl": "images/history/hist_8_96.svg",
+        "explanation": "Transistorin ansiosta radiot ja tietokoneet pienenivät. Nykyisessä puhelimessa on miljardeja transistoreja."
       },
       {
-        "id": "hist_8_19",
-        "question": "Mikä tapahtuma New Yorkissa lokakuussa 1929 käynnisti maailmanlaajuisen talouslaman?",
+        "id": "hist_8_97",
+        "question": "Minkä kameran Edwin Land esitteli vuonna 1948?",
         "options": [
-          "Pörssiromahdus",
-          "Suuri tulipalo",
-          "Vapaudenpatsaan valmistuminen",
-          "Presidentinvaalit"
+          "Pikakameran, joka kehitti kuvan heti",
+          "Digitaalikameran",
+          "Elokuvakameran",
+          "Kännykkäkameran"
         ],
-        "correct": "Pörssiromahdus",
-        "imageUrl": "images/history/hist_8_19.svg",
-        "explanation": "Osakkeiden arvo romahti hetkessä, pankkeja kaatui ja miljoonat jäivät työttömiksi. Lama levisi myös Eurooppaan ja Suomeen."
+        "correct": "Pikakameran, joka kehitti kuvan heti",
+        "imageUrl": "images/history/hist_8_97.svg",
+        "explanation": "Polaroid-kameran kuva tuli ulos kamerasta ja ilmestyi näkyviin muutamassa minuutissa. Idea syntyi, kun Landin tytär kysyi, miksi kuvaa ei näe heti."
       },
       {
-        "id": "hist_8_20",
-        "question": "Kuka nousi Italiassa valtaan vuonna 1922 ja perusti ensimmäisen fasistisen diktatuurin?",
+        "id": "hist_8_98",
+        "question": "Mikä 1900-luvun alussa keksitty kodinkone imee pölyn matoilta?",
         "options": [
-          "Benito Mussolini",
-          "Adolf Hitler",
-          "Josif Stalin",
-          "Francisco Franco"
+          "Pölynimuri",
+          "Pesukone",
+          "Silitysrauta",
+          "Mattopiiska"
         ],
-        "correct": "Benito Mussolini",
-        "imageUrl": "images/history/hist_8_20.svg",
-        "explanation": "Mussolini lupasi palauttaa Italian Rooman valtakunnan aikaisen mahdin. Fasismissa valtio on kaikki ja yksilön oikeudet vähäisiä."
+        "correct": "Pölynimuri",
+        "imageUrl": "images/history/hist_8_98.svg",
+        "explanation": "Ensimmäiset pölynimurit olivat niin suuria, että niitä vedettiin hevosella talon eteen. Pienemmät kotikoneet yleistyivät 1920-luvulla."
       },
       {
-        "id": "hist_8_21",
-        "question": "Minä vuonna Adolf Hitler nimitettiin Saksan valtakunnankansleriksi?",
+        "id": "hist_8_99",
+        "question": "Mikä kodinkone alkoi 1920-luvulla korvata kodeissa jäällä viilennetyt jääkellarit ja kylmäkaapit?",
         "options": [
-          "1933",
-          "1918",
-          "1939",
-          "1945"
+          "Sähköjääkaappi",
+          "Mikroaaltouuni",
+          "Pakastelokero",
+          "Ilmalämpöpumppu"
         ],
-        "correct": "1933",
-        "imageUrl": "images/history/hist_8_21.svg",
-        "explanation": "Natsit nousivat valtaan laman aiheuttaman tyytymättömyyden avulla. Hitler lakkautti pian muut puolueet ja teki Saksasta diktatuurin."
-      },
-      {
-        "id": "hist_8_22",
-        "question": "Mitä Neuvostoliiton pakkotyöleirien järjestelmää kutsuttiin Stalinin aikana?",
-        "options": [
-          "Gulagiksi",
-          "Kolhoosiksi",
-          "Politbyrooksi",
-          "Kremliksi"
-        ],
-        "correct": "Gulagiksi",
-        "imageUrl": "images/history/hist_8_22.svg",
-        "explanation": "Gulagin leireille lähetettiin miljoonia ihmisiä, usein ilman todellista syytä. Moni kuoli nälkään, kylmyyteen ja raskaaseen työhön."
-      },
-      {
-        "id": "hist_8_23",
-        "question": "Mitä tarkoittaa totalitarismi?",
-        "options": [
-          "Hallintoa, jossa valtio pyrkii valvomaan kaikkia elämän alueita",
-          "Kansanvaltaa, jossa kaikki äänestävät",
-          "Kuninkaan ja parlamentin yhteistä valtaa",
-          "Valtiotonta yhteiskuntaa"
-        ],
-        "correct": "Hallintoa, jossa valtio pyrkii valvomaan kaikkia elämän alueita",
-        "imageUrl": "images/history/hist_8_20.svg",
-        "explanation": "Totalitaarisia valtioita olivat esimerkiksi Hitlerin Saksa ja Stalinin Neuvostoliitto. Niissä oli yksi puolue, propagandaa, salainen poliisi ja henkilökultti."
-      },
-      {
-        "id": "hist_8_24",
-        "question": "Minkä maan sisällissodassa vuosina 1936–1939 voiton saivat kenraali Francon johtamat joukot?",
-        "options": [
-          "Espanjan",
-          "Italian",
-          "Suomen",
-          "Ranskan"
-        ],
-        "correct": "Espanjan",
-        "imageUrl": "images/history/hist_8_24.svg",
-        "explanation": "Espanjan sisällissotaa pidetään toisen maailmansodan esinäytöksenä, sillä Saksa ja Italia tukivat Francoa ja Neuvostoliitto tasavaltalaisia."
-      },
-      {
-        "id": "hist_8_25",
-        "question": "Mitä natsi-Saksan toteuttamaa noin kuuden miljoonan juutalaisen järjestelmällistä joukkotuhontaa kutsutaan?",
-        "options": [
-          "Holokaustiksi",
-          "Isovihaksi",
-          "Blitzkriegiksi",
-          "Kristalliyöksi"
-        ],
-        "correct": "Holokaustiksi",
-        "imageUrl": "images/history/hist_8_25.svg",
-        "explanation": "Holokaustissa surmattiin myös romaneja, vammaisia ja muita natsien vainoamia ryhmiä. Holokaustin uhrien muistopäivää vietetään 27. tammikuuta."
-      },
-      {
-        "id": "hist_8_26",
-        "question": "Minkä maan Saksa hyökkäsi 1. syyskuuta 1939, mikä aloitti toisen maailmansodan Euroopassa?",
-        "options": [
-          "Puolaan",
-          "Ranskaan",
-          "Suomeen",
-          "Norjaan"
-        ],
-        "correct": "Puolaan",
-        "imageUrl": "images/history/hist_8_26.svg",
-        "explanation": "Iso-Britannia ja Ranska julistivat sodan Saksalle kaksi päivää myöhemmin. Neuvostoliitto hyökkäsi Puolaan idästä syyskuun puolivälissä."
-      },
-      {
-        "id": "hist_8_27",
-        "question": "Mitä Saksa ja Neuvostoliitto sopivat salaa elokuussa 1939 solmitun Molotov–Ribbentrop-sopimuksen lisäpöytäkirjassa?",
-        "options": [
-          "Itä-Euroopan jakamisesta etupiireihin",
-          "Yhteisestä olympialaisten järjestämisestä",
-          "Kaiken sodankäynnin lopettamisesta",
-          "Suomen itsenäisyyden takaamisesta"
-        ],
-        "correct": "Itä-Euroopan jakamisesta etupiireihin",
-        "imageUrl": "images/history/hist_8_27.svg",
-        "explanation": "Suomi, Viro, Latvia ja osa Puolaa jätettiin Neuvostoliiton etupiiriin. Tämä johti talvisotaan ja Baltian maiden miehitykseen."
-      },
-      {
-        "id": "hist_8_28",
-        "question": "Milloin Neuvostoliitto hyökkäsi Suomeen ja talvisota alkoi?",
-        "options": [
-          "30. marraskuuta 1939",
-          "6. joulukuuta 1917",
-          "1. syyskuuta 1939",
-          "25. kesäkuuta 1941"
-        ],
-        "correct": "30. marraskuuta 1939",
-        "imageUrl": "images/history/hist_8_28.svg",
-        "explanation": "Talvisota kesti 105 päivää. Suomalaiset taistelivat ankarissa pakkasissa, ja sodan yksimielisyyttä alettiin kutsua talvisodan hengeksi."
-      },
-      {
-        "id": "hist_8_29",
-        "question": "Miten talvisota päättyi maaliskuussa 1940?",
-        "options": [
-          "Moskovan rauhaan, jossa Suomi luovutti Karjalan Neuvostoliitolle",
-          "Suomen täydelliseen voittoon",
-          "Suomen liittämiseen Neuvostoliittoon",
-          "Ruotsin väliintuloon"
-        ],
-        "correct": "Moskovan rauhaan, jossa Suomi luovutti Karjalan Neuvostoliitolle",
-        "imageUrl": "images/history/hist_8_29.svg",
-        "explanation": "Suomi säilytti itsenäisyytensä, mutta menetti noin kymmenesosan alueestaan. Karjalasta jouduttiin evakuoimaan yli 400 000 ihmistä."
-      },
-      {
-        "id": "hist_8_30",
-        "question": "Mikä oli talvisodassa kuuluisaksi tullut \"Molotovin cocktail\"?",
-        "options": [
-          "Bensiinillä täytetty polttopullo panssarivaunuja vastaan",
-          "Ulkoministerin juhlajuoma",
-          "Neuvostoliiton lentokonetyyppi",
-          "Suomalainen konekivääri"
-        ],
-        "correct": "Bensiinillä täytetty polttopullo panssarivaunuja vastaan",
-        "imageUrl": "images/history/hist_8_28.svg",
-        "explanation": "Suomalaiset nimesivät polttopullon Neuvostoliiton ulkoministeri Vjatšeslav Molotovin mukaan. Alko valmisti niitä sodan aikana tehdasmaisesti."
-      },
-      {
-        "id": "hist_8_31",
-        "question": "Mitä Suomen ja Neuvostoliiton vuosina 1941–1944 käymää sotaa kutsutaan?",
-        "options": [
-          "Jatkosodaksi",
-          "Talvisodaksi",
-          "Lapin sodaksi",
-          "Isovihaksi"
-        ],
-        "correct": "Jatkosodaksi",
-        "imageUrl": "images/history/hist_8_31.svg",
-        "explanation": "Suomi taisteli jatkosodassa Saksan rinnalla ja valtasi aluksi menetetyt alueet takaisin. Sota päättyi välirauhaan syyskuussa 1944."
-      },
-      {
-        "id": "hist_8_32",
-        "question": "Minkä Neuvostoliiton kaupungin taistelua talvella 1942–1943 pidetään toisen maailmansodan käännekohtana?",
-        "options": [
-          "Stalingradin",
-          "Moskovan",
-          "Berliinin",
-          "Pietarin"
-        ],
-        "correct": "Stalingradin",
-        "imageUrl": "images/history/hist_8_32.svg",
-        "explanation": "Saksan 6. armeija joutui antautumaan Stalingradissa. Sen jälkeen Neuvostoliitto oli hyökkäävä osapuoli itärintamalla."
-      },
-      {
-        "id": "hist_8_33",
-        "question": "Mihin liittoutuneet nousivat maihin 6. kesäkuuta 1944, jota kutsutaan D-päiväksi?",
-        "options": [
-          "Normandiaan Ranskaan",
-          "Hankoon Suomeen",
-          "Sisiliaan Italiaan",
-          "Tokioon Japaniin"
-        ],
-        "correct": "Normandiaan Ranskaan",
-        "imageUrl": "images/history/hist_8_33.svg",
-        "explanation": "Maihinnousu oli historian suurin. Se avasi Saksaa vastaan toisen rintaman lännessä, ja Pariisi vapautettiin elokuussa 1944."
-      },
-      {
-        "id": "hist_8_34",
-        "question": "Mikä tapahtuma joulukuussa 1941 sai Yhdysvallat liittymään toiseen maailmansotaan?",
-        "options": [
-          "Japanin hyökkäys Pearl Harboriin",
-          "Saksan hyökkäys Puolaan",
-          "Talvisodan alkaminen",
-          "Stalingradin taistelu"
-        ],
-        "correct": "Japanin hyökkäys Pearl Harboriin",
-        "imageUrl": "images/history/hist_8_34.svg",
-        "explanation": "Japani yllätti Yhdysvaltain laivaston Havaijilla 7. joulukuuta 1941. Seuraavana päivänä Yhdysvallat julisti sodan Japanille."
-      },
-      {
-        "id": "hist_8_35",
-        "question": "Ketä vastaan Suomi taisteli Lapin sodassa vuosina 1944–1945?",
-        "options": [
-          "Saksaa",
-          "Neuvostoliittoa",
-          "Ruotsia",
-          "Norjaa"
-        ],
-        "correct": "Saksaa",
-        "imageUrl": "images/history/hist_6_29.svg",
-        "explanation": "Välirauhan ehtojen mukaan Suomen piti karkottaa saksalaiset joukot maasta. Vetäytyessään saksalaiset polttivat suuren osan Lapista, myös Rovaniemen."
-      },
-      {
-        "id": "hist_8_36",
-        "question": "Mihin maahan noin 70 000 suomalaista sotalasta lähetettiin turvaan sotien aikana?",
-        "options": [
-          "Ruotsiin",
-          "Saksaan",
-          "Yhdysvaltoihin",
-          "Neuvostoliittoon"
-        ],
-        "correct": "Ruotsiin",
-        "imageUrl": "images/history/hist_8_36.svg",
-        "explanation": "Osa sotalapsista jäi pysyvästi Ruotsiin. Ero vanhemmista oli monelle lapselle raskas kokemus."
-      },
-      {
-        "id": "hist_8_37",
-        "question": "Noin kuinka monta karjalaista evakkoa joutui jättämään kotinsa ja asettumaan muualle Suomeen sotien seurauksena?",
-        "options": [
-          "Noin 400 000",
-          "Noin 4 000",
-          "Noin 40 000",
-          "Noin 4 miljoonaa"
-        ],
-        "correct": "Noin 400 000",
-        "imageUrl": "images/history/hist_8_37.svg",
-        "explanation": "Evakot asutettiin eri puolille Suomea, ja heille raivattiin peltoja ja rakennettiin taloja. Tämä oli valtava yhteinen ponnistus."
-      },
-      {
-        "id": "hist_8_38",
-        "question": "Mihin kahteen japanilaiseen kaupunkiin Yhdysvallat pudotti atomipommit elokuussa 1945?",
-        "options": [
-          "Hiroshimaan ja Nagasakiin",
-          "Tokioon ja Osakaan",
-          "Pekingiin ja Shanghaihin",
-          "Souliin ja Pjongjangiin"
-        ],
-        "correct": "Hiroshimaan ja Nagasakiin",
-        "imageUrl": "images/history/hist_8_38.svg",
-        "explanation": "Pommit tappoivat yli sata tuhatta ihmistä. Japani antautui pian sen jälkeen, ja toinen maailmansota päättyi syyskuussa 1945."
-      },
-      {
-        "id": "hist_8_39",
-        "question": "Mikä kansainvälinen järjestö perustettiin vuonna 1945 Kansainliiton tilalle turvaamaan maailmanrauhaa?",
-        "options": [
-          "Yhdistyneet kansakunnat (YK)",
-          "Euroopan unioni",
-          "Nato",
-          "Pohjoismaiden neuvosto"
-        ],
-        "correct": "Yhdistyneet kansakunnat (YK)",
-        "imageUrl": "images/history/hist_8_39.svg",
-        "explanation": "YK:n peruskirja allekirjoitettiin San Franciscossa. Suomi liittyi YK:hon vuonna 1955."
-      },
-      {
-        "id": "hist_8_40",
-        "question": "Mitä Suomi joutui maksamaan Neuvostoliitolle sotien jälkeen vuoteen 1952 asti?",
-        "options": [
-          "Sotakorvauksia, lähinnä teollisuustuotteina",
-          "Vuokraa Ahvenanmaasta",
-          "Olympialaisten järjestämiskuluja",
-          "Kansainliiton jäsenmaksuja"
-        ],
-        "correct": "Sotakorvauksia, lähinnä teollisuustuotteina",
-        "imageUrl": "images/history/hist_8_40.svg",
-        "explanation": "Sotakorvaukset maksettiin pääosin laivoina, koneina ja kaapeleina. Ne kasvattivat Suomen metalliteollisuutta, ja viimeinen juna lähti syyskuussa 1952."
-      },
-      {
-        "id": "hist_8_41",
-        "question": "Minä päivänä ensimmäinen maailmansota päättyi aselepoon?",
-        "options": [
-          "11. marraskuuta 1918",
-          "6. joulukuuta 1917",
-          "1. syyskuuta 1939",
-          "28. kesäkuuta 1914"
-        ],
-        "correct": "11. marraskuuta 1918",
-        "imageUrl": "images/history/hist_7_39.svg",
-        "explanation": "Aselepo astui voimaan \"yhdennentoista kuun yhdentenätoista päivänä kello 11\". Monissa maissa päivää vietetään yhä sodan uhrien muistopäivänä."
-      },
-      {
-        "id": "hist_8_42",
-        "question": "Minä vuonna Neuvostoliitto eli Sosialististen neuvostotasavaltojen liitto perustettiin?",
-        "options": [
-          "1922",
-          "1905",
-          "1917",
-          "1945"
-        ],
-        "correct": "1922",
-        "imageUrl": "images/history/hist_8_42.svg",
-        "explanation": "Bolševikit voittivat Venäjän sisällissodan, jonka jälkeen Venäjä ja sen ympärillä olleet neuvostotasavallat yhdistettiin Neuvostoliitoksi."
-      },
-      {
-        "id": "hist_8_43",
-        "question": "Mitä tarkoitti maatalouden kollektivisointi Stalinin Neuvostoliitossa?",
-        "options": [
-          "Talonpoikien tilat yhdistettiin valtion valvomiksi yhteistiloiksi",
-          "Talonpojat saivat ostaa lisää maata",
-          "Maatalous lopetettiin kokonaan",
-          "Pellot myytiin ulkomaille"
-        ],
-        "correct": "Talonpoikien tilat yhdistettiin valtion valvomiksi yhteistiloiksi",
-        "imageUrl": "images/history/hist_8_43.svg",
-        "explanation": "Yhteistiloja kutsuttiin kolhooseiksi. Pakkokollektivisointi aiheutti 1930-luvun alussa nälänhädän, jossa kuoli miljoonia ihmisiä erityisesti Ukrainassa."
-      },
-      {
-        "id": "hist_8_44",
-        "question": "Mitä natsi-Saksassa tapahtui marraskuussa 1938 niin sanottuna kristalliyönä?",
-        "options": [
-          "Juutalaisten liikkeitä, koteja ja synagogia hävitettiin",
-          "Berliiniin rakennettiin lasipalatsi",
-          "Saksa hyökkäsi Puolaan",
-          "Hitler nimitettiin kansleriksi"
-        ],
-        "correct": "Juutalaisten liikkeitä, koteja ja synagogia hävitettiin",
-        "imageUrl": "images/history/hist_8_44.svg",
-        "explanation": "Nimi tulee kaduille levinneistä ikkunalasinsiruista. Kristalliyö oli selvä merkki siitä, että juutalaisvaino muuttui yhä väkivaltaisemmaksi."
-      },
-      {
-        "id": "hist_8_45",
-        "question": "Kuka johti natsi-Saksan propagandaministeriötä?",
-        "options": [
-          "Joseph Goebbels",
-          "Hermann Göring",
-          "Heinrich Himmler",
-          "Rudolf Hess"
-        ],
-        "correct": "Joseph Goebbels",
-        "imageUrl": "images/history/hist_8_20.svg",
-        "explanation": "Propaganda levisi radion, elokuvien, julisteiden ja suurten joukkotilaisuuksien kautta. Sen tarkoitus oli saada kansa tukemaan natseja ja vihaamaan heidän vihollisiaan."
-      },
-      {
-        "id": "hist_8_46",
-        "question": "Minkä maan Saksa liitti itseensä maaliskuussa 1938?",
-        "options": [
-          "Itävallan",
-          "Sveitsin",
-          "Tanskan",
-          "Unkarin"
-        ],
-        "correct": "Itävallan",
-        "imageUrl": "images/history/hist_8_46.svg",
-        "explanation": "Liittämistä kutsutaan sanalla Anschluss. Länsivallat eivät puuttuneet asiaan, mikä rohkaisi Hitleriä vaatimaan lisää alueita."
-      },
-      {
-        "id": "hist_8_47",
-        "question": "Minkä maan Sudeettialueen Saksa sai Münchenin sopimuksessa syyskuussa 1938?",
-        "options": [
-          "Tšekkoslovakian",
-          "Puolan",
-          "Ranskan",
-          "Liettuan"
-        ],
-        "correct": "Tšekkoslovakian",
-        "imageUrl": "images/history/hist_8_47.svg",
-        "explanation": "Iso-Britannia ja Ranska myöntyivät Hitlerin vaatimuksiin toivoen rauhaa. Tätä myöntyväisyyspolitiikkaa pidetään myöhemmin virheenä."
-      },
-      {
-        "id": "hist_8_48",
-        "question": "Mitä tarkoittaa Saksan sodan alussa käyttämä salamasota?",
-        "options": [
-          "Nopeaa hyökkäystä panssarivaunuin ja lentokonein",
-          "Sotaa, jota käytiin vain ukkosella",
-          "Pitkää juoksuhautasotaa",
-          "Sotaa ilman aseita"
-        ],
-        "correct": "Nopeaa hyökkäystä panssarivaunuin ja lentokonein",
-        "imageUrl": "images/history/hist_8_48.svg",
-        "explanation": "Salamasodassa (Blitzkrieg) vihollisen puolustus murrettiin nopeasti. Näin Saksa valtasi Puolan, Ranskan ja muita maita muutamassa viikossa."
-      },
-      {
-        "id": "hist_8_49",
-        "question": "Mitä talvisodassa tarkoitettiin motilla?",
-        "options": [
-          "Saarrettua vihollisjoukkoa, joka pilkottiin osiin",
-          "Suomalaista hiihtokivääriä",
-          "Puolustuslinjan bunkkeria",
-          "Sotilaiden ruoka-annosta"
-        ],
-        "correct": "Saarrettua vihollisjoukkoa, joka pilkottiin osiin",
-        "imageUrl": "images/history/hist_8_28.svg",
-        "explanation": "Suomalaiset hiihtojoukot katkaisivat teillä kulkeneet neuvostokolonnat ja saartoivat ne. Tunnetuimpia mottitaisteluja ovat Suomussalmi ja Raatteen tie."
-      },
-      {
-        "id": "hist_8_50",
-        "question": "Mikä kansainvälinen järjestö erotti Neuvostoliiton jäsenyydestään talvisodan vuoksi joulukuussa 1939?",
-        "options": [
-          "Kansainliitto",
-          "Yhdistyneet kansakunnat",
-          "Nato",
-          "Punainen Risti"
-        ],
-        "correct": "Kansainliitto",
-        "imageUrl": "images/history/hist_8_17.svg",
-        "explanation": "Erottaminen osoitti, että maailma piti Neuvostoliittoa hyökkääjänä. Konkreettista sotilasapua Suomi sai kuitenkin vain vähän."
-      },
-      {
-        "id": "hist_8_51",
-        "question": "Kuka oli Suomen presidentti suurimman osan jatkosodasta, vuosina 1940–1944?",
-        "options": [
-          "Risto Ryti",
-          "K. J. Ståhlberg",
-          "Urho Kekkonen",
-          "J. K. Paasikivi"
-        ],
-        "correct": "Risto Ryti",
-        "imageUrl": "images/history/hist_9_18.svg",
-        "explanation": "Ryti lupasi kesällä 1944 Saksalle henkilökohtaisesti, ettei Suomi tee erillisrauhaa. Hän erosi pian, jotta Mannerheim pystyi tekemään rauhan."
-      },
-      {
-        "id": "hist_8_52",
-        "question": "Minkä naisten maanpuolustusjärjestön jäsenet toimivat sotien aikana esimerkiksi lääkintä-, muonitus- ja ilmavalvontatehtävissä?",
-        "options": [
-          "Lotta Svärdin",
-          "Marttaliiton",
-          "Partioliiton",
-          "Punaisen Ristin nuorten"
-        ],
-        "correct": "Lotta Svärdin",
-        "imageUrl": "images/history/hist_8_52.svg",
-        "explanation": "Lottia oli parhaimmillaan yli 200 000. Järjestö lakkautettiin syksyllä 1944 välirauhan ehtojen mukaisesti."
-      },
-      {
-        "id": "hist_8_53",
-        "question": "Mikä kesällä 1944 käyty taistelu on Pohjoismaiden historian suurin?",
-        "options": [
-          "Tali–Ihantalan taistelu",
-          "Tampereen taistelu",
-          "Suomussalmen taistelu",
-          "Narvan taistelu"
-        ],
-        "correct": "Tali–Ihantalan taistelu",
-        "imageUrl": "images/history/hist_8_31.svg",
-        "explanation": "Suomalaiset pysäyttivät Neuvostoliiton suurhyökkäyksen Karjalan kannaksella. Tämä mahdollisti välirauhan solmimisen syksyllä 1944."
-      },
-      {
-        "id": "hist_8_54",
-        "question": "Minkä Neuvostoliiton kaupungin Saksa piiritti lähes 900 päivän ajan vuosina 1941–1944?",
-        "options": [
-          "Leningradin",
-          "Moskovan",
-          "Kiovan",
-          "Murmanskin"
-        ],
-        "correct": "Leningradin",
-        "imageUrl": "images/history/hist_8_54.svg",
-        "explanation": "Piirityksen aikana yli miljoona kaupunkilaista kuoli, suurin osa nälkään. Nykyään kaupungin nimi on taas Pietari."
-      },
-      {
-        "id": "hist_8_55",
-        "question": "Mikä oli Britannian taistelu vuonna 1940?",
-        "options": [
-          "Saksan ja Britannian ilmavoimien taistelu Englannin yllä",
-          "Britannian sisällissota",
-          "Meritaistelu Tyynellä valtamerellä",
-          "Jalkaväen taistelu Pariisissa"
-        ],
-        "correct": "Saksan ja Britannian ilmavoimien taistelu Englannin yllä",
-        "imageUrl": "images/history/hist_8_55.svg",
-        "explanation": "Britannian ilmavoimat torjuivat Saksan hyökkäyksen, ja Hitlerin suunnitelma maihinnoususta Englantiin raukesi."
-      },
-      {
-        "id": "hist_8_56",
-        "question": "Millä nimellä tunnetaan Saksan hyökkäys Neuvostoliittoon kesäkuussa 1941?",
-        "options": [
-          "Operaatio Barbarossa",
-          "Operaatio Overlord",
-          "Operaatio Merileijona",
-          "Operaatio Myrsky"
-        ],
-        "correct": "Operaatio Barbarossa",
-        "imageUrl": "images/history/hist_8_26.svg",
-        "explanation": "Hyökkäys alkoi 22. kesäkuuta 1941. Saksalaiset etenivät aluksi nopeasti, mutta heidät pysäytettiin Moskovan edustalla talvella."
-      },
-      {
-        "id": "hist_8_57",
-        "question": "Milloin Saksa antautui ja sota päättyi Euroopassa?",
-        "options": [
-          "Toukokuussa 1945",
-          "Syyskuussa 1944",
-          "Joulukuussa 1941",
-          "Elokuussa 1946"
-        ],
-        "correct": "Toukokuussa 1945",
-        "imageUrl": "images/history/hist_8_57.svg",
-        "explanation": "Hitler oli tehnyt itsemurhan Berliinissä huhtikuun lopussa. Neuvostojoukot olivat valloittaneet kaupungin, ja Saksa antautui ehdoitta."
-      },
-      {
-        "id": "hist_8_58",
-        "question": "Ketkä kolme johtajaa sopivat sodanjälkeisestä Euroopasta Jaltan konferenssissa helmikuussa 1945?",
-        "options": [
-          "Roosevelt, Churchill ja Stalin",
-          "Hitler, Mussolini ja Stalin",
-          "Mannerheim, Ryti ja Paasikivi",
-          "Kennedy, de Gaulle ja Hruštšov"
-        ],
-        "correct": "Roosevelt, Churchill ja Stalin",
-        "imageUrl": "images/history/hist_8_58.svg",
-        "explanation": "Jaltassa sovittiin muun muassa Saksan jakamisesta miehitysvyöhykkeisiin. Itä-Eurooppa jäi käytännössä Neuvostoliiton vaikutuspiiriin."
-      },
-      {
-        "id": "hist_8_59",
-        "question": "Missä kaupungissa natsijohtajia tuomittiin sotarikoksista vuosina 1945–1946?",
-        "options": [
-          "Nürnbergissä",
-          "Lontoossa",
-          "Moskovassa",
-          "Genevessä"
-        ],
-        "correct": "Nürnbergissä",
-        "imageUrl": "images/history/hist_8_59.svg",
-        "explanation": "Oikeudenkäynneissä syytettiin muun muassa rikoksista ihmisyyttä vastaan. Ne loivat pohjan nykyiselle kansainväliselle rikosoikeudelle."
-      },
-      {
-        "id": "hist_8_60",
-        "question": "Mikä vuonna 1947 solmittu rauhansopimus vahvisti Suomen ja Neuvostoliiton rajan sotien jälkeen?",
-        "options": [
-          "Pariisin rauhansopimus",
-          "Versailles’n rauha",
-          "Tarton rauha",
-          "Haminan rauha"
-        ],
-        "correct": "Pariisin rauhansopimus",
-        "imageUrl": "images/history/hist_8_29.svg",
-        "explanation": "Sopimus vahvisti välirauhan ehdot: Karjala ja Petsamo luovutettiin, Porkkala vuokrattiin ja Suomen armeijan kokoa rajoitettiin."
+        "correct": "Sähköjääkaappi",
+        "imageUrl": "images/history/hist_8_99.svg",
+        "explanation": "Jääkaapin ansiosta ruoka säilyi pidempään ja kaupassa piti käydä harvemmin. Suomen kodeissa jääkaapit yleistyivät vasta 1950–1960-luvuilla."
       }
     ],
     "9": [
-      {
-        "id": "hist_9_01",
-        "question": "Mikä termi kuvaa kylmän sodan aikakautta?",
-        "options": [
-          "Neuvostoliiton ja Yhdysvaltojen jännitteitä",
-          "Sotaa Napoleonin kanssa",
-          "Rooman valtakunnan laajenemista",
-          "Rauta-aikaa"
-        ],
-        "correct": "Neuvostoliiton ja Yhdysvaltojen jännitteitä",
-        "imageUrl": "images/history/hist_9_01.svg",
-        "explanation": "Kylmä sota oli 1900-luvun jälkipuoliskon geopoliittinen jännitystila, jossa valtiot kilpailivat ilman suoraa sotaa."
-      },
-      {
-        "id": "hist_9_02",
-        "question": "Kuka Ison-Britannian johtaja sanoi vuonna 1946, että Euroopan halki on laskeutunut \"rautaesirippu\"?",
-        "options": [
-          "Winston Churchill",
-          "Josif Stalin",
-          "Harry S. Truman",
-          "Charles de Gaulle"
-        ],
-        "correct": "Winston Churchill",
-        "imageUrl": "images/history/hist_9_02.svg",
-        "explanation": "Rautaesirippu tarkoitti rajaa, joka erotti Neuvostoliiton hallitseman Itä-Euroopan lännestä. Sanasta tuli kylmän sodan tunnetuimpia vertauskuvia."
-      },
-      {
-        "id": "hist_9_03",
-        "question": "Mikä Yhdysvaltojen, Kanadan ja Länsi-Euroopan maiden puolustusliitto perustettiin vuonna 1949?",
-        "options": [
-          "Nato",
-          "Varsovan liitto",
-          "Kansainliitto",
-          "Euroopan unioni"
-        ],
-        "correct": "Nato",
-        "imageUrl": "images/history/hist_9_03.svg",
-        "explanation": "Naton jäsenet lupasivat puolustaa toisiaan: hyökkäys yhtä vastaan on hyökkäys kaikkia vastaan."
-      },
-      {
-        "id": "hist_9_04",
-        "question": "Mikä Neuvostoliiton ja Itä-Euroopan sosialististen maiden sotilasliitto perustettiin vuonna 1955?",
-        "options": [
-          "Varsovan liitto",
-          "Nato",
-          "YYA-sopimus",
-          "Komintern"
-        ],
-        "correct": "Varsovan liitto",
-        "imageUrl": "images/history/hist_9_04.svg",
-        "explanation": "Varsovan liitto oli itäblokin vastine Natolle. Se lakkautettiin vuonna 1991 kylmän sodan päätyttyä."
-      },
-      {
-        "id": "hist_9_05",
-        "question": "Minä vuonna Itä-Saksa rakensi Berliinin muurin?",
-        "options": [
-          "1961",
-          "1945",
-          "1975",
-          "1989"
-        ],
-        "correct": "1961",
-        "imageUrl": "images/history/hist_9_01.svg",
-        "explanation": "Muuri rakennettiin yhdessä yössä estämään itäsaksalaisten pako länteen. Monet kuolivat yrittäessään ylittää sen."
-      },
-      {
-        "id": "hist_9_06",
-        "question": "Mikä oli Marshall-apu?",
-        "options": [
-          "Yhdysvaltojen talousapua Euroopan jälleenrakentamiseen",
-          "Neuvostoliiton sotilasapua Kiinalle",
-          "YK:n rauhanturvaoperaatio",
-          "Suomen sotakorvausten maksutapa"
-        ],
-        "correct": "Yhdysvaltojen talousapua Euroopan jälleenrakentamiseen",
-        "imageUrl": "images/history/hist_9_06.svg",
-        "explanation": "Marshall-apu auttoi Länsi-Eurooppaa toipumaan sodasta. Suomi kieltäytyi avusta, koska Neuvostoliitto vastusti sitä."
-      },
-      {
-        "id": "hist_9_07",
-        "question": "Mikä kriisi lokakuussa 1962 vei Yhdysvallat ja Neuvostoliiton lähimmäksi ydinsotaa?",
-        "options": [
-          "Kuuban ohjuskriisi",
-          "Berliinin saarto",
-          "Suezin kriisi",
-          "Unkarin kansannousu"
-        ],
-        "correct": "Kuuban ohjuskriisi",
-        "imageUrl": "images/history/hist_9_07.svg",
-        "explanation": "Neuvostoliitto oli tuonut ydinohjuksia Kuubaan. Kriisi ratkesi neuvotteluin, kun ohjukset vietiin pois ja Yhdysvallat lupasi olla hyökkäämättä Kuubaan."
-      },
       {
         "id": "hist_9_08",
         "question": "Mikä maa lähetti avaruuteen ensimmäisen keinotekoisen satelliitin, Sputnikin, vuonna 1957?",
@@ -2767,240 +1633,6 @@
         "explanation": "Apollo 11 -lennon Armstrong sanoi astuessaan Kuuhun: \"Pieni askel ihmiselle, suuri harppaus ihmiskunnalle.\""
       },
       {
-        "id": "hist_9_11",
-        "question": "Missä käytiin vuosina 1950–1953 kylmän sodan ensimmäinen suuri sota, joka jakoi maan kahtia?",
-        "options": [
-          "Koreassa",
-          "Vietnamissa",
-          "Afganistanissa",
-          "Kuubassa"
-        ],
-        "correct": "Koreassa",
-        "imageUrl": "images/history/hist_9_11.svg",
-        "explanation": "Pohjois-Korea hyökkäsi etelään. Sota päättyi aselepoon, ja maa on yhä jakautunut Pohjois- ja Etelä-Koreaan."
-      },
-      {
-        "id": "hist_9_12",
-        "question": "Minkä maan sodassa Yhdysvallat taisteli 1960- ja 1970-luvuilla kommunisteja vastaan ja joutui lopulta vetäytymään?",
-        "options": [
-          "Vietnamin",
-          "Kuuban",
-          "Intian",
-          "Meksikon"
-        ],
-        "correct": "Vietnamin",
-        "imageUrl": "images/history/hist_9_12.svg",
-        "explanation": "Vietnamin sota herätti suuria mielenosoituksia myös Yhdysvalloissa. Vuonna 1975 maa yhdistyi kommunistien hallintaan."
-      },
-      {
-        "id": "hist_9_13",
-        "question": "Kuka julisti Kiinan kansantasavallan perustetuksi vuonna 1949?",
-        "options": [
-          "Mao Zedong",
-          "Chiang Kai-shek",
-          "Deng Xiaoping",
-          "Sun Yat-sen"
-        ],
-        "correct": "Mao Zedong",
-        "imageUrl": "images/history/hist_9_13.svg",
-        "explanation": "Kommunistit voittivat Kiinan sisällissodan. Hävinneet kansallismieliset pakenivat Taiwanin saarelle."
-      },
-      {
-        "id": "hist_9_14",
-        "question": "Kuka Neuvostoliiton johtaja aloitti 1980-luvulla uudistukset nimeltä glasnost (avoimuus) ja perestroika (uudistaminen)?",
-        "options": [
-          "Mihail Gorbatšov",
-          "Josif Stalin",
-          "Nikita Hruštšov",
-          "Leonid Brežnev"
-        ],
-        "correct": "Mihail Gorbatšov",
-        "imageUrl": "images/history/hist_9_14.svg",
-        "explanation": "Gorbatšovin uudistukset lisäsivät vapautta, mutta niitä ei voitu enää pysäyttää. Hän sai Nobelin rauhanpalkinnon vuonna 1990."
-      },
-      {
-        "id": "hist_9_15",
-        "question": "Minä vuonna Berliinin muuri murtui?",
-        "options": [
-          "1989",
-          "1961",
-          "1979",
-          "1999"
-        ],
-        "correct": "1989",
-        "imageUrl": "images/history/hist_9_15.svg",
-        "explanation": "Marraskuussa 1989 berliiniläiset kiipesivät muurille ja alkoivat hakata sitä palasiksi. Saksa yhdistyi seuraavana vuonna."
-      },
-      {
-        "id": "hist_9_16",
-        "question": "Minä vuonna Neuvostoliitto hajosi ja kylmä sota päättyi?",
-        "options": [
-          "1991",
-          "1945",
-          "1975",
-          "2001"
-        ],
-        "correct": "1991",
-        "imageUrl": "images/history/hist_9_16.svg",
-        "explanation": "Neuvostoliitosta syntyi 15 itsenäistä valtiota, kuten Venäjä, Ukraina ja Baltian maat. Viro, Latvia ja Liettua palasivat itsenäisiksi."
-      },
-      {
-        "id": "hist_9_17",
-        "question": "Minkä sopimuksen Suomi ja Neuvostoliitto solmivat vuonna 1948?",
-        "options": [
-          "YYA-sopimuksen eli ystävyys-, yhteistyö- ja avunantosopimuksen",
-          "Pariisin rauhansopimuksen",
-          "Tarton rauhan",
-          "Maastrichtin sopimuksen"
-        ],
-        "correct": "YYA-sopimuksen eli ystävyys-, yhteistyö- ja avunantosopimuksen",
-        "imageUrl": "images/history/hist_9_17.svg",
-        "explanation": "YYA-sopimus velvoitti Suomen torjumaan Neuvostoliittoon Suomen kautta suuntautuvan hyökkäyksen. Se oli voimassa vuoteen 1992."
-      },
-      {
-        "id": "hist_9_18",
-        "question": "Kuka toimi Suomen presidenttinä vuosina 1946–1956 ja loi luottamukseen perustuvan idänpolitiikan?",
-        "options": [
-          "J. K. Paasikivi",
-          "Urho Kekkonen",
-          "Risto Ryti",
-          "Mauno Koivisto"
-        ],
-        "correct": "J. K. Paasikivi",
-        "imageUrl": "images/history/hist_9_18.svg",
-        "explanation": "Paasikiven ajatuksena oli, että Suomen on rakennettava hyvät suhteet Neuvostoliittoon. Linjaa jatkoi Urho Kekkonen."
-      },
-      {
-        "id": "hist_9_19",
-        "question": "Kuka oli Suomen presidenttinä pisimpään, vuodesta 1956 vuoteen 1982?",
-        "options": [
-          "Urho Kekkonen",
-          "J. K. Paasikivi",
-          "Mauno Koivisto",
-          "Tarja Halonen"
-        ],
-        "correct": "Urho Kekkonen",
-        "imageUrl": "images/history/hist_9_18.svg",
-        "explanation": "Kekkonen oli presidenttinä yli 25 vuotta. Hänen aikanaan presidentillä oli paljon valtaa erityisesti ulkopolitiikassa."
-      },
-      {
-        "id": "hist_9_20",
-        "question": "Minä vuonna Helsingissä järjestettiin kesäolympialaiset?",
-        "options": [
-          "1952",
-          "1940",
-          "1972",
-          "1992"
-        ],
-        "correct": "1952",
-        "imageUrl": "images/history/hist_9_20.svg",
-        "explanation": "Kisat piti alun perin pitää jo vuonna 1940, mutta sota esti ne. Vuoden 1952 kisat nostivat sodista toipuvan Suomen mielialaa."
-      },
-      {
-        "id": "hist_9_21",
-        "question": "Minkä Helsingin lähellä olevan alueen Neuvostoliitto palautti Suomelle vuonna 1956?",
-        "options": [
-          "Porkkalan",
-          "Petsamon",
-          "Karjalan kannaksen",
-          "Hangon"
-        ],
-        "correct": "Porkkalan",
-        "imageUrl": "images/history/hist_9_21.svg",
-        "explanation": "Porkkala oli vuokrattu Neuvostoliiton sotilastukikohdaksi vuoden 1944 välirauhassa. Sen palautus oli Suomelle tärkeä merkki suhteiden paranemisesta."
-      },
-      {
-        "id": "hist_9_22",
-        "question": "Mitä tarkoittaa termi suomettuminen?",
-        "options": [
-          "Pienen maan alistumista suuren naapurin tahtoon ulkopolitiikassa",
-          "Suomen kielen leviämistä Ruotsiin",
-          "Suomen liittymistä Natoon",
-          "Maaseudun autioitumista"
-        ],
-        "correct": "Pienen maan alistumista suuren naapurin tahtoon ulkopolitiikassa",
-        "imageUrl": "images/history/hist_9_17.svg",
-        "explanation": "Länsi-Saksassa syntynyt sana kuvasi kylmän sodan Suomea. Esimerkiksi Neuvostoliiton arvostelua vältettiin lehdistössä ja politiikassa."
-      },
-      {
-        "id": "hist_9_23",
-        "question": "Mikä Euroopan turvallisuutta käsitellyt huippukokous pidettiin Helsingissä vuonna 1975?",
-        "options": [
-          "ETYK eli Euroopan turvallisuus- ja yhteistyökonferenssi",
-          "Jaltan konferenssi",
-          "YK:n perustamiskokous",
-          "Naton huippukokous"
-        ],
-        "correct": "ETYK eli Euroopan turvallisuus- ja yhteistyökonferenssi",
-        "imageUrl": "images/history/hist_9_23.svg",
-        "explanation": "Lähes kaikki Euroopan maat sekä Yhdysvallat ja Kanada allekirjoittivat Finlandia-talossa päätösasiakirjan, jossa luvattiin kunnioittaa rajoja ja ihmisoikeuksia."
-      },
-      {
-        "id": "hist_9_24",
-        "question": "Mitä 1960- ja 1970-lukujen \"suuri muutto\" tarkoitti Suomessa?",
-        "options": [
-          "Ihmisten muuttoa maalta kaupunkeihin ja Ruotsiin",
-          "Karjalan evakkojen paluuta kotiin",
-          "Pääkaupungin siirtoa Turusta Helsinkiin",
-          "Saamelaisten muuttoa etelään"
-        ],
-        "correct": "Ihmisten muuttoa maalta kaupunkeihin ja Ruotsiin",
-        "imageUrl": "images/history/hist_9_24.svg",
-        "explanation": "Maatalouden koneellistuminen vähensi työtä maaseudulla. Satojatuhansia suomalaisia muutti töihin Ruotsin tehtaisiin."
-      },
-      {
-        "id": "hist_9_25",
-        "question": "Mikä kaikille yhteinen koulu otettiin Suomessa käyttöön 1970-luvulla?",
-        "options": [
-          "Peruskoulu",
-          "Kansakoulu",
-          "Oppikoulu",
-          "Ammattikoulu"
-        ],
-        "correct": "Peruskoulu",
-        "imageUrl": "images/history/hist_9_25.svg",
-        "explanation": "Peruskoulu korvasi jaon kansakouluun ja oppikouluun. Se oli tärkeä osa hyvinvointivaltiota, joka takaa kaikille samat mahdollisuudet."
-      },
-      {
-        "id": "hist_9_26",
-        "question": "Minä vuonna Suomi liittyi Euroopan unioniin?",
-        "options": [
-          "1995",
-          "1975",
-          "1989",
-          "2004"
-        ],
-        "correct": "1995",
-        "imageUrl": "images/history/hist_9_26.svg",
-        "explanation": "Liittymisestä järjestettiin kansanäänestys vuonna 1994, ja enemmistö äänesti sen puolesta. Samaan aikaan EU:hun liittyivät Ruotsi ja Itävalta."
-      },
-      {
-        "id": "hist_9_27",
-        "question": "Minä vuonna euro tuli Suomessa käyttöön kolikkoina ja seteleinä markan tilalle?",
-        "options": [
-          "2002",
-          "1995",
-          "1999",
-          "2010"
-        ],
-        "correct": "2002",
-        "imageUrl": "images/history/hist_9_27.svg",
-        "explanation": "Euroa käytettiin tilirahana jo vuodesta 1999. Käteinen euro korvasi markan vuoden 2002 alussa."
-      },
-      {
-        "id": "hist_9_28",
-        "question": "Minkä maan kanssa käydyn kaupan romahdus syvensi Suomen lamaa 1990-luvun alussa?",
-        "options": [
-          "Neuvostoliiton",
-          "Ruotsin",
-          "Saksan",
-          "Yhdysvaltojen"
-        ],
-        "correct": "Neuvostoliiton",
-        "imageUrl": "images/history/hist_9_28.svg",
-        "explanation": "Idänkaupan loppuminen ja velkaantuminen syöksivät Suomen syvään lamaan. Työttömyys nousi lähes 20 prosenttiin."
-      },
-      {
         "id": "hist_9_29",
         "question": "Mikä suomalainen yritys oli 2000-luvun alussa maailman suurin matkapuhelinvalmistaja?",
         "options": [
@@ -3012,136 +1644,6 @@
         "correct": "Nokia",
         "imageUrl": "images/history/hist_9_29.svg",
         "explanation": "Nokia kasvoi kumisaappaita ja kaapeleita tehneestä yhtiöstä matkapuhelinjätiksi. Se nosti Suomen ulos lamasta ja teki maasta tunnetun teknologiamaan."
-      },
-      {
-        "id": "hist_9_30",
-        "question": "Minä vuonna Suomesta tuli Naton jäsen?",
-        "options": [
-          "2023",
-          "1949",
-          "1995",
-          "2014"
-        ],
-        "correct": "2023",
-        "imageUrl": "images/history/hist_9_30.svg",
-        "explanation": "Suomi haki Naton jäsenyyttä yhdessä Ruotsin kanssa sen jälkeen, kun Venäjä hyökkäsi Ukrainaan helmikuussa 2022."
-      },
-      {
-        "id": "hist_9_31",
-        "question": "Kuka Suomen entinen presidentti sai Nobelin rauhanpalkinnon vuonna 2008 työstään rauhanvälittäjänä?",
-        "options": [
-          "Martti Ahtisaari",
-          "Urho Kekkonen",
-          "Tarja Halonen",
-          "Sauli Niinistö"
-        ],
-        "correct": "Martti Ahtisaari",
-        "imageUrl": "images/history/hist_9_31.svg",
-        "explanation": "Ahtisaari toimi rauhanneuvottelijana esimerkiksi Namibiassa, Indonesian Acehissa ja Kosovossa."
-      },
-      {
-        "id": "hist_9_32",
-        "question": "Kuka oli Suomen ensimmäinen naispresidentti?",
-        "options": [
-          "Tarja Halonen",
-          "Minna Canth",
-          "Elisabeth Rehn",
-          "Sanna Marin"
-        ],
-        "correct": "Tarja Halonen",
-        "imageUrl": "images/history/hist_9_18.svg",
-        "explanation": "Halonen oli presidenttinä vuosina 2000–2012. Suomalaiset naiset olivat saaneet äänioikeuden jo vuonna 1906."
-      },
-      {
-        "id": "hist_9_33",
-        "question": "Mikä Britannian siirtomaa itsenäistyi vuonna 1947 osin Mahatma Gandhin väkivallattoman vastarinnan ansiosta?",
-        "options": [
-          "Intia",
-          "Egypti",
-          "Australia",
-          "Kenia"
-        ],
-        "correct": "Intia",
-        "imageUrl": "images/history/hist_9_33.svg",
-        "explanation": "Itsenäistyessään Britannian Intia jakautui hindulaiseen Intiaan ja muslimien Pakistaniin. Jakoon liittyi suuria pakolaisvirtoja ja väkivaltaa."
-      },
-      {
-        "id": "hist_9_34",
-        "question": "Mitä tarkoittaa dekolonisaatio?",
-        "options": [
-          "Siirtomaiden itsenäistymistä",
-          "Uusien siirtomaiden valloittamista",
-          "Kaupunkien rakentamista",
-          "Teollisuuden siirtymistä Aasiaan"
-        ],
-        "correct": "Siirtomaiden itsenäistymistä",
-        "imageUrl": "images/history/hist_9_34.svg",
-        "explanation": "Toisen maailmansodan jälkeen kymmenet Aasian ja Afrikan maat itsenäistyivät. Vuotta 1960 kutsutaan Afrikan vuodeksi, koska silloin itsenäistyi 17 Afrikan maata."
-      },
-      {
-        "id": "hist_9_35",
-        "question": "Kuka johti Yhdysvalloissa mustien kansalaisoikeusliikettä ja piti kuuluisan puheen \"I have a dream\" vuonna 1963?",
-        "options": [
-          "Martin Luther King",
-          "Malcolm X",
-          "Barack Obama",
-          "Abraham Lincoln"
-        ],
-        "correct": "Martin Luther King",
-        "imageUrl": "images/history/hist_9_35.svg",
-        "explanation": "King vastusti rotuerottelua väkivallattomin keinoin. Hän sai Nobelin rauhanpalkinnon vuonna 1964 ja murhattiin vuonna 1968."
-      },
-      {
-        "id": "hist_9_36",
-        "question": "Mitä Etelä-Afrikan rotuerottelupolitiikkaa vastaan Nelson Mandela taisteli?",
-        "options": [
-          "Apartheidia",
-          "Kolonialismia Intiassa",
-          "Kommunismia",
-          "Orjakauppaa"
-        ],
-        "correct": "Apartheidia",
-        "imageUrl": "images/history/hist_9_36.svg",
-        "explanation": "Mandela istui vankilassa 27 vuotta. Vapauduttuaan hänestä tuli vuonna 1994 Etelä-Afrikan ensimmäinen musta presidentti."
-      },
-      {
-        "id": "hist_9_37",
-        "question": "Missä kaupungissa vuonna 1992 allekirjoitetulla sopimuksella perustettiin Euroopan unioni?",
-        "options": [
-          "Maastrichtissa",
-          "Helsingissä",
-          "Moskovassa",
-          "Versailles’ssa"
-        ],
-        "correct": "Maastrichtissa",
-        "imageUrl": "images/history/hist_9_37.svg",
-        "explanation": "Sopimus muutti Euroopan yhteisön Euroopan unioniksi ja valmisteli yhteistä rahaa. EU:n juuret ovat vuonna 1951 perustetussa hiili- ja teräsyhteisössä."
-      },
-      {
-        "id": "hist_9_38",
-        "question": "Mitkä tapahtumat syyskuun 11. päivänä 2001 muuttivat maailmanpolitiikkaa?",
-        "options": [
-          "Terrori-iskut Yhdysvaltoihin",
-          "Berliinin muurin murtuminen",
-          "Euron käyttöönotto",
-          "Neuvostoliiton hajoaminen"
-        ],
-        "correct": "Terrori-iskut Yhdysvaltoihin",
-        "imageUrl": "images/history/hist_9_38.svg",
-        "explanation": "Terroristit kaappasivat matkustajakoneita ja ohjasivat niitä muun muassa New Yorkin World Trade Centerin torneihin. Iskuja seurasi sota Afganistanissa."
-      },
-      {
-        "id": "hist_9_39",
-        "question": "Mitä maailman maat sopivat Pariisin ilmastosopimuksessa vuonna 2015?",
-        "options": [
-          "Ilmaston lämpenemisen hillitsemisestä",
-          "Euron käyttöönotosta",
-          "Kylmän sodan lopettamisesta",
-          "Olympialaisten järjestämisestä"
-        ],
-        "correct": "Ilmaston lämpenemisen hillitsemisestä",
-        "imageUrl": "images/history/hist_9_39.svg",
-        "explanation": "Tavoitteena on pitää maapallon lämpeneminen selvästi alle kahdessa asteessa. Siksi kasvihuonekaasupäästöjä pitää vähentää."
       },
       {
         "id": "hist_9_40",
@@ -3157,162 +1659,6 @@
         "explanation": "Berners-Lee työskenteli tutkimuskeskus CERNissä. Hän halusi, ettei keksintöä patentoida, jotta kaikki voisivat käyttää sitä vapaasti."
       },
       {
-        "id": "hist_9_41",
-        "question": "Minkä maan kansannousun Neuvostoliitto kukisti panssarivaunuin vuonna 1956?",
-        "options": [
-          "Unkarin",
-          "Suomen",
-          "Itävallan",
-          "Jugoslavian"
-        ],
-        "correct": "Unkarin",
-        "imageUrl": "images/history/hist_9_04.svg",
-        "explanation": "Unkarilaiset vaativat vapautta ja irtautumista Varsovan liitosta. Kansannousu murskattiin, ja noin 200 000 unkarilaista pakeni länteen."
-      },
-      {
-        "id": "hist_9_42",
-        "question": "Minkä maan vapausliikkeen eli \"Prahan kevään\" Varsovan liiton joukot kukistivat vuonna 1968?",
-        "options": [
-          "Tšekkoslovakian",
-          "Puolan",
-          "Romanian",
-          "Itä-Saksan"
-        ],
-        "correct": "Tšekkoslovakian",
-        "imageUrl": "images/history/hist_9_42.svg",
-        "explanation": "Tšekkoslovakian johto halusi \"sosialismia ihmiskasvoin\", esimerkiksi sananvapautta. Neuvostoliitto ei hyväksynyt uudistuksia."
-      },
-      {
-        "id": "hist_9_43",
-        "question": "Mikä puolalainen ammattiliitto haastoi kommunistisen hallinnon 1980-luvulla Lech Wałęsan johdolla?",
-        "options": [
-          "Solidaarisuus",
-          "Komintern",
-          "Glasnost",
-          "Punakaarti"
-        ],
-        "correct": "Solidaarisuus",
-        "imageUrl": "images/history/hist_9_43.svg",
-        "explanation": "Solidaarisuus syntyi Gdańskin telakan lakosta vuonna 1980. Vuonna 1989 Puolassa pidettiin osittain vapaat vaalit, ja Wałęsasta tuli myöhemmin presidentti."
-      },
-      {
-        "id": "hist_9_44",
-        "question": "Miten länsivallat vastasivat, kun Neuvostoliitto katkaisi maayhteydet Länsi-Berliiniin vuosina 1948–1949?",
-        "options": [
-          "Ne lennättivät kaupunkiin ruokaa ja hiiltä ilmasillalla",
-          "Ne hyökkäsivät Moskovaan",
-          "Ne luovuttivat Länsi-Berliinin",
-          "Ne rakensivat tunnelin Ranskaan"
-        ],
-        "correct": "Ne lennättivät kaupunkiin ruokaa ja hiiltä ilmasillalla",
-        "imageUrl": "images/history/hist_9_44.svg",
-        "explanation": "Lentokoneita laskeutui Länsi-Berliiniin parhaimmillaan muutaman minuutin välein. Saarto purettiin keväällä 1949."
-      },
-      {
-        "id": "hist_9_45",
-        "question": "Minä vuonna Itä- ja Länsi-Saksa yhdistyivät jälleen yhdeksi valtioksi?",
-        "options": [
-          "1990",
-          "1961",
-          "1975",
-          "2000"
-        ],
-        "correct": "1990",
-        "imageUrl": "images/history/hist_9_15.svg",
-        "explanation": "Saksa oli jaettu kahdeksi valtioksi vuonna 1949. Yhdistyminen tapahtui 3. lokakuuta 1990, vajaa vuosi muurin murtumisen jälkeen."
-      },
-      {
-        "id": "hist_9_46",
-        "question": "Mikä Yhdysvaltain presidentti murhattiin Dallasissa vuonna 1963?",
-        "options": [
-          "John F. Kennedy",
-          "Abraham Lincoln",
-          "Richard Nixon",
-          "Franklin D. Roosevelt"
-        ],
-        "correct": "John F. Kennedy",
-        "imageUrl": "images/history/hist_9_46.svg",
-        "explanation": "Kennedy oli presidenttinä Kuuban ohjuskriisin aikana. Hän myös lupasi, että Yhdysvallat vie ihmisen Kuuhun ennen 1960-luvun loppua."
-      },
-      {
-        "id": "hist_9_47",
-        "question": "Minä vuonna Israelin valtio perustettiin?",
-        "options": [
-          "1948",
-          "1918",
-          "1939",
-          "1967"
-        ],
-        "correct": "1948",
-        "imageUrl": "images/history/hist_9_47.svg",
-        "explanation": "Perustamista seurasi heti sota naapurimaiden kanssa, ja satoja tuhansia palestiinalaisia joutui pakolaisiksi. Israelin ja palestiinalaisten konflikti jatkuu yhä."
-      },
-      {
-        "id": "hist_9_48",
-        "question": "Mihin maahan Neuvostoliitto hyökkäsi vuonna 1979 ja kävi sotaa kymmenen vuotta?",
-        "options": [
-          "Afganistaniin",
-          "Kiinaan",
-          "Iraniin",
-          "Suomeen"
-        ],
-        "correct": "Afganistaniin",
-        "imageUrl": "images/history/hist_9_11.svg",
-        "explanation": "Sota oli Neuvostoliitolle kallis ja epäonnistunut. Sitä on verrattu Yhdysvaltojen Vietnamin sotaan."
-      },
-      {
-        "id": "hist_9_49",
-        "question": "Mikä oli \"Baltian ketju\" elokuussa 1989?",
-        "options": [
-          "Noin kahden miljoonan ihmisen ihmisketju Tallinnasta Vilnaan",
-          "Rautatie Leningradista Riikaan",
-          "Neuvostoliiton sotilastukikohtien sarja",
-          "Itämeren ylittävä silta"
-        ],
-        "correct": "Noin kahden miljoonan ihmisen ihmisketju Tallinnasta Vilnaan",
-        "imageUrl": "images/history/hist_9_49.svg",
-        "explanation": "Virolaiset, latvialaiset ja liettualaiset vaativat itsenäisyyttä rauhanomaisesti. Maat itsenäistyivät uudelleen vuonna 1991."
-      },
-      {
-        "id": "hist_9_50",
-        "question": "Kuka oli Suomen presidentti vuosina 1982–1994, Kekkosen jälkeen?",
-        "options": [
-          "Mauno Koivisto",
-          "Martti Ahtisaari",
-          "Urho Kekkonen",
-          "Sauli Niinistö"
-        ],
-        "correct": "Mauno Koivisto",
-        "imageUrl": "images/history/hist_9_18.svg",
-        "explanation": "Koiviston aikana kylmä sota päättyi ja Neuvostoliitto hajosi. Hänen kaudellaan myös presidentin valtaoikeuksia alettiin vähentää."
-      },
-      {
-        "id": "hist_9_51",
-        "question": "Mikä oli Suomen noottikriisi vuonna 1961?",
-        "options": [
-          "Neuvostoliiton vaatimus aloittaa YYA-sopimuksen mukaiset sotilaalliset neuvottelut",
-          "Suomen markan arvon romahdus",
-          "Riita Ruotsin kanssa Ahvenanmaasta",
-          "Kiista olympialaisten järjestämisestä"
-        ],
-        "correct": "Neuvostoliiton vaatimus aloittaa YYA-sopimuksen mukaiset sotilaalliset neuvottelut",
-        "imageUrl": "images/history/hist_9_17.svg",
-        "explanation": "Kekkonen matkusti tapaamaan Neuvostoliiton johtajaa Nikita Hruštšovia, ja neuvotteluista luovuttiin. Kriisi vahvisti Kekkosen asemaa."
-      },
-      {
-        "id": "hist_9_52",
-        "question": "Mihin tehtäviin suomalaisia sotilaita on lähetetty YK:n joukoissa vuodesta 1956 lähtien?",
-        "options": [
-          "Rauhanturvaamiseen",
-          "Avaruustutkimukseen",
-          "Valloitussotiin",
-          "Olympiakisojen järjestämiseen"
-        ],
-        "correct": "Rauhanturvaamiseen",
-        "imageUrl": "images/history/hist_9_52.svg",
-        "explanation": "Ensimmäinen operaatio oli Suezilla Egyptissä. Kymmenet tuhannet suomalaiset ovat palvelleet rauhanturvaajina esimerkiksi Kyproksella ja Libanonissa."
-      },
-      {
         "id": "hist_9_53",
         "question": "Missä tapahtui vuonna 1986 maailman pahin ydinvoimalaonnettomuus?",
         "options": [
@@ -3326,95 +1672,446 @@
         "explanation": "Ydinvoimala sijaitsi Neuvostoliittoon kuuluneessa Ukrainassa. Radioaktiivista laskeumaa levisi myös Suomeen."
       },
       {
-        "id": "hist_9_54",
-        "question": "Minä päivänä Venäjä aloitti laajamittaisen hyökkäyksen Ukrainaan?",
+        "id": "hist_9_61",
+        "question": "Mitkä tutkijat selvittivät vuonna 1953 DNA:n kierreportaita muistuttavan rakenteen?",
         "options": [
-          "24. helmikuuta 2022",
-          "9. marraskuuta 1989",
-          "11. syyskuuta 2001",
-          "1. tammikuuta 1995"
+          "James Watson ja Francis Crick",
+          "Wrightin veljekset",
+          "Marie ja Pierre Curie",
+          "Steve Jobs ja Steve Wozniak"
         ],
-        "correct": "24. helmikuuta 2022",
-        "imageUrl": "images/history/hist_9_54.svg",
-        "explanation": "Hyökkäys on Euroopan suurin sota sitten toisen maailmansodan. Se sai Suomen ja Ruotsin hakemaan Naton jäsenyyttä."
+        "correct": "James Watson ja Francis Crick",
+        "imageUrl": "images/history/hist_9_61.svg",
+        "explanation": "Rosalind Franklinin röntgenkuvat auttoivat ratkaisevasti löydössä. DNA sisältää eliöiden perimän eli ohjeet niiden rakentumiselle."
       },
       {
-        "id": "hist_9_55",
-        "question": "Minkä Ukrainalle kuuluneen niemimaan Venäjä valtasi ja liitti itseensä vuonna 2014?",
+        "id": "hist_9_62",
+        "question": "Mihin tautiin Jonas Salk kehitti rokotteen vuonna 1955?",
         "options": [
-          "Krimin",
-          "Kuolan",
-          "Jyllannin",
-          "Balkanin"
+          "Polioon",
+          "Isorokkoon",
+          "Malariaan",
+          "Flunssaan"
         ],
-        "correct": "Krimin",
-        "imageUrl": "images/history/hist_9_55.svg",
-        "explanation": "Liittämistä ei ole hyväksytty kansainvälisesti. Samana vuonna Itä-Ukrainassa alkoivat taistelut Venäjän tukemien joukkojen kanssa."
+        "correct": "Polioon",
+        "imageUrl": "images/history/hist_9_62.svg",
+        "explanation": "Polio halvaannutti vuosittain tuhansia lapsia. Salk ei patentoinut rokotettaan, jotta se olisi kaikkien saatavilla."
       },
       {
-        "id": "hist_9_56",
-        "question": "Kuka Kiinan johtaja aloitti vuonna 1978 talousuudistukset, joiden ansiosta Kiinasta kasvoi talousmahti?",
+        "id": "hist_9_63",
+        "question": "Minkä kiinnittimen sveitsiläinen George de Mestral patentoi vuonna 1955 nähtyään takiaisten tarttuvan koiransa turkkiin?",
         "options": [
-          "Deng Xiaoping",
-          "Mao Zedong",
-          "Sun Yat-sen",
-          "Kim Il-sung"
+          "Tarranauhan",
+          "Vetoketjun",
+          "Hakaneulan",
+          "Painonapin"
         ],
-        "correct": "Deng Xiaoping",
-        "imageUrl": "images/history/hist_9_56.svg",
-        "explanation": "Deng salli yksityisyritykset ja ulkomaiset sijoitukset, mutta kommunistinen puolue säilytti vallan. Kiina on nykyään yksi maailman suurimmista talouksista."
+        "correct": "Tarranauhan",
+        "imageUrl": "images/history/hist_9_63.svg",
+        "explanation": "Tarranauhassa pienet koukut tarttuvat silmukoihin. Luonnosta mallia ottavaa keksimistä kutsutaan biomimetiikaksi."
       },
       {
-        "id": "hist_9_57",
-        "question": "Mitä Pekingin Taivaallisen rauhan aukiolla tapahtui kesäkuussa 1989?",
+        "id": "hist_9_64",
+        "question": "Mikä aurinkoenergiaa suoraan sähköksi muuttava laite kehitettiin käyttökelpoiseksi vuonna 1954?",
         "options": [
-          "Armeija kukisti väkivaltaisesti demokratiaa vaatineet mielenosoittajat",
-          "Kiinan olympialaiset avattiin",
-          "Mao julisti kansantasavallan",
-          "Kiina liittyi YK:hon"
+          "Aurinkopaneeli",
+          "Tuulivoimala",
+          "Ydinreaktori",
+          "Höyryturbiini"
         ],
-        "correct": "Armeija kukisti väkivaltaisesti demokratiaa vaatineet mielenosoittajat",
-        "imageUrl": "images/history/hist_9_57.svg",
-        "explanation": "Uhrien tarkkaa määrää ei tiedetä. Tapahtumista puhuminen on Kiinassa edelleen sensuroitua."
+        "correct": "Aurinkopaneeli",
+        "imageUrl": "images/history/hist_9_64.svg",
+        "explanation": "Ensimmäiset aurinkopaneelit olivat kalliita ja niitä käytettiin satelliiteissa. Nykyään niitä näkee talojen katoilla myös Suomessa."
       },
       {
-        "id": "hist_9_58",
-        "question": "Mitä tarkoittaa globalisaatio?",
+        "id": "hist_9_65",
+        "question": "Mikä vuonna 1958 keksitty pieni elektroniikan osa sisältää kokonaisen virtapiirin yhdellä piilevyllä?",
         "options": [
-          "Maailman maiden talouksien ja kulttuurien kytkeytymistä yhä tiiviimmin toisiinsa",
-          "Maapallon lämpenemistä",
-          "Kansallisvaltioiden syntyä 1800-luvulla",
-          "Siirtomaiden valloittamista"
+          "Mikrosiru",
+          "Hehkulamppu",
+          "Radioputki",
+          "Kuulakärki"
         ],
-        "correct": "Maailman maiden talouksien ja kulttuurien kytkeytymistä yhä tiiviimmin toisiinsa",
-        "imageUrl": "images/history/hist_9_58.svg",
-        "explanation": "Kauppa, matkailu, internet ja kansainväliset yritykset yhdistävät maailmaa. Siksi esimerkiksi talouskriisit ja taudit leviävät nopeasti maasta toiseen."
+        "correct": "Mikrosiru",
+        "imageUrl": "images/history/hist_9_65.svg",
+        "explanation": "Mikrosiruja eli mikropiirejä on lähes kaikissa nykyisissä laitteissa, kuten puhelimissa, autoissa ja pesukoneissa."
       },
       {
-        "id": "hist_9_59",
-        "question": "Minä vuonna Maailman terveysjärjestö WHO julisti koronaviruksen aiheuttaman covid-19-taudin pandemiaksi?",
+        "id": "hist_9_66",
+        "question": "Mikä vuonna 1960 rakennettu laite tuottaa voimakasta ja hyvin kapeaa valonsädettä?",
         "options": [
-          "2020",
-          "2001",
-          "2010",
-          "2023"
+          "Laser",
+          "Taskulamppu",
+          "Tutka",
+          "Majakka"
         ],
-        "correct": "2020",
-        "imageUrl": "images/history/hist_9_59.svg",
-        "explanation": "Pandemian vuoksi kouluja suljettiin ja moni opiskeli etänä. Rokotteet kehitettiin ennätysnopeasti."
+        "correct": "Laser",
+        "imageUrl": "images/history/hist_9_66.svg",
+        "explanation": "Laseria käytetään esimerkiksi silmäleikkauksissa, viivakoodinlukijoissa ja valokuiduissa, jotka kuljettavat internetliikennettä."
       },
       {
-        "id": "hist_9_60",
-        "question": "Mikä vuonna 2010 Tunisiasta alkanut mielenosoitusten aalto levisi moniin Pohjois-Afrikan ja Lähi-idän maihin?",
+        "id": "hist_9_67",
+        "question": "Missä maassa tehtiin maailman ensimmäinen sydämensiirtoleikkaus vuonna 1967?",
         "options": [
-          "Arabikevät",
-          "Prahan kevät",
-          "Solidaarisuus",
-          "Kulttuurivallankumous"
+          "Etelä-Afrikassa",
+          "Suomessa",
+          "Japanissa",
+          "Brasiliassa"
         ],
-        "correct": "Arabikevät",
-        "imageUrl": "images/history/hist_9_60.svg",
-        "explanation": "Mielenosoittajat vaativat demokratiaa ja parempaa elämää. Joissakin maissa hallitsijat kaatuivat, mutta esimerkiksi Syyriassa syttyi pitkä sisällissota."
+        "correct": "Etelä-Afrikassa",
+        "imageUrl": "images/history/hist_9_67.svg",
+        "explanation": "Leikkauksen teki kirurgi Christiaan Barnard Kapkaupungissa. Nykyään sydämensiirtoja tehdään myös Suomessa."
+      },
+      {
+        "id": "hist_9_68",
+        "question": "Minkä suomalainen yhtiö Fiskars toi myyntiin vuonna 1967, ja niistä tuli maailmankuulu muotoiluklassikko?",
+        "options": [
+          "Oranssikahvaiset sakset",
+          "Kumisaappaat",
+          "Puukko",
+          "Lumilapio"
+        ],
+        "correct": "Oranssikahvaiset sakset",
+        "imageUrl": "images/history/hist_9_68.svg",
+        "explanation": "Saksien kahvat olivat ensimmäisiä muovisia kahvoja. Oranssi väri oli sattumaa, mutta siitä tuli Fiskarsin tavaramerkki."
+      },
+      {
+        "id": "hist_9_69",
+        "question": "Mikä vuonna 1969 rakennettu tietokoneverkko oli internetin edeltäjä?",
+        "options": [
+          "ARPANET",
+          "Nokia",
+          "Facebook",
+          "Wikipedia"
+        ],
+        "correct": "ARPANET",
+        "imageUrl": "images/history/hist_9_69.svg",
+        "explanation": "ARPANET yhdisti aluksi neljä yliopistojen tietokonetta Yhdysvalloissa. Siitä kasvoi vähitellen maailmanlaajuinen internet."
+      },
+      {
+        "id": "hist_9_70",
+        "question": "Minkä merkin Ray Tomlinson otti käyttöön vuonna 1971, kun hän lähetti ensimmäisen sähköpostin?",
+        "options": [
+          "@-merkin eli at-merkin",
+          "#-merkin",
+          "&-merkin",
+          "€-merkin"
+        ],
+        "correct": "@-merkin eli at-merkin",
+        "imageUrl": "images/history/hist_9_70.svg",
+        "explanation": "Merkki erottaa käyttäjän nimen ja palvelimen nimen toisistaan. Suomessa sitä kutsutaan usein miukumauku- tai kissanhäntämerkiksi."
+      },
+      {
+        "id": "hist_9_71",
+        "question": "Mitä tuotteessa luettiin ensimmäisen kerran kaupan kassalla vuonna 1974?",
+        "options": [
+          "Viivakoodi",
+          "Lähimaksusiru",
+          "QR-koodi",
+          "Hintalappu"
+        ],
+        "correct": "Viivakoodi",
+        "imageUrl": "images/history/hist_9_71.svg",
+        "explanation": "Ensimmäinen viivakoodilla myyty tuote oli purukumipaketti. Viivakoodi nopeutti kassajonoja ja varastonhallintaa."
+      },
+      {
+        "id": "hist_9_72",
+        "question": "Mikä hammasystävällinen makeutusaine tuli suomalaisten tutkimusten ansiosta tunnetuksi purukumeissa 1970-luvulla?",
+        "options": [
+          "Ksylitoli",
+          "Sakariini",
+          "Aspartaami",
+          "Hunaja"
+        ],
+        "correct": "Ksylitoli",
+        "imageUrl": "images/history/hist_9_72.svg",
+        "explanation": "Turun yliopiston tutkimuksissa havaittiin, että ksylitoli vähentää reikiä hampaissa. Ksylitolia valmistetaan esimerkiksi koivusta."
+      },
+      {
+        "id": "hist_9_73",
+        "question": "Mikä yliäänellä lentänyt matkustajakone aloitti reittilennot vuonna 1976?",
+        "options": [
+          "Concorde",
+          "Hindenburg",
+          "Boeing 747",
+          "Zeppelin"
+        ],
+        "correct": "Concorde",
+        "imageUrl": "images/history/hist_9_73.svg",
+        "explanation": "Concorde lensi Lontoosta New Yorkiin noin kolmessa ja puolessa tunnissa. Liikenne lopetettiin vuonna 2003, koska lennot olivat kalliita."
+      },
+      {
+        "id": "hist_9_74",
+        "question": "Missä otettiin käyttöön Suomen ensimmäinen ydinvoimala vuonna 1977?",
+        "options": [
+          "Loviisassa",
+          "Imatralla",
+          "Tampereella",
+          "Rovaniemellä"
+        ],
+        "correct": "Loviisassa",
+        "imageUrl": "images/history/hist_9_53.svg",
+        "explanation": "Ydinvoima tuottaa sähköä ilman hiilidioksidipäästöjä. Nykyään Suomessa on ydinvoimaloita Loviisassa ja Olkiluodossa."
+      },
+      {
+        "id": "hist_9_75",
+        "question": "Mitkä yritykset toivat henkilökohtaiset tietokoneet tavallisten ihmisten koteihin ja toimistoihin 1970–1980-luvuilla?",
+        "options": [
+          "Apple ja IBM",
+          "Nokia ja Kone",
+          "Ford ja Benz",
+          "Disney ja Fazer"
+        ],
+        "correct": "Apple ja IBM",
+        "imageUrl": "images/history/hist_9_75.svg",
+        "explanation": "Ennen tätä tietokoneet olivat suuria ja kalliita laitteita yliopistoissa ja suuryrityksissä. Kotitietokoneilla pelattiin, kirjoitettiin ja ohjelmoitiin."
+      },
+      {
+        "id": "hist_9_76",
+        "question": "Mikä lääketieteen saavutus tehtiin vuonna 1978, kun Englannissa syntyi Louise Brown?",
+        "options": [
+          "Ensimmäinen koeputkihedelmöityksellä alkunsa saanut lapsi",
+          "Ensimmäinen sydämensiirto",
+          "Ensimmäinen röntgenkuva",
+          "Ensimmäinen rokote"
+        ],
+        "correct": "Ensimmäinen koeputkihedelmöityksellä alkunsa saanut lapsi",
+        "imageUrl": "images/history/hist_9_76.svg",
+        "explanation": "Koeputkihedelmöityksessä munasolu hedelmöitetään laboratoriossa. Menetelmän avulla on syntynyt miljoonia lapsia."
+      },
+      {
+        "id": "hist_9_77",
+        "question": "Minkä suomalainen yhtiö Polar keksi vuonna 1982?",
+        "options": [
+          "Langattoman sykemittarin",
+          "Matkapuhelimen",
+          "Navigaattorin",
+          "Sähköauton"
+        ],
+        "correct": "Langattoman sykemittarin",
+        "imageUrl": "images/history/hist_9_77.svg",
+        "explanation": "Sykemittarin keksiminen sai alkunsa Oulun yliopistosta ja hiihtovalmentajien tarpeista. Nykyään syke mitataan monella urheilukellolla."
+      },
+      {
+        "id": "hist_9_78",
+        "question": "Mikä vuonna 1982 markkinoille tullut levy tallensi musiikin digitaalisesti ja luettiin laservalolla?",
+        "options": [
+          "CD-levy",
+          "Vinyylilevy",
+          "C-kasetti",
+          "Disketti"
+        ],
+        "correct": "CD-levy",
+        "imageUrl": "images/history/hist_9_78.svg",
+        "explanation": "CD-levyllä ääni ei kulunut soitettaessa, toisin kuin vinyylilevyllä. Myöhemmin musiikin kuuntelu siirtyi suoratoistopalveluihin."
+      },
+      {
+        "id": "hist_9_79",
+        "question": "Mikä Neuvostoliitossa vuonna 1984 kehitetty palikkapeli on yksi maailman myydyimmistä videopeleistä?",
+        "options": [
+          "Tetris",
+          "Pong",
+          "Angry Birds",
+          "Minecraft"
+        ],
+        "correct": "Tetris",
+        "imageUrl": "images/history/hist_9_79.svg",
+        "explanation": "Tetriksen keksi tietokonetutkija Aleksei Pažitnov. Peli levisi myöhemmin lähes kaikille pelikoneille ja puhelimille."
+      },
+      {
+        "id": "hist_9_80",
+        "question": "Minkä internetin keskustelupalvelun suomalainen Jarkko Oikarinen kehitti vuonna 1988?",
+        "options": [
+          "IRC:n",
+          "Facebookin",
+          "Wikipedian",
+          "Googlen"
+        ],
+        "correct": "IRC:n",
+        "imageUrl": "images/history/hist_9_80.svg",
+        "explanation": "IRC eli Internet Relay Chat oli yksi ensimmäisistä reaaliaikaisista verkkokeskustelupalveluista. Sitä käytettiin ympäri maailmaa."
+      },
+      {
+        "id": "hist_9_81",
+        "question": "Mikä avaruusteleskooppi lähetettiin kiertämään Maata vuonna 1990?",
+        "options": [
+          "Hubble",
+          "Sputnik",
+          "Apollo",
+          "Vostok"
+        ],
+        "correct": "Hubble",
+        "imageUrl": "images/history/hist_9_81.svg",
+        "explanation": "Avaruudessa ilmakehä ei sumenna kuvia. Hubblen kuvat ovat paljastaneet esimerkiksi kaukaisia galakseja ja tähtien syntyä."
+      },
+      {
+        "id": "hist_9_82",
+        "question": "Missä maassa soitettiin maailman ensimmäinen GSM-matkapuhelu vuonna 1991?",
+        "options": [
+          "Suomessa",
+          "Yhdysvalloissa",
+          "Japanissa",
+          "Ruotsissa"
+        ],
+        "correct": "Suomessa",
+        "imageUrl": "images/history/hist_9_82.svg",
+        "explanation": "Puhelun soitti pääministeri Harri Holkeri. GSM-tekniikka teki matkapuhelimista digitaalisia ja mahdollisti myöhemmin tekstiviestit."
+      },
+      {
+        "id": "hist_9_83",
+        "question": "Minkä käyttöjärjestelmän suomalainen opiskelija Linus Torvalds aloitti vuonna 1991?",
+        "options": [
+          "Linuxin",
+          "Windowsin",
+          "iOS:n",
+          "Symbianin"
+        ],
+        "correct": "Linuxin",
+        "imageUrl": "images/history/hist_9_83.svg",
+        "explanation": "Linux on avointa lähdekoodia, eli kuka tahansa saa käyttää ja parantaa sitä. Linux pyörittää nykyään esimerkiksi suurinta osaa maailman palvelimista ja Android-puhelimia."
+      },
+      {
+        "id": "hist_9_84",
+        "question": "Mikä vuonna 1991 kaupalliseen käyttöön tullut akku on nykyisten puhelinten ja sähköautojen voimanlähde?",
+        "options": [
+          "Litiumioniakku",
+          "Lyijyakku",
+          "Höyrykattila",
+          "Voltan paristo"
+        ],
+        "correct": "Litiumioniakku",
+        "imageUrl": "images/history/hist_9_84.svg",
+        "explanation": "Litiumioniakku on kevyt ja sen voi ladata satoja kertoja. Sen kehittäjät saivat Nobelin palkinnon vuonna 2019."
+      },
+      {
+        "id": "hist_9_85",
+        "question": "Minkä tietoturvaohjelman suomalainen Tatu Ylönen kehitti vuonna 1995 suojaamaan tietoliikennettä?",
+        "options": [
+          "SSH:n",
+          "Linuxin",
+          "IRC:n",
+          "Angry Birdsin"
+        ],
+        "correct": "SSH:n",
+        "imageUrl": "images/history/hist_9_85.svg",
+        "explanation": "SSH salaa tietokoneiden välisen yhteyden, jotta salasanoja ei voi urkkia verkosta. Sitä käytetään yhä kaikkialla maailmassa."
+      },
+      {
+        "id": "hist_9_86",
+        "question": "Mikä eläin oli maailman ensimmäinen aikuisen nisäkkään solusta kloonattu eläin vuonna 1996?",
+        "options": [
+          "Dolly-lammas",
+          "Laika-koira",
+          "Hiiri Mikki",
+          "Simpanssi Ham"
+        ],
+        "correct": "Dolly-lammas",
+        "imageUrl": "images/history/hist_9_86.svg",
+        "explanation": "Dolly syntyi Skotlannissa ja oli geneettisesti samanlainen kuin lammas, jonka solusta se luotiin. Kloonaus herätti paljon eettistä keskustelua."
+      },
+      {
+        "id": "hist_9_87",
+        "question": "Mikä tietokone voitti vuonna 1997 shakin maailmanmestarin Garri Kasparovin?",
+        "options": [
+          "Deep Blue",
+          "ENIAC",
+          "Linux",
+          "Tetris"
+        ],
+        "correct": "Deep Blue",
+        "imageUrl": "images/history/hist_9_87.svg",
+        "explanation": "Voitto oli merkkipaalu tekoälyn historiassa. Nykyään tekoäly osaa myös esimerkiksi tunnistaa kuvia ja kirjoittaa tekstiä."
+      },
+      {
+        "id": "hist_9_88",
+        "question": "Mikä useiden maiden yhteinen tutkimuslaitos alettiin koota avaruuteen vuonna 1998?",
+        "options": [
+          "Kansainvälinen avaruusasema ISS",
+          "Hubble-teleskooppi",
+          "Sputnik",
+          "Apollo 11"
+        ],
+        "correct": "Kansainvälinen avaruusasema ISS",
+        "imageUrl": "images/history/hist_9_88.svg",
+        "explanation": "ISS kiertää Maan noin puolessatoista tunnissa. Siellä on asunut astronautteja yhtäjaksoisesti vuodesta 2000."
+      },
+      {
+        "id": "hist_9_89",
+        "question": "Mikä vapaaehtoisten kirjoittama verkkotietosanakirja perustettiin vuonna 2001?",
+        "options": [
+          "Wikipedia",
+          "Google",
+          "YouTube",
+          "IRC"
+        ],
+        "correct": "Wikipedia",
+        "imageUrl": "images/history/hist_9_89.svg",
+        "explanation": "Kuka tahansa voi muokata Wikipediaa. Suomenkielinen Wikipedia on yksi suurimmista pienen kielen Wikipedioista."
+      },
+      {
+        "id": "hist_9_90",
+        "question": "Mikä suuri tutkimushanke saatiin päätökseen vuonna 2003, kun ihmisen perimä oli selvitetty?",
+        "options": [
+          "Ihmisen genomiprojekti",
+          "Apollo-ohjelma",
+          "Manhattan-projekti",
+          "ARPANET"
+        ],
+        "correct": "Ihmisen genomiprojekti",
+        "imageUrl": "images/history/hist_9_90.svg",
+        "explanation": "Perimän kartoitus auttaa ymmärtämään perinnöllisiä sairauksia ja kehittämään uusia hoitoja."
+      },
+      {
+        "id": "hist_9_91",
+        "question": "Minkä planeetan pinnalla tutkimusmönkijät ovat liikkuneet ja etsineet merkkejä vedestä vuodesta 1997 lähtien?",
+        "options": [
+          "Marsin",
+          "Jupiterin",
+          "Venuksen",
+          "Saturnuksen"
+        ],
+        "correct": "Marsin",
+        "imageUrl": "images/history/hist_9_91.svg",
+        "explanation": "Mönkijöitä ohjataan Maasta, ja viesti kulkee perille useissa minuuteissa. Ne ovat löytäneet todisteita siitä, että Marsissa on joskus virrannut vettä."
+      },
+      {
+        "id": "hist_9_92",
+        "question": "Mikä vuonna 2007 julkaistu puhelin teki kosketusnäytöllisistä älypuhelimista suosittuja?",
+        "options": [
+          "iPhone",
+          "Nokia 3310",
+          "Walkman",
+          "Game Boy"
+        ],
+        "correct": "iPhone",
+        "imageUrl": "images/history/hist_9_92.svg",
+        "explanation": "Älypuhelimessa on puhelin, kamera, nettiselain ja sovelluskauppa samassa laitteessa. Älypuhelimet muuttivat tapaa, jolla ihmiset viestivät ja viettävät aikaa."
+      },
+      {
+        "id": "hist_9_93",
+        "question": "Mikä suomalaisen Rovion vuonna 2009 julkaisema mobiilipeli nousi maailmanlaajuiseksi menestykseksi?",
+        "options": [
+          "Angry Birds",
+          "Tetris",
+          "Clash of Clans",
+          "Pac-Man"
+        ],
+        "correct": "Angry Birds",
+        "imageUrl": "images/history/hist_9_93.svg",
+        "explanation": "Pelissä linnut lingotaan rakennelmiin. Angry Birdsistä tehtiin myöhemmin myös elokuvia ja leluja."
+      },
+      {
+        "id": "hist_9_94",
+        "question": "Mihin satelliittipaikannusjärjestelmää GPS käytetään?",
+        "options": [
+          "Sijainnin selvittämiseen kartalla",
+          "Sään muuttamiseen",
+          "Puheluiden salaamiseen",
+          "Sähkön tuottamiseen"
+        ],
+        "correct": "Sijainnin selvittämiseen kartalla",
+        "imageUrl": "images/history/hist_9_94.svg",
+        "explanation": "Puhelin laskee sijaintinsa useiden satelliittien signaaleista. Tarkka paikannus edellyttää Einsteinin suhteellisuusteorian huomioimista."
       }
     ]
   },

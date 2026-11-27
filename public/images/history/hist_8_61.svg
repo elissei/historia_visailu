@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img">
+  <defs>
+    <radialGradient id="bg-hist_8_61" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#e8d6b0"/>
+      <stop offset="1" stop-color="#b08a5a"/>
+    </radialGradient>
+    <radialGradient id="vig-hist_8_61" cx="50%" cy="50%" r="70%">
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3b2410" stop-opacity="0.45"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8edf0"/><stop offset="0.5" stop-color="#9aa6ad"/><stop offset="1" stop-color="#5b666d"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6c77a"/><stop offset="0.5" stop-color="#c98a3c"/><stop offset="1" stop-color="#7a4a1c"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a5a2b"/><stop offset="0.5" stop-color="#b07a3e"/><stop offset="1" stop-color="#6b4220"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9b3a6"/><stop offset="0.6" stop-color="#7d776b"/><stop offset="1" stop-color="#4d483f"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fae4a"/><stop offset="1" stop-color="#4e6b26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-hist_8_61)"/>
+  <g stroke="#2b1a0c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+    <rect x="0" y="290" width="640" height="70" fill="#6b4a2a"/>
+    <rect x="60" y="50" width="150" height="120" fill="#ffe3a0"/><path d="M135 50 V170 M60 110 H210" stroke-width="5"/>
+    <circle cx="135" cy="110" r="30" fill="#ffb040"/>
+    <rect x="260" y="170" width="220" height="120" fill="#5a5a5a"/><circle cx="310" cy="170" r="40" fill="url(#metal)"/><circle cx="420" cy="170" r="40" fill="url(#metal)"/>
+    <path d="M290 150 h160 l-10 -30 h-140 Z" fill="#f2e6cc"/>
+    <rect x="500" y="230" width="90" height="60" fill="#f7eed8"/><rect x="505" y="215" width="80" height="15" fill="#f2e6cc"/>
+    <rect x="540" y="60" width="20" height="120" rx="10" fill="#f7f7f2"/><rect x="545" y="80" width="10" height="90" fill="#d02a2a" stroke="none"/><circle cx="550" cy="185" r="16" fill="#d02a2a"/>
+  </g>
+  <rect width="640" height="360" fill="url(#vig-hist_8_61)"/>
+  <rect x="8" y="8" width="624" height="344" rx="18" fill="none" stroke="#5a3a1a" stroke-width="6"/>
+  <rect x="18" y="18" width="604" height="324" rx="12" fill="none" stroke="#c9a15a" stroke-width="2" stroke-dasharray="2 8"/>
+</svg>

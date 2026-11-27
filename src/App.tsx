@@ -48,7 +48,7 @@ const forbiddenNames = ['pippeli', 'pillu', 'paska', 'perse', 'kyrpä', 'huora']
 const subjectMeta: Record<Subject, { label: string; description: string }> = {
   history: {
     label: 'Historia',
-    description: 'Suomen ja maailman historiaa yläkoulun loppuun asti. Valitse luokka ja testaa tietosi!'
+    description: 'Keksintöjen ja innovaatioiden historiaa kivikaudesta nykypäivään. Valitse luokka ja testaa tietosi!'
   }
 };
 
@@ -227,7 +227,7 @@ function App() {
             <button className="primary" onClick={handleStart} disabled={!name.trim()}>
               Aloita testi
             </button>
-            <p className="hint">Jokaisella kierroksella on {QUESTIONS_PER_ROUND} satunnaista kysymystä valitun luokan historiasta.</p>
+            <p className="hint">Jokaisella kierroksella on {QUESTIONS_PER_ROUND} satunnaista kysymystä valitun luokan aikakauden keksinnöistä.</p>
           </section>
         </main>
       )}
