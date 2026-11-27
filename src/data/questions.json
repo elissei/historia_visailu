@@ -1857,10 +1857,522 @@
       {
         "id": "hist_8_01",
         "question": "Mikä oli merkittävä muutos yhteiskunnassa teollisen vallankumouksen myötä?",
-        "options": ["Ihmiset alkoivat työskennellä tehtaissa", "He palasivat maaseudulle asumaan", "Kivikausi alkoi", "Kirjoitettiin ensimmäiset historialliset kertomukset"],
+        "options": [
+          "Ihmiset alkoivat työskennellä tehtaissa",
+          "He palasivat maaseudulle asumaan",
+          "Kivikausi alkoi",
+          "Kirjoitettiin ensimmäiset historialliset kertomukset"
+        ],
         "correct": "Ihmiset alkoivat työskennellä tehtaissa",
         "imageUrl": "images/history/hist_6_ind_01.svg",
         "explanation": "Teollinen vallankumous siirsi monia töitä maataloudesta teollisuuteen ja kasvatti kaupunkien väestöä."
+      },
+      {
+        "id": "hist_8_02",
+        "question": "Kuka johti senaattia, joka antoi Suomen itsenäisyysjulistuksen joulukuussa 1917?",
+        "options": [
+          "P. E. Svinhufvud",
+          "K. J. Ståhlberg",
+          "C. G. E. Mannerheim",
+          "Urho Kekkonen"
+        ],
+        "correct": "P. E. Svinhufvud",
+        "imageUrl": "images/history/hist_7_41.svg",
+        "explanation": "Svinhufvudin senaatti antoi julistuksen eduskunnalle 4. joulukuuta, ja eduskunta hyväksyi sen 6. joulukuuta 1917."
+      },
+      {
+        "id": "hist_8_03",
+        "question": "Mitkä osapuolet taistelivat toisiaan vastaan Suomen sisällissodassa vuonna 1918?",
+        "options": [
+          "Valkoiset ja punaiset",
+          "Suomi ja Ruotsi",
+          "Talonpojat ja aatelisto",
+          "Siniset ja vihreät"
+        ],
+        "correct": "Valkoiset ja punaiset",
+        "imageUrl": "images/history/hist_8_03.svg",
+        "explanation": "Valkoisia tukivat porvaristo ja suuri osa talollisista, punaisia työläiset ja torpparit. Sota kesti tammikuusta toukokuuhun 1918."
+      },
+      {
+        "id": "hist_8_04",
+        "question": "Kuka johti valkoisten armeijaa Suomen sisällissodassa?",
+        "options": [
+          "C. G. E. Mannerheim",
+          "P. E. Svinhufvud",
+          "Vladimir Lenin",
+          "K. J. Ståhlberg"
+        ],
+        "correct": "C. G. E. Mannerheim",
+        "imageUrl": "images/history/hist_8_04.svg",
+        "explanation": "Mannerheim oli palvellut Venäjän armeijassa kenraalina. Myöhemmin hän johti Suomen armeijaa myös talvi- ja jatkosodassa."
+      },
+      {
+        "id": "hist_8_05",
+        "question": "Mikä oli Suomen sisällissodan suurin ja ratkaisevin taistelu keväällä 1918?",
+        "options": [
+          "Tampereen taistelu",
+          "Waterloon taistelu",
+          "Talvisodan Suomussalmen taistelu",
+          "Porvoon taistelu"
+        ],
+        "correct": "Tampereen taistelu",
+        "imageUrl": "images/history/hist_8_05.svg",
+        "explanation": "Valkoiset valtasivat punaisten hallussa olleen Tampereen huhtikuun alussa 1918. Taistelun jälkeen punaisten tappio oli selvä."
+      },
+      {
+        "id": "hist_8_06",
+        "question": "Minkä maan joukot nousivat maihin Hankoon ja valtasivat Helsingin valkoisten tueksi keväällä 1918?",
+        "options": [
+          "Saksan",
+          "Ruotsin",
+          "Ison-Britannian",
+          "Venäjän"
+        ],
+        "correct": "Saksan",
+        "imageUrl": "images/history/hist_8_06.svg",
+        "explanation": "Saksalainen Itämeren divisioona valtasi Helsingin huhtikuussa 1918. Saksan tuki sitoi Suomen hetkeksi Saksan vaikutuspiiriin."
+      },
+      {
+        "id": "hist_8_07",
+        "question": "Mitä monille punaisille tapahtui sisällissodan päätyttyä?",
+        "options": [
+          "Heidät suljettiin vankileireille, joilla tuhansia kuoli nälkään ja tauteihin",
+          "Heidät palkittiin mitaleilla",
+          "He muuttivat kaikki Ruotsiin",
+          "Heistä tuli senaattoreita"
+        ],
+        "correct": "Heidät suljettiin vankileireille, joilla tuhansia kuoli nälkään ja tauteihin",
+        "imageUrl": "images/history/hist_8_07.svg",
+        "explanation": "Vankileireillä oli kymmeniätuhansia punavankeja. Sodan haavat jakoivat suomalaisia vielä vuosikymmeniä."
+      },
+      {
+        "id": "hist_8_08",
+        "question": "Minkä valtiomuodon Suomi sai vuoden 1919 hallitusmuodossa?",
+        "options": [
+          "Tasavallan",
+          "Kuningaskunnan",
+          "Keisarikunnan",
+          "Diktatuurin"
+        ],
+        "correct": "Tasavallan",
+        "imageUrl": "images/history/hist_7_04.svg",
+        "explanation": "Vuonna 1918 Suomelle valittiin jo saksalainen kuningas, mutta Saksan hävittyä maailmansodan hanke kaatui ja Suomesta tuli tasavalta."
+      },
+      {
+        "id": "hist_8_09",
+        "question": "Kuka oli itsenäisen Suomen ensimmäinen presidentti?",
+        "options": [
+          "K. J. Ståhlberg",
+          "P. E. Svinhufvud",
+          "C. G. E. Mannerheim",
+          "Risto Ryti"
+        ],
+        "correct": "K. J. Ståhlberg",
+        "imageUrl": "images/history/hist_7_04.svg",
+        "explanation": "Kaarlo Juho Ståhlberg oli hallitusmuodon pääarkkitehti ja toimi presidenttinä vuosina 1919–1925."
+      },
+      {
+        "id": "hist_8_10",
+        "question": "Minkä alueen Suomi sai Tarton rauhassa vuonna 1920, jolloin se ulottui Jäämerelle asti?",
+        "options": [
+          "Petsamon",
+          "Ahvenanmaan",
+          "Karjalan kannaksen",
+          "Viron"
+        ],
+        "correct": "Petsamon",
+        "imageUrl": "images/history/hist_8_10.svg",
+        "explanation": "Tarton rauhassa Suomi ja Neuvosto-Venäjä sopivat rajastaan. Petsamo menetettiin toisen maailmansodan jälkeen."
+      },
+      {
+        "id": "hist_8_11",
+        "question": "Minkä alueen kuulumisesta Suomelle Kansainliitto päätti vuonna 1921?",
+        "options": [
+          "Ahvenanmaan",
+          "Petsamon",
+          "Itä-Karjalan",
+          "Gotlannin"
+        ],
+        "correct": "Ahvenanmaan",
+        "imageUrl": "images/history/hist_8_11.svg",
+        "explanation": "Ahvenanmaalaiset olisivat halunneet liittyä Ruotsiin. Saaret jäivät Suomelle, mutta ne saivat itsehallinnon ja ruotsin kielen aseman turvatuksi."
+      },
+      {
+        "id": "hist_8_12",
+        "question": "Mikä vuonna 1921 voimaan tullut laki velvoitti kaikki lapset käymään koulua?",
+        "options": [
+          "Oppivelvollisuuslaki",
+          "Kieltolaki",
+          "Torpparilaki",
+          "Kieliasetus"
+        ],
+        "correct": "Oppivelvollisuuslaki",
+        "imageUrl": "images/history/hist_7_28.svg",
+        "explanation": "Oppivelvollisuuslaki takasi jokaiselle lapselle maksuttoman kansakoulun. Se oli tärkeä askel kohti tasa-arvoista koulutusta."
+      },
+      {
+        "id": "hist_8_13",
+        "question": "Mikä vuonna 1918 annettu laki antoi torppareille oikeuden lunastaa viljelemänsä maa omakseen?",
+        "options": [
+          "Torpparilaki",
+          "Oppivelvollisuuslaki",
+          "Kieltolaki",
+          "Hallitusmuoto"
+        ],
+        "correct": "Torpparilaki",
+        "imageUrl": "images/history/hist_7_30.svg",
+        "explanation": "Torpparivapautuksessa noin 100 000 vuokraviljelijää sai oman tilan. Se rauhoitti maaseudun oloja sisällissodan jälkeen."
+      },
+      {
+        "id": "hist_8_14",
+        "question": "Mitä Suomessa vuosina 1919–1932 voimassa ollut kieltolaki kielsi?",
+        "options": [
+          "Alkoholijuomien valmistuksen ja myynnin",
+          "Kahvin juomisen",
+          "Tupakoinnin kouluissa",
+          "Ulkomaanmatkat"
+        ],
+        "correct": "Alkoholijuomien valmistuksen ja myynnin",
+        "imageUrl": "images/history/hist_8_14.svg",
+        "explanation": "Kieltolaki ei toiminut: salakuljetus ja trokaus lisääntyivät. Laki kumottiin kansanäänestyksen jälkeen vuonna 1932."
+      },
+      {
+        "id": "hist_8_15",
+        "question": "Mikä 1930-luvun alun äärioikeistolainen liike vastusti kommunismia, teki väkivaltaisia kyydityksiä ja päätyi Mäntsälän kapinaan?",
+        "options": [
+          "Lapuan liike",
+          "Suojeluskunta",
+          "Jääkäriliike",
+          "Fennomaanit"
+        ],
+        "correct": "Lapuan liike",
+        "imageUrl": "images/history/hist_8_15.svg",
+        "explanation": "Mäntsälän kapina vuonna 1932 kuitenkin kukistui ilman verenvuodatusta. Demokratia kesti Suomessa, vaikka se kaatui monessa muussa Euroopan maassa."
+      },
+      {
+        "id": "hist_8_16",
+        "question": "Kuka suomalainen juoksija voitti 1920-luvun olympialaisissa yhteensä yhdeksän kultamitalia?",
+        "options": [
+          "Paavo Nurmi",
+          "Lasse Virén",
+          "Hannes Kolehmainen",
+          "Kimi Räikkönen"
+        ],
+        "correct": "Paavo Nurmi",
+        "imageUrl": "images/history/hist_8_16.svg",
+        "explanation": "Paavo Nurmea kutsuttiin \"Lentäväksi suomalaiseksi\". Urheilumenestys teki nuorta valtiota tunnetuksi maailmalla."
+      },
+      {
+        "id": "hist_8_17",
+        "question": "Mikä kansainvälinen järjestö perustettiin vuonna 1920 ylläpitämään rauhaa ensimmäisen maailmansodan jälkeen?",
+        "options": [
+          "Kansainliitto",
+          "Yhdistyneet kansakunnat",
+          "Euroopan unioni",
+          "Nato"
+        ],
+        "correct": "Kansainliitto",
+        "imageUrl": "images/history/hist_8_17.svg",
+        "explanation": "Kansainliitolla ei ollut omaa armeijaa, eivätkä kaikki suurvallat, kuten Yhdysvallat, olleet mukana. Se ei pystynyt estämään uutta maailmansotaa."
+      },
+      {
+        "id": "hist_8_18",
+        "question": "Mikä vuonna 1919 solmittu rauhansopimus päätti ensimmäisen maailmansodan Saksan osalta?",
+        "options": [
+          "Versailles’n rauha",
+          "Tarton rauha",
+          "Haminan rauha",
+          "Moskovan rauha"
+        ],
+        "correct": "Versailles’n rauha",
+        "imageUrl": "images/history/hist_6_40.svg",
+        "explanation": "Saksa menetti alueita ja joutui maksamaan suuria sotakorvauksia. Monet saksalaiset kokivat rauhan nöyryyttävänä, mitä Hitler käytti myöhemmin hyväkseen."
+      },
+      {
+        "id": "hist_8_19",
+        "question": "Mikä tapahtuma New Yorkissa lokakuussa 1929 käynnisti maailmanlaajuisen talouslaman?",
+        "options": [
+          "Pörssiromahdus",
+          "Suuri tulipalo",
+          "Vapaudenpatsaan valmistuminen",
+          "Presidentinvaalit"
+        ],
+        "correct": "Pörssiromahdus",
+        "imageUrl": "images/history/hist_8_19.svg",
+        "explanation": "Osakkeiden arvo romahti hetkessä, pankkeja kaatui ja miljoonat jäivät työttömiksi. Lama levisi myös Eurooppaan ja Suomeen."
+      },
+      {
+        "id": "hist_8_20",
+        "question": "Kuka nousi Italiassa valtaan vuonna 1922 ja perusti ensimmäisen fasistisen diktatuurin?",
+        "options": [
+          "Benito Mussolini",
+          "Adolf Hitler",
+          "Josif Stalin",
+          "Francisco Franco"
+        ],
+        "correct": "Benito Mussolini",
+        "imageUrl": "images/history/hist_8_20.svg",
+        "explanation": "Mussolini lupasi palauttaa Italian Rooman valtakunnan aikaisen mahdin. Fasismissa valtio on kaikki ja yksilön oikeudet vähäisiä."
+      },
+      {
+        "id": "hist_8_21",
+        "question": "Minä vuonna Adolf Hitler nimitettiin Saksan valtakunnankansleriksi?",
+        "options": [
+          "1933",
+          "1918",
+          "1939",
+          "1945"
+        ],
+        "correct": "1933",
+        "imageUrl": "images/history/hist_8_21.svg",
+        "explanation": "Natsit nousivat valtaan laman aiheuttaman tyytymättömyyden avulla. Hitler lakkautti pian muut puolueet ja teki Saksasta diktatuurin."
+      },
+      {
+        "id": "hist_8_22",
+        "question": "Mitä Neuvostoliiton pakkotyöleirien järjestelmää kutsuttiin Stalinin aikana?",
+        "options": [
+          "Gulagiksi",
+          "Kolhoosiksi",
+          "Politbyrooksi",
+          "Kremliksi"
+        ],
+        "correct": "Gulagiksi",
+        "imageUrl": "images/history/hist_8_22.svg",
+        "explanation": "Gulagin leireille lähetettiin miljoonia ihmisiä, usein ilman todellista syytä. Moni kuoli nälkään, kylmyyteen ja raskaaseen työhön."
+      },
+      {
+        "id": "hist_8_23",
+        "question": "Mitä tarkoittaa totalitarismi?",
+        "options": [
+          "Hallintoa, jossa valtio pyrkii valvomaan kaikkia elämän alueita",
+          "Kansanvaltaa, jossa kaikki äänestävät",
+          "Kuninkaan ja parlamentin yhteistä valtaa",
+          "Valtiotonta yhteiskuntaa"
+        ],
+        "correct": "Hallintoa, jossa valtio pyrkii valvomaan kaikkia elämän alueita",
+        "imageUrl": "images/history/hist_8_20.svg",
+        "explanation": "Totalitaarisia valtioita olivat esimerkiksi Hitlerin Saksa ja Stalinin Neuvostoliitto. Niissä oli yksi puolue, propagandaa, salainen poliisi ja henkilökultti."
+      },
+      {
+        "id": "hist_8_24",
+        "question": "Minkä maan sisällissodassa vuosina 1936–1939 voiton saivat kenraali Francon johtamat joukot?",
+        "options": [
+          "Espanjan",
+          "Italian",
+          "Suomen",
+          "Ranskan"
+        ],
+        "correct": "Espanjan",
+        "imageUrl": "images/history/hist_8_24.svg",
+        "explanation": "Espanjan sisällissotaa pidetään toisen maailmansodan esinäytöksenä, sillä Saksa ja Italia tukivat Francoa ja Neuvostoliitto tasavaltalaisia."
+      },
+      {
+        "id": "hist_8_25",
+        "question": "Mitä natsi-Saksan toteuttamaa noin kuuden miljoonan juutalaisen järjestelmällistä joukkotuhontaa kutsutaan?",
+        "options": [
+          "Holokaustiksi",
+          "Isovihaksi",
+          "Blitzkriegiksi",
+          "Kristalliyöksi"
+        ],
+        "correct": "Holokaustiksi",
+        "imageUrl": "images/history/hist_8_25.svg",
+        "explanation": "Holokaustissa surmattiin myös romaneja, vammaisia ja muita natsien vainoamia ryhmiä. Holokaustin uhrien muistopäivää vietetään 27. tammikuuta."
+      },
+      {
+        "id": "hist_8_26",
+        "question": "Minkä maan Saksa hyökkäsi 1. syyskuuta 1939, mikä aloitti toisen maailmansodan Euroopassa?",
+        "options": [
+          "Puolaan",
+          "Ranskaan",
+          "Suomeen",
+          "Norjaan"
+        ],
+        "correct": "Puolaan",
+        "imageUrl": "images/history/hist_8_26.svg",
+        "explanation": "Iso-Britannia ja Ranska julistivat sodan Saksalle kaksi päivää myöhemmin. Neuvostoliitto hyökkäsi Puolaan idästä syyskuun puolivälissä."
+      },
+      {
+        "id": "hist_8_27",
+        "question": "Mitä Saksa ja Neuvostoliitto sopivat salaa elokuussa 1939 solmitun Molotov–Ribbentrop-sopimuksen lisäpöytäkirjassa?",
+        "options": [
+          "Itä-Euroopan jakamisesta etupiireihin",
+          "Yhteisestä olympialaisten järjestämisestä",
+          "Kaiken sodankäynnin lopettamisesta",
+          "Suomen itsenäisyyden takaamisesta"
+        ],
+        "correct": "Itä-Euroopan jakamisesta etupiireihin",
+        "imageUrl": "images/history/hist_8_27.svg",
+        "explanation": "Suomi, Viro, Latvia ja osa Puolaa jätettiin Neuvostoliiton etupiiriin. Tämä johti talvisotaan ja Baltian maiden miehitykseen."
+      },
+      {
+        "id": "hist_8_28",
+        "question": "Milloin Neuvostoliitto hyökkäsi Suomeen ja talvisota alkoi?",
+        "options": [
+          "30. marraskuuta 1939",
+          "6. joulukuuta 1917",
+          "1. syyskuuta 1939",
+          "25. kesäkuuta 1941"
+        ],
+        "correct": "30. marraskuuta 1939",
+        "imageUrl": "images/history/hist_8_28.svg",
+        "explanation": "Talvisota kesti 105 päivää. Suomalaiset taistelivat ankarissa pakkasissa, ja sodan yksimielisyyttä alettiin kutsua talvisodan hengeksi."
+      },
+      {
+        "id": "hist_8_29",
+        "question": "Miten talvisota päättyi maaliskuussa 1940?",
+        "options": [
+          "Moskovan rauhaan, jossa Suomi luovutti Karjalan Neuvostoliitolle",
+          "Suomen täydelliseen voittoon",
+          "Suomen liittämiseen Neuvostoliittoon",
+          "Ruotsin väliintuloon"
+        ],
+        "correct": "Moskovan rauhaan, jossa Suomi luovutti Karjalan Neuvostoliitolle",
+        "imageUrl": "images/history/hist_8_29.svg",
+        "explanation": "Suomi säilytti itsenäisyytensä, mutta menetti noin kymmenesosan alueestaan. Karjalasta jouduttiin evakuoimaan yli 400 000 ihmistä."
+      },
+      {
+        "id": "hist_8_30",
+        "question": "Mikä oli talvisodassa kuuluisaksi tullut \"Molotovin cocktail\"?",
+        "options": [
+          "Bensiinillä täytetty polttopullo panssarivaunuja vastaan",
+          "Ulkoministerin juhlajuoma",
+          "Neuvostoliiton lentokonetyyppi",
+          "Suomalainen konekivääri"
+        ],
+        "correct": "Bensiinillä täytetty polttopullo panssarivaunuja vastaan",
+        "imageUrl": "images/history/hist_8_28.svg",
+        "explanation": "Suomalaiset nimesivät polttopullon Neuvostoliiton ulkoministeri Vjatšeslav Molotovin mukaan. Alko valmisti niitä sodan aikana tehdasmaisesti."
+      },
+      {
+        "id": "hist_8_31",
+        "question": "Mitä Suomen ja Neuvostoliiton vuosina 1941–1944 käymää sotaa kutsutaan?",
+        "options": [
+          "Jatkosodaksi",
+          "Talvisodaksi",
+          "Lapin sodaksi",
+          "Isovihaksi"
+        ],
+        "correct": "Jatkosodaksi",
+        "imageUrl": "images/history/hist_8_31.svg",
+        "explanation": "Suomi taisteli jatkosodassa Saksan rinnalla ja valtasi aluksi menetetyt alueet takaisin. Sota päättyi välirauhaan syyskuussa 1944."
+      },
+      {
+        "id": "hist_8_32",
+        "question": "Minkä Neuvostoliiton kaupungin taistelua talvella 1942–1943 pidetään toisen maailmansodan käännekohtana?",
+        "options": [
+          "Stalingradin",
+          "Moskovan",
+          "Berliinin",
+          "Pietarin"
+        ],
+        "correct": "Stalingradin",
+        "imageUrl": "images/history/hist_8_32.svg",
+        "explanation": "Saksan 6. armeija joutui antautumaan Stalingradissa. Sen jälkeen Neuvostoliitto oli hyökkäävä osapuoli itärintamalla."
+      },
+      {
+        "id": "hist_8_33",
+        "question": "Mihin liittoutuneet nousivat maihin 6. kesäkuuta 1944, jota kutsutaan D-päiväksi?",
+        "options": [
+          "Normandiaan Ranskaan",
+          "Hankoon Suomeen",
+          "Sisiliaan Italiaan",
+          "Tokioon Japaniin"
+        ],
+        "correct": "Normandiaan Ranskaan",
+        "imageUrl": "images/history/hist_8_33.svg",
+        "explanation": "Maihinnousu oli historian suurin. Se avasi Saksaa vastaan toisen rintaman lännessä, ja Pariisi vapautettiin elokuussa 1944."
+      },
+      {
+        "id": "hist_8_34",
+        "question": "Mikä tapahtuma joulukuussa 1941 sai Yhdysvallat liittymään toiseen maailmansotaan?",
+        "options": [
+          "Japanin hyökkäys Pearl Harboriin",
+          "Saksan hyökkäys Puolaan",
+          "Talvisodan alkaminen",
+          "Stalingradin taistelu"
+        ],
+        "correct": "Japanin hyökkäys Pearl Harboriin",
+        "imageUrl": "images/history/hist_8_34.svg",
+        "explanation": "Japani yllätti Yhdysvaltain laivaston Havaijilla 7. joulukuuta 1941. Seuraavana päivänä Yhdysvallat julisti sodan Japanille."
+      },
+      {
+        "id": "hist_8_35",
+        "question": "Ketä vastaan Suomi taisteli Lapin sodassa vuosina 1944–1945?",
+        "options": [
+          "Saksaa",
+          "Neuvostoliittoa",
+          "Ruotsia",
+          "Norjaa"
+        ],
+        "correct": "Saksaa",
+        "imageUrl": "images/history/hist_6_29.svg",
+        "explanation": "Välirauhan ehtojen mukaan Suomen piti karkottaa saksalaiset joukot maasta. Vetäytyessään saksalaiset polttivat suuren osan Lapista, myös Rovaniemen."
+      },
+      {
+        "id": "hist_8_36",
+        "question": "Mihin maahan noin 70 000 suomalaista sotalasta lähetettiin turvaan sotien aikana?",
+        "options": [
+          "Ruotsiin",
+          "Saksaan",
+          "Yhdysvaltoihin",
+          "Neuvostoliittoon"
+        ],
+        "correct": "Ruotsiin",
+        "imageUrl": "images/history/hist_8_36.svg",
+        "explanation": "Osa sotalapsista jäi pysyvästi Ruotsiin. Ero vanhemmista oli monelle lapselle raskas kokemus."
+      },
+      {
+        "id": "hist_8_37",
+        "question": "Noin kuinka monta karjalaista evakkoa joutui jättämään kotinsa ja asettumaan muualle Suomeen sotien seurauksena?",
+        "options": [
+          "Noin 400 000",
+          "Noin 4 000",
+          "Noin 40 000",
+          "Noin 4 miljoonaa"
+        ],
+        "correct": "Noin 400 000",
+        "imageUrl": "images/history/hist_8_37.svg",
+        "explanation": "Evakot asutettiin eri puolille Suomea, ja heille raivattiin peltoja ja rakennettiin taloja. Tämä oli valtava yhteinen ponnistus."
+      },
+      {
+        "id": "hist_8_38",
+        "question": "Mihin kahteen japanilaiseen kaupunkiin Yhdysvallat pudotti atomipommit elokuussa 1945?",
+        "options": [
+          "Hiroshimaan ja Nagasakiin",
+          "Tokioon ja Osakaan",
+          "Pekingiin ja Shanghaihin",
+          "Souliin ja Pjongjangiin"
+        ],
+        "correct": "Hiroshimaan ja Nagasakiin",
+        "imageUrl": "images/history/hist_8_38.svg",
+        "explanation": "Pommit tappoivat yli sata tuhatta ihmistä. Japani antautui pian sen jälkeen, ja toinen maailmansota päättyi syyskuussa 1945."
+      },
+      {
+        "id": "hist_8_39",
+        "question": "Mikä kansainvälinen järjestö perustettiin vuonna 1945 Kansainliiton tilalle turvaamaan maailmanrauhaa?",
+        "options": [
+          "Yhdistyneet kansakunnat (YK)",
+          "Euroopan unioni",
+          "Nato",
+          "Pohjoismaiden neuvosto"
+        ],
+        "correct": "Yhdistyneet kansakunnat (YK)",
+        "imageUrl": "images/history/hist_8_39.svg",
+        "explanation": "YK:n peruskirja allekirjoitettiin San Franciscossa. Suomi liittyi YK:hon vuonna 1955."
+      },
+      {
+        "id": "hist_8_40",
+        "question": "Mitä Suomi joutui maksamaan Neuvostoliitolle sotien jälkeen vuoteen 1952 asti?",
+        "options": [
+          "Sotakorvauksia, lähinnä teollisuustuotteina",
+          "Vuokraa Ahvenanmaasta",
+          "Olympialaisten järjestämiskuluja",
+          "Kansainliiton jäsenmaksuja"
+        ],
+        "correct": "Sotakorvauksia, lähinnä teollisuustuotteina",
+        "imageUrl": "images/history/hist_8_40.svg",
+        "explanation": "Sotakorvaukset maksettiin pääosin laivoina, koneina ja kaapeleina. Ne kasvattivat Suomen metalliteollisuutta, ja viimeinen juna lähti syyskuussa 1952."
       }
     ],
     "9": [

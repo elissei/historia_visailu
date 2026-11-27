@@ -114,7 +114,7 @@ export const moreImages = {
   hist_7_57: 'hist_7_39',
 };
 
-function insertGrade(text, grade, extra) {
+export function insertGrade(text, grade, extra) {
   const data = JSON.parse(text);
   const existing = new Set(data.history[grade].map((x) => x.id));
   const added = extra.filter((x) => !existing.has(x.id));
