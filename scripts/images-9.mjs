@@ -361,3 +361,5 @@ export default {
 function suitcaseAt(x, y) {
   return `<g><rect x="${x}" y="${y}" width="44" height="34" rx="5" fill="#8a5a2b"/><path d="M${x + 14} ${y} v-8 h16 v8" fill="none" stroke-width="4"/></g>`;
 }
+
+export { stars, star5, tank, crowd, block, kremlinTower, helicopter, flag, fiFlag };

@@ -13,6 +13,8 @@ import images8 from './images-8.mjs';
 import { grade8Images } from './add-grade8.mjs';
 import images9 from './images-9.mjs';
 import { grade9Images } from './add-grade9.mjs';
+import imagesMore89 from './images-more-8-9.mjs';
+import { more89Images } from './add-more-8-9.mjs';
 
 const ground = `    <path d="M0 270 Q160 245 320 262 T640 255 V360 H0 Z" fill="url(#grass)"/>`;
 
@@ -110,7 +112,7 @@ const images = {
 };
 
 // Muut kuvat: [runko, {sky}] -parit omista tiedostoistaan
-for (const mod of [images6a, images6b, images6c, images7, imagesMore, images8, images9]) {
+for (const mod of [images6a, images6b, images6c, images7, imagesMore, images8, images9, imagesMore89]) {
   for (const [id, def] of Object.entries(mod)) {
     if (def) images[id] = frame(id, def[0], def[1]);
   }
@@ -130,6 +132,7 @@ const aliases = {
   ...moreImages,
   ...grade8Images,
   ...grade9Images,
+  ...more89Images,
 };
 
 const outDir = path.join(process.cwd(), 'public', 'images', 'history');
