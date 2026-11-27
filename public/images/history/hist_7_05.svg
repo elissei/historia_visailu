@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img">
+  <defs>
+    <radialGradient id="bg-hist_7_05" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#f3e3bf"/>
+      <stop offset="1" stop-color="#d9b77c"/>
+    </radialGradient>
+    <radialGradient id="vig-hist_7_05" cx="50%" cy="50%" r="70%">
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3b2410" stop-opacity="0.45"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8edf0"/><stop offset="0.5" stop-color="#9aa6ad"/><stop offset="1" stop-color="#5b666d"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6c77a"/><stop offset="0.5" stop-color="#c98a3c"/><stop offset="1" stop-color="#7a4a1c"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a5a2b"/><stop offset="0.5" stop-color="#b07a3e"/><stop offset="1" stop-color="#6b4220"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9b3a6"/><stop offset="0.6" stop-color="#7d776b"/><stop offset="1" stop-color="#4d483f"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fae4a"/><stop offset="1" stop-color="#4e6b26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-hist_7_05)"/>
+  <g stroke="#2b1a0c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+    <rect x="0" y="285" width="640" height="75" fill="#5a3a1a"/>
+    <path d="M80 310 V50" stroke-width="5"/><g transform="translate(80 50)"><rect y="0" width="230" height="10.76923076923077" fill="#b22234" stroke="none"/><rect y="10.76923076923077" width="230" height="10.76923076923077" fill="#f7f7f2" stroke="none"/><rect y="21.53846153846154" width="230" height="10.76923076923077" fill="#b22234" stroke="none"/><rect y="32.30769230769231" width="230" height="10.76923076923077" fill="#f7f7f2" stroke="none"/><rect y="43.07692307692308" width="230" height="10.76923076923077" fill="#b22234" stroke="none"/><rect y="53.84615384615385" width="230" height="10.76923076923077" fill="#f7f7f2" stroke="none"/><rect y="64.61538461538461" width="230" height="10.76923076923077" fill="#b22234" stroke="none"/><rect y="75.38461538461539" width="230" height="10.76923076923077" fill="#f7f7f2" stroke="none"/><rect y="86.15384615384616" width="230" height="10.76923076923077" fill="#b22234" stroke="none"/><rect y="96.92307692307692" width="230" height="10.76923076923077" fill="#f7f7f2" stroke="none"/><rect y="107.6923076923077" width="230" height="10.76923076923077" fill="#b22234" stroke="none"/><rect y="118.46153846153847" width="230" height="10.76923076923077" fill="#f7f7f2" stroke="none"/><rect y="129.23076923076923" width="230" height="10.76923076923077" fill="#b22234" stroke="none"/>
+      <rect width="96.6" height="75.38461538461539" fill="#2a3a7a" stroke="none"/>
+      <polygon points="74.3,32.7 75.6,35.9 79.1,36.1 76.4,38.4 77.2,41.7 74.3,39.9 71.4,41.7 72.2,38.4 69.5,36.1 73.0,35.9" fill="#fff" stroke="none"/><polygon points="71.3,44.8 72.6,48.0 76.1,48.2 73.5,50.5 74.3,53.8 71.3,52.0 68.4,53.8 69.2,50.5 66.6,48.2 70.0,48.0" fill="#fff" stroke="none"/><polygon points="63.1,54.1 64.4,57.3 67.8,57.5 65.2,59.8 66.0,63.1 63.1,61.3 60.1,63.1 60.9,59.8 58.3,57.5 61.7,57.3" fill="#fff" stroke="none"/><polygon points="51.4,58.5 52.8,61.7 56.2,62.0 53.6,64.2 54.4,67.5 51.4,65.8 48.5,67.5 49.3,64.2 46.7,62.0 50.1,61.7" fill="#fff" stroke="none"/><polygon points="39.1,57.0 40.4,60.2 43.8,60.5 41.2,62.7 42.0,66.0 39.1,64.3 36.1,66.0 36.9,62.7 34.3,60.5 37.8,60.2" fill="#fff" stroke="none"/><polygon points="28.8,49.9 30.2,53.1 33.6,53.4 31.0,55.6 31.8,59.0 28.8,57.2 25.9,59.0 26.7,55.6 24.1,53.4 27.5,53.1" fill="#fff" stroke="none"/><polygon points="23.1,38.9 24.4,42.1 27.8,42.4 25.2,44.6 26.0,48.0 23.1,46.2 20.1,48.0 20.9,44.6 18.3,42.4 21.7,42.1" fill="#fff" stroke="none"/><polygon points="23.1,26.5 24.4,29.6 27.8,29.9 25.2,32.2 26.0,35.5 23.1,33.7 20.1,35.5 20.9,32.2 18.3,29.9 21.7,29.6" fill="#fff" stroke="none"/><polygon points="28.8,15.5 30.2,18.6 33.6,18.9 31.0,21.1 31.8,24.5 28.8,22.7 25.9,24.5 26.7,21.1 24.1,18.9 27.5,18.6" fill="#fff" stroke="none"/><polygon points="39.1,8.4 40.4,11.6 43.8,11.8 41.2,14.1 42.0,17.4 39.1,15.6 36.1,17.4 36.9,14.1 34.3,11.8 37.8,11.6" fill="#fff" stroke="none"/><polygon points="51.4,6.9 52.8,10.1 56.2,10.3 53.6,12.6 54.4,15.9 51.4,14.1 48.5,15.9 49.3,12.6 46.7,10.3 50.1,10.1" fill="#fff" stroke="none"/><polygon points="63.1,11.3 64.4,14.5 67.8,14.7 65.2,17.0 66.0,20.3 63.1,18.5 60.1,20.3 60.9,17.0 58.3,14.7 61.7,14.5" fill="#fff" stroke="none"/><polygon points="71.3,20.6 72.6,23.8 76.1,24.1 73.5,26.3 74.3,29.7 71.3,27.9 68.4,29.7 69.2,26.3 66.6,24.1 70.0,23.8" fill="#fff" stroke="none"/><rect width="230" height="140" fill="none"/></g>
+    <g><rect x="400" y="90" width="160" height="150" fill="#f2e6cc"/>
+   <rect x="390" y="78" width="180" height="18" rx="9" fill="#d9c49a"/>
+   <rect x="390" y="234" width="180" height="18" rx="9" fill="#d9c49a"/>
+   <path d="M418 114 h124" stroke="#7a5a3a" stroke-width="3"/><path d="M418 136.8 h94" stroke="#7a5a3a" stroke-width="3"/><path d="M418 159.6 h124" stroke="#7a5a3a" stroke-width="3"/><path d="M418 182.4 h94" stroke="#7a5a3a" stroke-width="3"/><path d="M418 205.2 h124" stroke="#7a5a3a" stroke-width="3"/><path d="M418 228 h94" stroke="#7a5a3a" stroke-width="3"/></g>
+    <g transform="translate(560 280) scale(0.8) rotate(-35)">
+    <path d="M0 0 Q20 -60 10 -140 Q-10 -70 0 0 Z" fill="#fbf6ea"/>
+    <path d="M0 0 L8 -130" stroke-width="2"/>
+    <path d="M-2 0 l2 20 l2 -20" fill="#2b1a0c"/>
+  </g>
+  </g>
+  <rect width="640" height="360" fill="url(#vig-hist_7_05)"/>
+  <rect x="8" y="8" width="624" height="344" rx="18" fill="none" stroke="#5a3a1a" stroke-width="6"/>
+  <rect x="18" y="18" width="604" height="324" rx="12" fill="none" stroke="#c9a15a" stroke-width="2" stroke-dasharray="2 8"/>
+</svg>

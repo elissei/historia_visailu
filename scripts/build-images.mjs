@@ -5,6 +5,8 @@ import { frame } from './svg-frame.mjs';
 import images6a from './images-6a.mjs';
 import images6b from './images-6b.mjs';
 import images6c from './images-6c.mjs';
+import images7 from './images-7.mjs';
+import { grade7Images } from './add-grade7.mjs';
 
 const ground = `    <path d="M0 270 Q160 245 320 262 T640 255 V360 H0 Z" fill="url(#grass)"/>`;
 
@@ -102,7 +104,7 @@ const images = {
 };
 
 // Muut kuvat: [runko, {sky}] -parit omista tiedostoistaan
-for (const mod of [images6a, images6b, images6c]) {
+for (const mod of [images6a, images6b, images6c, images7]) {
   for (const [id, def] of Object.entries(mod)) {
     if (def) images[id] = frame(id, def[0], def[1]);
   }
@@ -118,6 +120,7 @@ const aliases = {
   hist_7_01: 'hist_6_10',
   hist_7_02: 'hist_6_11',
   hist_8_01: 'hist_6_ind_01',
+  ...grade7Images,
 };
 
 const outDir = path.join(process.cwd(), 'public', 'images', 'history');

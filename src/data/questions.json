@@ -546,7 +546,12 @@
       {
         "id": "hist_7_01",
         "question": "Mikä tapahtuma liittyy usein keskiajan alkuun Euroopassa?",
-        "options": ["Länsi-Rooman keisarikunnan tuho", "Teollinen vallankumous", "Ranskan vallankumous", "Ensimmäinen maailmansota"],
+        "options": [
+          "Länsi-Rooman keisarikunnan tuho",
+          "Teollinen vallankumous",
+          "Ranskan vallankumous",
+          "Ensimmäinen maailmansota"
+        ],
         "correct": "Länsi-Rooman keisarikunnan tuho",
         "imageUrl": "images/history/hist_6_10.svg",
         "explanation": "Länsi-Rooman valtion hajoaminen 400-luvulla pidetään usein keskiajan syntymisen symbolina Euroopassa."
@@ -554,10 +559,530 @@
       {
         "id": "hist_7_02",
         "question": "Mikä piirsi suuren osan keskiajan Euroopan rajauksista?",
-        "options": ["Feodalismin hallintajärjestelmä", "Tietokoneet", "Ilmastonmuutos", "Avaruustutkimus"],
+        "options": [
+          "Feodalismin hallintajärjestelmä",
+          "Tietokoneet",
+          "Ilmastonmuutos",
+          "Avaruustutkimus"
+        ],
         "correct": "Feodalismin hallintajärjestelmä",
         "imageUrl": "images/history/hist_6_11.svg",
         "explanation": "Feodalismin yhteiskunta perustui maaomistukseen ja paikallisten herrojen valtaan, mikä muodosti keskiajan poliittisen rakenteen."
+      },
+      {
+        "id": "hist_7_03",
+        "question": "Mikä 1700-luvun aatesuunta korosti järjen käyttöä, tiedettä ja ihmisten tasa-arvoa?",
+        "options": [
+          "Valistus",
+          "Romantiikka",
+          "Feodalismi",
+          "Keskiaika"
+        ],
+        "correct": "Valistus",
+        "imageUrl": "images/history/hist_7_03.svg",
+        "explanation": "Valistusajattelijat uskoivat, että järjen ja tieteen avulla yhteiskuntaa voidaan parantaa. Aatteet vaikuttivat myöhemmin vallankumouksiin."
+      },
+      {
+        "id": "hist_7_04",
+        "question": "Kuka ranskalainen ajattelija esitti, että valtiovalta tulee jakaa lainsäädäntö-, toimeenpano- ja tuomiovaltaan?",
+        "options": [
+          "Montesquieu",
+          "Napoleon Bonaparte",
+          "Ludvig XVI",
+          "Kristoffer Kolumbus"
+        ],
+        "correct": "Montesquieu",
+        "imageUrl": "images/history/hist_7_04.svg",
+        "explanation": "Montesquieun vallan kolmijako-oppi on edelleen monen demokratian, myös Suomen, perusta."
+      },
+      {
+        "id": "hist_7_05",
+        "question": "Minä vuonna Pohjois-Amerikan siirtokunnat julistautuivat itsenäisiksi Isosta-Britanniasta?",
+        "options": [
+          "1776",
+          "1492",
+          "1789",
+          "1917"
+        ],
+        "correct": "1776",
+        "imageUrl": "images/history/hist_7_05.svg",
+        "explanation": "Itsenäisyysjulistus hyväksyttiin 4. heinäkuuta 1776. Päivää juhlitaan yhä Yhdysvaltain kansallispäivänä."
+      },
+      {
+        "id": "hist_7_06",
+        "question": "Kuka oli Yhdysvaltain ensimmäinen presidentti?",
+        "options": [
+          "George Washington",
+          "Abraham Lincoln",
+          "Thomas Edison",
+          "Benjamin Franklin"
+        ],
+        "correct": "George Washington",
+        "imageUrl": "images/history/hist_7_06.svg",
+        "explanation": "George Washington johti siirtokuntien armeijaa itsenäisyyssodassa ja valittiin presidentiksi vuonna 1789."
+      },
+      {
+        "id": "hist_7_07",
+        "question": "Minkä pariisilaisen vankilalinnoituksen valtaus 14. heinäkuuta 1789 aloitti Ranskan vallankumouksen?",
+        "options": [
+          "Bastiljin",
+          "Lontoon Towerin",
+          "Kremlin",
+          "Kolosseumin"
+        ],
+        "correct": "Bastiljin",
+        "imageUrl": "images/history/hist_7_07.svg",
+        "explanation": "Bastilji oli kuninkaanvallan symboli. Sen valtauspäivä on nykyään Ranskan kansallispäivä."
+      },
+      {
+        "id": "hist_7_08",
+        "question": "Mikä oli Ranskan vallankumouksen tunnettu iskulause?",
+        "options": [
+          "Vapaus, veljeys, tasa-arvo",
+          "Leipää ja sirkushuveja",
+          "Jumala, kuningas, isänmaa",
+          "Yksi kaikkien, kaikki yhden puolesta"
+        ],
+        "correct": "Vapaus, veljeys, tasa-arvo",
+        "imageUrl": "images/history/hist_7_08.svg",
+        "explanation": "Iskulause kiteytti vallankumouksen tavoitteet: kansalaisten vapauden, yhteisvastuun ja tasa-arvon lain edessä."
+      },
+      {
+        "id": "hist_7_09",
+        "question": "Mikä Ranskan kuningas teloitettiin giljotiinilla vuonna 1793?",
+        "options": [
+          "Ludvig XVI",
+          "Ludvig XIV",
+          "Kaarle Suuri",
+          "Napoleon Bonaparte"
+        ],
+        "correct": "Ludvig XVI",
+        "imageUrl": "images/history/hist_7_09.svg",
+        "explanation": "Ludvig XVI tuomittiin maanpetoksesta, ja Ranskasta tuli tasavalta."
+      },
+      {
+        "id": "hist_7_10",
+        "question": "Kuka ranskalainen kenraali kruunasi itsensä keisariksi vuonna 1804?",
+        "options": [
+          "Napoleon Bonaparte",
+          "Ludvig XVI",
+          "Otto von Bismarck",
+          "Aleksanteri I"
+        ],
+        "correct": "Napoleon Bonaparte",
+        "imageUrl": "images/history/hist_7_10.svg",
+        "explanation": "Napoleon valloitti suuren osan Euroopasta. Hänen sotansa vaikuttivat myös Suomeen, sillä Suomen sota liittyi niihin."
+      },
+      {
+        "id": "hist_7_11",
+        "question": "Missä taistelussa Napoleon kärsi lopullisen tappionsa vuonna 1815?",
+        "options": [
+          "Waterloossa",
+          "Hastingsissa",
+          "Poltavassa",
+          "Verdunissa"
+        ],
+        "correct": "Waterloossa",
+        "imageUrl": "images/history/hist_7_11.svg",
+        "explanation": "Waterloon taistelu nykyisessä Belgiassa päätti Napoleonin vallan, ja hänet karkotettiin Saint Helenan saarelle."
+      },
+      {
+        "id": "hist_7_12",
+        "question": "Mitä Yhdysvaltain sisällissodan (1861–1865) jälkeen lakkautettiin koko maassa?",
+        "options": [
+          "Orjuus",
+          "Presidentin virka",
+          "Rautatiet",
+          "Kouluopetus"
+        ],
+        "correct": "Orjuus",
+        "imageUrl": "images/history/hist_7_12.svg",
+        "explanation": "Pohjoisvaltiot voittivat sodan, ja orjuus kiellettiin perustuslain muutoksella vuonna 1865. Presidenttinä oli Abraham Lincoln."
+      },
+      {
+        "id": "hist_7_13",
+        "question": "Mistä maasta teollinen vallankumous lähti liikkeelle 1700-luvulla?",
+        "options": [
+          "Isosta-Britanniasta",
+          "Suomesta",
+          "Japanista",
+          "Brasiliasta"
+        ],
+        "correct": "Isosta-Britanniasta",
+        "imageUrl": "images/history/hist_6_ind_01.svg",
+        "explanation": "Isossa-Britanniassa oli runsaasti hiiltä ja rautaa, laajaa kauppaa ja pääomaa, joten tehtaat syntyivät sinne ensimmäisinä."
+      },
+      {
+        "id": "hist_7_14",
+        "question": "Mikä teollisuudenala koneellistui ensimmäisenä teollisen vallankumouksen alussa?",
+        "options": [
+          "Tekstiiliteollisuus",
+          "Autoteollisuus",
+          "Elektroniikkateollisuus",
+          "Lentokoneteollisuus"
+        ],
+        "correct": "Tekstiiliteollisuus",
+        "imageUrl": "images/history/hist_6_ind_01.svg",
+        "explanation": "Kehruu- ja kutomakoneet tekivät puuvillakankaan valmistamisesta moninkertaisesti nopeampaa kuin käsityönä."
+      },
+      {
+        "id": "hist_7_15",
+        "question": "Kuka skotlantilainen keksijä paransi höyrykonetta 1700-luvun lopulla niin, että se sopi tehtaiden voimanlähteeksi?",
+        "options": [
+          "James Watt",
+          "Johannes Gutenberg",
+          "Isaac Newton",
+          "Leonardo da Vinci"
+        ],
+        "correct": "James Watt",
+        "imageUrl": "images/history/hist_6_ind_01.svg",
+        "explanation": "Wattin höyrykone kulutti vähemmän polttoainetta, ja sillä voitiin pyörittää tehtaiden koneita. Tehon yksikkö watti on nimetty hänen mukaansa."
+      },
+      {
+        "id": "hist_7_16",
+        "question": "Millaisia olivat tehdastyöläisten olot 1800-luvun alussa?",
+        "options": [
+          "Työpäivät olivat pitkiä ja myös lapset tekivät töitä",
+          "Työviikko oli neljäpäiväinen",
+          "Kaikilla oli pitkä palkallinen loma",
+          "Tehtaat olivat turvallisia ja siistejä"
+        ],
+        "correct": "Työpäivät olivat pitkiä ja myös lapset tekivät töitä",
+        "imageUrl": "images/history/hist_6_ind_03.svg",
+        "explanation": "Työpäivät saattoivat kestää 12–16 tuntia, ja pieniäkin lapsia työskenteli tehtaissa. Lait alkoivat vähitellen rajoittaa lapsityötä."
+      },
+      {
+        "id": "hist_7_17",
+        "question": "Miten työläiset alkoivat parantaa asemaansa 1800-luvulla?",
+        "options": [
+          "Perustamalla ammattiyhdistyksiä ja lakkoilemalla",
+          "Muuttamalla linnoihin",
+          "Ryhtymällä ritareiksi",
+          "Kieltäytymällä kaikesta palkasta"
+        ],
+        "correct": "Perustamalla ammattiyhdistyksiä ja lakkoilemalla",
+        "imageUrl": "images/history/hist_6_ind_03.svg",
+        "explanation": "Työväenliike vaati lyhyempää työaikaa, parempaa palkkaa ja äänioikeutta. Yhdessä toimiminen antoi työläisille neuvotteluvoimaa."
+      },
+      {
+        "id": "hist_7_18",
+        "question": "Kuka kirjoitti yhdessä Friedrich Engelsin kanssa Kommunistisen manifestin vuonna 1848?",
+        "options": [
+          "Karl Marx",
+          "Adam Smith",
+          "Charles Darwin",
+          "Otto von Bismarck"
+        ],
+        "correct": "Karl Marx",
+        "imageUrl": "images/history/hist_7_18.svg",
+        "explanation": "Marx arvosteli kapitalismia ja ennusti työläisten nousevan vallankumoukseen. Hänen ajatuksensa vaikuttivat suuresti 1900-luvun historiaan."
+      },
+      {
+        "id": "hist_7_19",
+        "question": "Kuka luonnontieteilijä esitti evoluutioteorian kirjassaan Lajien synty vuonna 1859?",
+        "options": [
+          "Charles Darwin",
+          "Galileo Galilei",
+          "Karl Marx",
+          "James Watt"
+        ],
+        "correct": "Charles Darwin",
+        "imageUrl": "images/history/hist_7_19.svg",
+        "explanation": "Darwinin mukaan lajit muuttuvat vähitellen luonnonvalinnan kautta. Teoria herätti aikanaan kiivasta keskustelua."
+      },
+      {
+        "id": "hist_7_20",
+        "question": "Mitä kansallisuusaate eli nationalismi 1800-luvulla tarkoitti?",
+        "options": [
+          "Ajatusta, että jokaisella kansalla tulisi olla oma valtio, kieli ja kulttuuri",
+          "Ajatusta, että kaikkien valtioiden pitäisi yhdistyä",
+          "Kuninkaan jumalallista valtaa",
+          "Maanviljelyn kieltämistä"
+        ],
+        "correct": "Ajatusta, että jokaisella kansalla tulisi olla oma valtio, kieli ja kulttuuri",
+        "imageUrl": "images/history/hist_7_20.svg",
+        "explanation": "Kansallisuusaate yhdisti ihmisiä yhteisen kielen, historian ja kulttuurin ympärille. Se johti esimerkiksi Italian ja Saksan yhdistymiseen."
+      },
+      {
+        "id": "hist_7_21",
+        "question": "Kuka Preussin pääministeri yhdisti Saksan keisarikunnaksi vuonna 1871?",
+        "options": [
+          "Otto von Bismarck",
+          "Giuseppe Garibaldi",
+          "Napoleon Bonaparte",
+          "Karl Marx"
+        ],
+        "correct": "Otto von Bismarck",
+        "imageUrl": "images/history/hist_7_21.svg",
+        "explanation": "Bismarckia kutsuttiin \"rautakansleriksi\". Hän yhdisti Saksan sotien ja taitavan diplomatian avulla."
+      },
+      {
+        "id": "hist_7_22",
+        "question": "Kuka vapaustaistelija johti punapaitoja Italian yhdistämisessä 1800-luvulla?",
+        "options": [
+          "Giuseppe Garibaldi",
+          "Otto von Bismarck",
+          "Leonardo da Vinci",
+          "Julius Caesar"
+        ],
+        "correct": "Giuseppe Garibaldi",
+        "imageUrl": "images/history/hist_7_22.svg",
+        "explanation": "Garibaldin joukot valtasivat Sisilian ja Etelä-Italian, ja Italian kuningaskunta perustettiin vuonna 1861."
+      },
+      {
+        "id": "hist_7_23",
+        "question": "Mitä Ison-Britannian siirtomaata kutsuttiin imperiumin kruununjalokiveksi?",
+        "options": [
+          "Intiaa",
+          "Kanadaa",
+          "Australiaa",
+          "Egyptiä"
+        ],
+        "correct": "Intiaa",
+        "imageUrl": "images/history/hist_6_39.svg",
+        "imageAlt": "Maapallo, jolle on pystytetty siirtomaavaltojen lippuja",
+        "explanation": "Intia oli väkirikas ja tuotti Britannialle paljon vaurautta, esimerkiksi puuvillaa ja teetä. Se itsenäistyi vuonna 1947."
+      },
+      {
+        "id": "hist_7_24",
+        "question": "Missä kaupungissa Euroopan suurvallat sopivat vuosina 1884–1885 Afrikan jakamisesta keskenään?",
+        "options": [
+          "Berliinissä",
+          "Helsingissä",
+          "Roomassa",
+          "Kairossa"
+        ],
+        "correct": "Berliinissä",
+        "imageUrl": "images/history/hist_6_39.svg",
+        "imageAlt": "Maapallo, jolle on pystytetty siirtomaavaltojen lippuja",
+        "explanation": "Berliinin konferenssissa afrikkalaisia ei kuultu lainkaan. Rajat vedettiin usein viivoittimella kansojen ja heimojen yli."
+      },
+      {
+        "id": "hist_7_25",
+        "question": "Mikä Suomen ensimmäinen rautatie avattiin vuonna 1862?",
+        "options": [
+          "Helsinki–Hämeenlinna",
+          "Turku–Tampere",
+          "Oulu–Rovaniemi",
+          "Helsinki–Pietari"
+        ],
+        "correct": "Helsinki–Hämeenlinna",
+        "imageUrl": "images/history/hist_6_ind_02.svg",
+        "imageAlt": "Höyryveturi kiskoilla",
+        "explanation": "Ensimmäinen rata oli noin 100 kilometriä pitkä. Rautatiet nopeuttivat liikkumista ja edistivät teollisuuden kasvua."
+      },
+      {
+        "id": "hist_7_26",
+        "question": "Minä vuonna Suomi sai oman rahan, markan?",
+        "options": [
+          "1860",
+          "1809",
+          "1917",
+          "2002"
+        ],
+        "correct": "1860",
+        "imageUrl": "images/history/hist_7_26.svg",
+        "explanation": "Oma raha vahvisti Suomen asemaa erillisenä osana Venäjän keisarikuntaa. Markka oli käytössä euroon asti, vuoteen 2002."
+      },
+      {
+        "id": "hist_7_27",
+        "question": "Kuka keisari antoi vuonna 1863 kieliasetuksen, jonka mukaan suomesta tuli ruotsin rinnalle virallinen kieli?",
+        "options": [
+          "Aleksanteri II",
+          "Aleksanteri I",
+          "Nikolai II",
+          "Pietari Suuri"
+        ],
+        "correct": "Aleksanteri II",
+        "imageUrl": "images/history/hist_7_27.svg",
+        "explanation": "Aleksanteri II oli suomalaisten keskuudessa pidetty hallitsija. Hänen patsaansa seisoo Helsingin Senaatintorilla."
+      },
+      {
+        "id": "hist_7_28",
+        "question": "Ketä kutsutaan suomalaisen kansakoulun isäksi?",
+        "options": [
+          "Uno Cygnaeus",
+          "Elias Lönnrot",
+          "J. L. Runeberg",
+          "Mikael Agricola"
+        ],
+        "correct": "Uno Cygnaeus",
+        "imageUrl": "images/history/hist_7_28.svg",
+        "explanation": "Cygnaeus suunnitteli kansakoulujärjestelmän, jossa opetettiin myös käsitöitä. Kansakouluasetus annettiin vuonna 1866."
+      },
+      {
+        "id": "hist_7_29",
+        "question": "Mitkä vuodet tunnetaan Suomen suurina nälkävuosina, jolloin kymmeniätuhansia ihmisiä kuoli?",
+        "options": [
+          "1866–1868",
+          "1918–1920",
+          "1700–1702",
+          "1939–1940"
+        ],
+        "correct": "1866–1868",
+        "imageUrl": "images/history/hist_7_29.svg",
+        "explanation": "Katovuodet ja kylmät säät tuhosivat sadon. Nälkään ja tauteihin kuoli arviolta yli 100 000 ihmistä."
+      },
+      {
+        "id": "hist_7_30",
+        "question": "Mikä torppari oli?",
+        "options": [
+          "Vuokraviljelijä, joka maksoi vuokransa usein tekemällä töitä talolle",
+          "Kaupungin pormestari",
+          "Kirkon pappi",
+          "Laivan kapteeni"
+        ],
+        "correct": "Vuokraviljelijä, joka maksoi vuokransa usein tekemällä töitä talolle",
+        "imageUrl": "images/history/hist_7_30.svg",
+        "explanation": "Torpparit viljelivät talon maata omassa torpassaan. Torpparikysymys ratkaistiin vasta itsenäisessä Suomessa vuonna 1918, kun torppia sai lunastaa omiksi."
+      },
+      {
+        "id": "hist_7_31",
+        "question": "Mihin suuri osa suomalaisista siirtolaisista muutti 1800-luvun lopulla ja 1900-luvun alussa?",
+        "options": [
+          "Pohjois-Amerikkaan",
+          "Australiaan",
+          "Japaniin",
+          "Etelämantereelle"
+        ],
+        "correct": "Pohjois-Amerikkaan",
+        "imageUrl": "images/history/hist_6_18.svg",
+        "imageAlt": "Purjelaiva satamassa",
+        "explanation": "Noin 300 000 suomalaista muutti Yhdysvaltoihin ja Kanadaan työn ja paremman elämän perässä."
+      },
+      {
+        "id": "hist_7_32",
+        "question": "Kuka taiteilija maalasi Kalevala-aiheisia teoksia, kuten Sammon puolustuksen?",
+        "options": [
+          "Akseli Gallen-Kallela",
+          "Albert Edelfelt",
+          "Leonardo da Vinci",
+          "Helene Schjerfbeck"
+        ],
+        "correct": "Akseli Gallen-Kallela",
+        "imageUrl": "images/history/hist_6_35.svg",
+        "imageAlt": "Kantele",
+        "explanation": "Gallen-Kallela oli kansallisromantiikan tärkeimpiä taiteilijoita. Hän kuvasi Kalevalan sankareita voimakkain värein."
+      },
+      {
+        "id": "hist_7_33",
+        "question": "Mikä vuonna 1899 annettu asiakirja aloitti ensimmäisen sortokauden?",
+        "options": [
+          "Helmikuun manifesti",
+          "Itsenäisyysjulistus",
+          "Kalevala",
+          "Haminan rauhansopimus"
+        ],
+        "correct": "Helmikuun manifesti",
+        "imageUrl": "images/history/hist_6_40.svg",
+        "imageAlt": "Asiakirja, sinetti ja sulkakynä",
+        "explanation": "Manifestin mukaan Venäjän lait saattoivat koskea Suomea ilman Suomen omien valtiopäivien hyväksyntää. Suomalaiset kokivat sen laittomaksi."
+      },
+      {
+        "id": "hist_7_34",
+        "question": "Mikä oli vuonna 1899 kerätty suuri adressi?",
+        "options": [
+          "Keisarille viety vetoomus, jossa oli yli 500 000 nimeä",
+          "Uusi suomalainen sanomalehti",
+          "Suomen ensimmäinen kirja",
+          "Rautatien rakennussuunnitelma"
+        ],
+        "correct": "Keisarille viety vetoomus, jossa oli yli 500 000 nimeä",
+        "imageUrl": "images/history/hist_6_40.svg",
+        "imageAlt": "Asiakirja, sinetti ja sulkakynä",
+        "explanation": "Nimiä kerättiin kahdessa viikossa ympäri maata hiihtäen ja kävellen. Keisari Nikolai II ei kuitenkaan ottanut lähetystöä vastaan."
+      },
+      {
+        "id": "hist_7_35",
+        "question": "Mikä vuonna 1905 tapahtunut koko maan kattava lakko johti eduskuntauudistukseen?",
+        "options": [
+          "Suurlakko",
+          "Ranskan vallankumous",
+          "Talvisota",
+          "Bastiljin valtaus"
+        ],
+        "correct": "Suurlakko",
+        "imageUrl": "images/history/hist_7_35.svg",
+        "explanation": "Suurlakon aikana Suomessa pysähtyi lähes kaikki. Lakko pakotti keisarin myöntymään uudistuksiin."
+      },
+      {
+        "id": "hist_7_36",
+        "question": "Minä vuonna suomalaiset naiset saivat äänioikeuden ja oikeuden asettua ehdolle vaaleissa ensimmäisinä Euroopassa?",
+        "options": [
+          "1906",
+          "1809",
+          "1863",
+          "1945"
+        ],
+        "correct": "1906",
+        "imageUrl": "images/history/hist_6_07.svg",
+        "imageAlt": "Kansalaiset äänestävät kädet ylhäällä",
+        "explanation": "Vuoden 1906 eduskuntauudistuksessa kaikki aikuiset saivat yhtäläisen äänioikeuden. Vuonna 1907 eduskuntaan valittiin 19 naista."
+      },
+      {
+        "id": "hist_7_37",
+        "question": "Kuinka monesta säädystä vanhat valtiopäivät koostuivat ennen vuoden 1906 eduskuntauudistusta?",
+        "options": [
+          "Neljästä",
+          "Kahdesta",
+          "Kymmenestä",
+          "Yhdestä"
+        ],
+        "correct": "Neljästä",
+        "imageUrl": "images/history/hist_7_37.svg",
+        "explanation": "Säätyjä olivat aatelisto, papisto, porvaristo ja talonpojat. Suurella osalla kansasta, kuten torppareilla ja työläisillä, ei ollut edustusta."
+      },
+      {
+        "id": "hist_7_38",
+        "question": "Minkä tapahtuman Sarajevossa kesäkuussa 1914 katsotaan laukaisseen ensimmäisen maailmansodan?",
+        "options": [
+          "Itävalta-Unkarin kruununperillisen murhan",
+          "Berliinin muurin murtumisen",
+          "Kuninkaan kruunajaisten",
+          "Suuren tulipalon"
+        ],
+        "correct": "Itävalta-Unkarin kruununperillisen murhan",
+        "imageUrl": "images/history/hist_7_38.svg",
+        "explanation": "Arkkiherttua Frans Ferdinandin murha johti sodanjulistuksiin, ja liittosuhteiden vuoksi suurvallat vetäytyivät sotaan yksi toisensa jälkeen."
+      },
+      {
+        "id": "hist_7_39",
+        "question": "Millaista sodankäyntiä ensimmäisen maailmansodan länsirintamalla tyypillisesti käytiin?",
+        "options": [
+          "Juoksuhautasotaa",
+          "Ritarien kaksintaisteluja",
+          "Pelkkää merisotaa",
+          "Taisteluja jousilla ja nuolilla"
+        ],
+        "correct": "Juoksuhautasotaa",
+        "imageUrl": "images/history/hist_7_39.svg",
+        "explanation": "Sotilaat kaivautuivat pitkiin juoksuhautoihin. Rintamalinjat liikkuivat vuosien ajan vain vähän, vaikka taisteluissa kuoli miljoonia."
+      },
+      {
+        "id": "hist_7_40",
+        "question": "Kuka johti bolševikkeja, jotka nousivat valtaan Venäjällä lokakuun vallankumouksessa 1917?",
+        "options": [
+          "Vladimir Lenin",
+          "Nikolai II",
+          "Aleksanteri II",
+          "Napoleon Bonaparte"
+        ],
+        "correct": "Vladimir Lenin",
+        "imageUrl": "images/history/hist_7_40.svg",
+        "explanation": "Bolševikit perustivat myöhemmin Neuvostoliiton. Venäjän sekasorto antoi Suomelle tilaisuuden julistautua itsenäiseksi."
+      },
+      {
+        "id": "hist_7_41",
+        "question": "Minä päivänä Suomen eduskunta hyväksyi itsenäisyysjulistuksen?",
+        "options": [
+          "6. joulukuuta 1917",
+          "1. toukokuuta 1905",
+          "14. heinäkuuta 1789",
+          "29. maaliskuuta 1809"
+        ],
+        "correct": "6. joulukuuta 1917",
+        "imageUrl": "images/history/hist_7_41.svg",
+        "explanation": "Itsenäisyysjulistuksen hyväksymispäivää juhlitaan Suomen itsenäisyyspäivänä. Neuvosto-Venäjä tunnusti itsenäisyyden 31.12.1917."
       }
     ],
     "8": [
