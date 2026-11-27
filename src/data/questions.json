@@ -2379,10 +2379,522 @@
       {
         "id": "hist_9_01",
         "question": "Mikä termi kuvaa kylmän sodan aikakautta?",
-        "options": ["Neuvostoliiton ja Yhdysvaltojen jännitteitä", "Sotaa Napoleonin kanssa", "Rooman valtakunnan laajenemista", "Rauta-aikaa"],
+        "options": [
+          "Neuvostoliiton ja Yhdysvaltojen jännitteitä",
+          "Sotaa Napoleonin kanssa",
+          "Rooman valtakunnan laajenemista",
+          "Rauta-aikaa"
+        ],
         "correct": "Neuvostoliiton ja Yhdysvaltojen jännitteitä",
         "imageUrl": "images/history/hist_9_01.svg",
         "explanation": "Kylmä sota oli 1900-luvun jälkipuoliskon geopoliittinen jännitystila, jossa valtiot kilpailivat ilman suoraa sotaa."
+      },
+      {
+        "id": "hist_9_02",
+        "question": "Kuka Ison-Britannian johtaja sanoi vuonna 1946, että Euroopan halki on laskeutunut \"rautaesirippu\"?",
+        "options": [
+          "Winston Churchill",
+          "Josif Stalin",
+          "Harry S. Truman",
+          "Charles de Gaulle"
+        ],
+        "correct": "Winston Churchill",
+        "imageUrl": "images/history/hist_9_02.svg",
+        "explanation": "Rautaesirippu tarkoitti rajaa, joka erotti Neuvostoliiton hallitseman Itä-Euroopan lännestä. Sanasta tuli kylmän sodan tunnetuimpia vertauskuvia."
+      },
+      {
+        "id": "hist_9_03",
+        "question": "Mikä Yhdysvaltojen, Kanadan ja Länsi-Euroopan maiden puolustusliitto perustettiin vuonna 1949?",
+        "options": [
+          "Nato",
+          "Varsovan liitto",
+          "Kansainliitto",
+          "Euroopan unioni"
+        ],
+        "correct": "Nato",
+        "imageUrl": "images/history/hist_9_03.svg",
+        "explanation": "Naton jäsenet lupasivat puolustaa toisiaan: hyökkäys yhtä vastaan on hyökkäys kaikkia vastaan."
+      },
+      {
+        "id": "hist_9_04",
+        "question": "Mikä Neuvostoliiton ja Itä-Euroopan sosialististen maiden sotilasliitto perustettiin vuonna 1955?",
+        "options": [
+          "Varsovan liitto",
+          "Nato",
+          "YYA-sopimus",
+          "Komintern"
+        ],
+        "correct": "Varsovan liitto",
+        "imageUrl": "images/history/hist_9_04.svg",
+        "explanation": "Varsovan liitto oli itäblokin vastine Natolle. Se lakkautettiin vuonna 1991 kylmän sodan päätyttyä."
+      },
+      {
+        "id": "hist_9_05",
+        "question": "Minä vuonna Itä-Saksa rakensi Berliinin muurin?",
+        "options": [
+          "1961",
+          "1945",
+          "1975",
+          "1989"
+        ],
+        "correct": "1961",
+        "imageUrl": "images/history/hist_9_01.svg",
+        "explanation": "Muuri rakennettiin yhdessä yössä estämään itäsaksalaisten pako länteen. Monet kuolivat yrittäessään ylittää sen."
+      },
+      {
+        "id": "hist_9_06",
+        "question": "Mikä oli Marshall-apu?",
+        "options": [
+          "Yhdysvaltojen talousapua Euroopan jälleenrakentamiseen",
+          "Neuvostoliiton sotilasapua Kiinalle",
+          "YK:n rauhanturvaoperaatio",
+          "Suomen sotakorvausten maksutapa"
+        ],
+        "correct": "Yhdysvaltojen talousapua Euroopan jälleenrakentamiseen",
+        "imageUrl": "images/history/hist_9_06.svg",
+        "explanation": "Marshall-apu auttoi Länsi-Eurooppaa toipumaan sodasta. Suomi kieltäytyi avusta, koska Neuvostoliitto vastusti sitä."
+      },
+      {
+        "id": "hist_9_07",
+        "question": "Mikä kriisi lokakuussa 1962 vei Yhdysvallat ja Neuvostoliiton lähimmäksi ydinsotaa?",
+        "options": [
+          "Kuuban ohjuskriisi",
+          "Berliinin saarto",
+          "Suezin kriisi",
+          "Unkarin kansannousu"
+        ],
+        "correct": "Kuuban ohjuskriisi",
+        "imageUrl": "images/history/hist_9_07.svg",
+        "explanation": "Neuvostoliitto oli tuonut ydinohjuksia Kuubaan. Kriisi ratkesi neuvotteluin, kun ohjukset vietiin pois ja Yhdysvallat lupasi olla hyökkäämättä Kuubaan."
+      },
+      {
+        "id": "hist_9_08",
+        "question": "Mikä maa lähetti avaruuteen ensimmäisen keinotekoisen satelliitin, Sputnikin, vuonna 1957?",
+        "options": [
+          "Neuvostoliitto",
+          "Yhdysvallat",
+          "Kiina",
+          "Ranska"
+        ],
+        "correct": "Neuvostoliitto",
+        "imageUrl": "images/history/hist_9_08.svg",
+        "explanation": "Sputnik aloitti suurvaltojen avaruuskilpailun. Yhdysvalloissa järkytyttiin ja perustettiin pian avaruusjärjestö NASA."
+      },
+      {
+        "id": "hist_9_09",
+        "question": "Kuka oli ensimmäinen ihminen avaruudessa vuonna 1961?",
+        "options": [
+          "Juri Gagarin",
+          "Neil Armstrong",
+          "Valentina Tereškova",
+          "Buzz Aldrin"
+        ],
+        "correct": "Juri Gagarin",
+        "imageUrl": "images/history/hist_9_09.svg",
+        "explanation": "Gagarinin lento Vostok 1 -aluksella kiersi maapallon kerran ja kesti alle kaksi tuntia."
+      },
+      {
+        "id": "hist_9_10",
+        "question": "Kuka astui ensimmäisenä ihmisenä Kuun pinnalle vuonna 1969?",
+        "options": [
+          "Neil Armstrong",
+          "Juri Gagarin",
+          "Buzz Aldrin",
+          "John F. Kennedy"
+        ],
+        "correct": "Neil Armstrong",
+        "imageUrl": "images/history/hist_9_10.svg",
+        "explanation": "Apollo 11 -lennon Armstrong sanoi astuessaan Kuuhun: \"Pieni askel ihmiselle, suuri harppaus ihmiskunnalle.\""
+      },
+      {
+        "id": "hist_9_11",
+        "question": "Missä käytiin vuosina 1950–1953 kylmän sodan ensimmäinen suuri sota, joka jakoi maan kahtia?",
+        "options": [
+          "Koreassa",
+          "Vietnamissa",
+          "Afganistanissa",
+          "Kuubassa"
+        ],
+        "correct": "Koreassa",
+        "imageUrl": "images/history/hist_9_11.svg",
+        "explanation": "Pohjois-Korea hyökkäsi etelään. Sota päättyi aselepoon, ja maa on yhä jakautunut Pohjois- ja Etelä-Koreaan."
+      },
+      {
+        "id": "hist_9_12",
+        "question": "Minkä maan sodassa Yhdysvallat taisteli 1960- ja 1970-luvuilla kommunisteja vastaan ja joutui lopulta vetäytymään?",
+        "options": [
+          "Vietnamin",
+          "Kuuban",
+          "Intian",
+          "Meksikon"
+        ],
+        "correct": "Vietnamin",
+        "imageUrl": "images/history/hist_9_12.svg",
+        "explanation": "Vietnamin sota herätti suuria mielenosoituksia myös Yhdysvalloissa. Vuonna 1975 maa yhdistyi kommunistien hallintaan."
+      },
+      {
+        "id": "hist_9_13",
+        "question": "Kuka julisti Kiinan kansantasavallan perustetuksi vuonna 1949?",
+        "options": [
+          "Mao Zedong",
+          "Chiang Kai-shek",
+          "Deng Xiaoping",
+          "Sun Yat-sen"
+        ],
+        "correct": "Mao Zedong",
+        "imageUrl": "images/history/hist_9_13.svg",
+        "explanation": "Kommunistit voittivat Kiinan sisällissodan. Hävinneet kansallismieliset pakenivat Taiwanin saarelle."
+      },
+      {
+        "id": "hist_9_14",
+        "question": "Kuka Neuvostoliiton johtaja aloitti 1980-luvulla uudistukset nimeltä glasnost (avoimuus) ja perestroika (uudistaminen)?",
+        "options": [
+          "Mihail Gorbatšov",
+          "Josif Stalin",
+          "Nikita Hruštšov",
+          "Leonid Brežnev"
+        ],
+        "correct": "Mihail Gorbatšov",
+        "imageUrl": "images/history/hist_9_14.svg",
+        "explanation": "Gorbatšovin uudistukset lisäsivät vapautta, mutta niitä ei voitu enää pysäyttää. Hän sai Nobelin rauhanpalkinnon vuonna 1990."
+      },
+      {
+        "id": "hist_9_15",
+        "question": "Minä vuonna Berliinin muuri murtui?",
+        "options": [
+          "1989",
+          "1961",
+          "1979",
+          "1999"
+        ],
+        "correct": "1989",
+        "imageUrl": "images/history/hist_9_15.svg",
+        "explanation": "Marraskuussa 1989 berliiniläiset kiipesivät muurille ja alkoivat hakata sitä palasiksi. Saksa yhdistyi seuraavana vuonna."
+      },
+      {
+        "id": "hist_9_16",
+        "question": "Minä vuonna Neuvostoliitto hajosi ja kylmä sota päättyi?",
+        "options": [
+          "1991",
+          "1945",
+          "1975",
+          "2001"
+        ],
+        "correct": "1991",
+        "imageUrl": "images/history/hist_9_16.svg",
+        "explanation": "Neuvostoliitosta syntyi 15 itsenäistä valtiota, kuten Venäjä, Ukraina ja Baltian maat. Viro, Latvia ja Liettua palasivat itsenäisiksi."
+      },
+      {
+        "id": "hist_9_17",
+        "question": "Minkä sopimuksen Suomi ja Neuvostoliitto solmivat vuonna 1948?",
+        "options": [
+          "YYA-sopimuksen eli ystävyys-, yhteistyö- ja avunantosopimuksen",
+          "Pariisin rauhansopimuksen",
+          "Tarton rauhan",
+          "Maastrichtin sopimuksen"
+        ],
+        "correct": "YYA-sopimuksen eli ystävyys-, yhteistyö- ja avunantosopimuksen",
+        "imageUrl": "images/history/hist_9_17.svg",
+        "explanation": "YYA-sopimus velvoitti Suomen torjumaan Neuvostoliittoon Suomen kautta suuntautuvan hyökkäyksen. Se oli voimassa vuoteen 1992."
+      },
+      {
+        "id": "hist_9_18",
+        "question": "Kuka toimi Suomen presidenttinä vuosina 1946–1956 ja loi luottamukseen perustuvan idänpolitiikan?",
+        "options": [
+          "J. K. Paasikivi",
+          "Urho Kekkonen",
+          "Risto Ryti",
+          "Mauno Koivisto"
+        ],
+        "correct": "J. K. Paasikivi",
+        "imageUrl": "images/history/hist_9_18.svg",
+        "explanation": "Paasikiven ajatuksena oli, että Suomen on rakennettava hyvät suhteet Neuvostoliittoon. Linjaa jatkoi Urho Kekkonen."
+      },
+      {
+        "id": "hist_9_19",
+        "question": "Kuka oli Suomen presidenttinä pisimpään, vuodesta 1956 vuoteen 1982?",
+        "options": [
+          "Urho Kekkonen",
+          "J. K. Paasikivi",
+          "Mauno Koivisto",
+          "Tarja Halonen"
+        ],
+        "correct": "Urho Kekkonen",
+        "imageUrl": "images/history/hist_9_18.svg",
+        "explanation": "Kekkonen oli presidenttinä yli 25 vuotta. Hänen aikanaan presidentillä oli paljon valtaa erityisesti ulkopolitiikassa."
+      },
+      {
+        "id": "hist_9_20",
+        "question": "Minä vuonna Helsingissä järjestettiin kesäolympialaiset?",
+        "options": [
+          "1952",
+          "1940",
+          "1972",
+          "1992"
+        ],
+        "correct": "1952",
+        "imageUrl": "images/history/hist_9_20.svg",
+        "explanation": "Kisat piti alun perin pitää jo vuonna 1940, mutta sota esti ne. Vuoden 1952 kisat nostivat sodista toipuvan Suomen mielialaa."
+      },
+      {
+        "id": "hist_9_21",
+        "question": "Minkä Helsingin lähellä olevan alueen Neuvostoliitto palautti Suomelle vuonna 1956?",
+        "options": [
+          "Porkkalan",
+          "Petsamon",
+          "Karjalan kannaksen",
+          "Hangon"
+        ],
+        "correct": "Porkkalan",
+        "imageUrl": "images/history/hist_9_21.svg",
+        "explanation": "Porkkala oli vuokrattu Neuvostoliiton sotilastukikohdaksi vuoden 1944 välirauhassa. Sen palautus oli Suomelle tärkeä merkki suhteiden paranemisesta."
+      },
+      {
+        "id": "hist_9_22",
+        "question": "Mitä tarkoittaa termi suomettuminen?",
+        "options": [
+          "Pienen maan alistumista suuren naapurin tahtoon ulkopolitiikassa",
+          "Suomen kielen leviämistä Ruotsiin",
+          "Suomen liittymistä Natoon",
+          "Maaseudun autioitumista"
+        ],
+        "correct": "Pienen maan alistumista suuren naapurin tahtoon ulkopolitiikassa",
+        "imageUrl": "images/history/hist_9_17.svg",
+        "explanation": "Länsi-Saksassa syntynyt sana kuvasi kylmän sodan Suomea. Esimerkiksi Neuvostoliiton arvostelua vältettiin lehdistössä ja politiikassa."
+      },
+      {
+        "id": "hist_9_23",
+        "question": "Mikä Euroopan turvallisuutta käsitellyt huippukokous pidettiin Helsingissä vuonna 1975?",
+        "options": [
+          "ETYK eli Euroopan turvallisuus- ja yhteistyökonferenssi",
+          "Jaltan konferenssi",
+          "YK:n perustamiskokous",
+          "Naton huippukokous"
+        ],
+        "correct": "ETYK eli Euroopan turvallisuus- ja yhteistyökonferenssi",
+        "imageUrl": "images/history/hist_9_23.svg",
+        "explanation": "Lähes kaikki Euroopan maat sekä Yhdysvallat ja Kanada allekirjoittivat Finlandia-talossa päätösasiakirjan, jossa luvattiin kunnioittaa rajoja ja ihmisoikeuksia."
+      },
+      {
+        "id": "hist_9_24",
+        "question": "Mitä 1960- ja 1970-lukujen \"suuri muutto\" tarkoitti Suomessa?",
+        "options": [
+          "Ihmisten muuttoa maalta kaupunkeihin ja Ruotsiin",
+          "Karjalan evakkojen paluuta kotiin",
+          "Pääkaupungin siirtoa Turusta Helsinkiin",
+          "Saamelaisten muuttoa etelään"
+        ],
+        "correct": "Ihmisten muuttoa maalta kaupunkeihin ja Ruotsiin",
+        "imageUrl": "images/history/hist_9_24.svg",
+        "explanation": "Maatalouden koneellistuminen vähensi työtä maaseudulla. Satojatuhansia suomalaisia muutti töihin Ruotsin tehtaisiin."
+      },
+      {
+        "id": "hist_9_25",
+        "question": "Mikä kaikille yhteinen koulu otettiin Suomessa käyttöön 1970-luvulla?",
+        "options": [
+          "Peruskoulu",
+          "Kansakoulu",
+          "Oppikoulu",
+          "Ammattikoulu"
+        ],
+        "correct": "Peruskoulu",
+        "imageUrl": "images/history/hist_9_25.svg",
+        "explanation": "Peruskoulu korvasi jaon kansakouluun ja oppikouluun. Se oli tärkeä osa hyvinvointivaltiota, joka takaa kaikille samat mahdollisuudet."
+      },
+      {
+        "id": "hist_9_26",
+        "question": "Minä vuonna Suomi liittyi Euroopan unioniin?",
+        "options": [
+          "1995",
+          "1975",
+          "1989",
+          "2004"
+        ],
+        "correct": "1995",
+        "imageUrl": "images/history/hist_9_26.svg",
+        "explanation": "Liittymisestä järjestettiin kansanäänestys vuonna 1994, ja enemmistö äänesti sen puolesta. Samaan aikaan EU:hun liittyivät Ruotsi ja Itävalta."
+      },
+      {
+        "id": "hist_9_27",
+        "question": "Minä vuonna euro tuli Suomessa käyttöön kolikkoina ja seteleinä markan tilalle?",
+        "options": [
+          "2002",
+          "1995",
+          "1999",
+          "2010"
+        ],
+        "correct": "2002",
+        "imageUrl": "images/history/hist_9_27.svg",
+        "explanation": "Euroa käytettiin tilirahana jo vuodesta 1999. Käteinen euro korvasi markan vuoden 2002 alussa."
+      },
+      {
+        "id": "hist_9_28",
+        "question": "Minkä maan kanssa käydyn kaupan romahdus syvensi Suomen lamaa 1990-luvun alussa?",
+        "options": [
+          "Neuvostoliiton",
+          "Ruotsin",
+          "Saksan",
+          "Yhdysvaltojen"
+        ],
+        "correct": "Neuvostoliiton",
+        "imageUrl": "images/history/hist_9_28.svg",
+        "explanation": "Idänkaupan loppuminen ja velkaantuminen syöksivät Suomen syvään lamaan. Työttömyys nousi lähes 20 prosenttiin."
+      },
+      {
+        "id": "hist_9_29",
+        "question": "Mikä suomalainen yritys oli 2000-luvun alussa maailman suurin matkapuhelinvalmistaja?",
+        "options": [
+          "Nokia",
+          "Kone",
+          "Fazer",
+          "Marimekko"
+        ],
+        "correct": "Nokia",
+        "imageUrl": "images/history/hist_9_29.svg",
+        "explanation": "Nokia kasvoi kumisaappaita ja kaapeleita tehneestä yhtiöstä matkapuhelinjätiksi. Se nosti Suomen ulos lamasta ja teki maasta tunnetun teknologiamaan."
+      },
+      {
+        "id": "hist_9_30",
+        "question": "Minä vuonna Suomesta tuli Naton jäsen?",
+        "options": [
+          "2023",
+          "1949",
+          "1995",
+          "2014"
+        ],
+        "correct": "2023",
+        "imageUrl": "images/history/hist_9_30.svg",
+        "explanation": "Suomi haki Naton jäsenyyttä yhdessä Ruotsin kanssa sen jälkeen, kun Venäjä hyökkäsi Ukrainaan helmikuussa 2022."
+      },
+      {
+        "id": "hist_9_31",
+        "question": "Kuka Suomen entinen presidentti sai Nobelin rauhanpalkinnon vuonna 2008 työstään rauhanvälittäjänä?",
+        "options": [
+          "Martti Ahtisaari",
+          "Urho Kekkonen",
+          "Tarja Halonen",
+          "Sauli Niinistö"
+        ],
+        "correct": "Martti Ahtisaari",
+        "imageUrl": "images/history/hist_9_31.svg",
+        "explanation": "Ahtisaari toimi rauhanneuvottelijana esimerkiksi Namibiassa, Indonesian Acehissa ja Kosovossa."
+      },
+      {
+        "id": "hist_9_32",
+        "question": "Kuka oli Suomen ensimmäinen naispresidentti?",
+        "options": [
+          "Tarja Halonen",
+          "Minna Canth",
+          "Elisabeth Rehn",
+          "Sanna Marin"
+        ],
+        "correct": "Tarja Halonen",
+        "imageUrl": "images/history/hist_9_18.svg",
+        "explanation": "Halonen oli presidenttinä vuosina 2000–2012. Suomalaiset naiset olivat saaneet äänioikeuden jo vuonna 1906."
+      },
+      {
+        "id": "hist_9_33",
+        "question": "Mikä Britannian siirtomaa itsenäistyi vuonna 1947 osin Mahatma Gandhin väkivallattoman vastarinnan ansiosta?",
+        "options": [
+          "Intia",
+          "Egypti",
+          "Australia",
+          "Kenia"
+        ],
+        "correct": "Intia",
+        "imageUrl": "images/history/hist_9_33.svg",
+        "explanation": "Itsenäistyessään Britannian Intia jakautui hindulaiseen Intiaan ja muslimien Pakistaniin. Jakoon liittyi suuria pakolaisvirtoja ja väkivaltaa."
+      },
+      {
+        "id": "hist_9_34",
+        "question": "Mitä tarkoittaa dekolonisaatio?",
+        "options": [
+          "Siirtomaiden itsenäistymistä",
+          "Uusien siirtomaiden valloittamista",
+          "Kaupunkien rakentamista",
+          "Teollisuuden siirtymistä Aasiaan"
+        ],
+        "correct": "Siirtomaiden itsenäistymistä",
+        "imageUrl": "images/history/hist_9_34.svg",
+        "explanation": "Toisen maailmansodan jälkeen kymmenet Aasian ja Afrikan maat itsenäistyivät. Vuotta 1960 kutsutaan Afrikan vuodeksi, koska silloin itsenäistyi 17 Afrikan maata."
+      },
+      {
+        "id": "hist_9_35",
+        "question": "Kuka johti Yhdysvalloissa mustien kansalaisoikeusliikettä ja piti kuuluisan puheen \"I have a dream\" vuonna 1963?",
+        "options": [
+          "Martin Luther King",
+          "Malcolm X",
+          "Barack Obama",
+          "Abraham Lincoln"
+        ],
+        "correct": "Martin Luther King",
+        "imageUrl": "images/history/hist_9_35.svg",
+        "explanation": "King vastusti rotuerottelua väkivallattomin keinoin. Hän sai Nobelin rauhanpalkinnon vuonna 1964 ja murhattiin vuonna 1968."
+      },
+      {
+        "id": "hist_9_36",
+        "question": "Mitä Etelä-Afrikan rotuerottelupolitiikkaa vastaan Nelson Mandela taisteli?",
+        "options": [
+          "Apartheidia",
+          "Kolonialismia Intiassa",
+          "Kommunismia",
+          "Orjakauppaa"
+        ],
+        "correct": "Apartheidia",
+        "imageUrl": "images/history/hist_9_36.svg",
+        "explanation": "Mandela istui vankilassa 27 vuotta. Vapauduttuaan hänestä tuli vuonna 1994 Etelä-Afrikan ensimmäinen musta presidentti."
+      },
+      {
+        "id": "hist_9_37",
+        "question": "Missä kaupungissa vuonna 1992 allekirjoitetulla sopimuksella perustettiin Euroopan unioni?",
+        "options": [
+          "Maastrichtissa",
+          "Helsingissä",
+          "Moskovassa",
+          "Versailles’ssa"
+        ],
+        "correct": "Maastrichtissa",
+        "imageUrl": "images/history/hist_9_37.svg",
+        "explanation": "Sopimus muutti Euroopan yhteisön Euroopan unioniksi ja valmisteli yhteistä rahaa. EU:n juuret ovat vuonna 1951 perustetussa hiili- ja teräsyhteisössä."
+      },
+      {
+        "id": "hist_9_38",
+        "question": "Mitkä tapahtumat syyskuun 11. päivänä 2001 muuttivat maailmanpolitiikkaa?",
+        "options": [
+          "Terrori-iskut Yhdysvaltoihin",
+          "Berliinin muurin murtuminen",
+          "Euron käyttöönotto",
+          "Neuvostoliiton hajoaminen"
+        ],
+        "correct": "Terrori-iskut Yhdysvaltoihin",
+        "imageUrl": "images/history/hist_9_38.svg",
+        "explanation": "Terroristit kaappasivat matkustajakoneita ja ohjasivat niitä muun muassa New Yorkin World Trade Centerin torneihin. Iskuja seurasi sota Afganistanissa."
+      },
+      {
+        "id": "hist_9_39",
+        "question": "Mitä maailman maat sopivat Pariisin ilmastosopimuksessa vuonna 2015?",
+        "options": [
+          "Ilmaston lämpenemisen hillitsemisestä",
+          "Euron käyttöönotosta",
+          "Kylmän sodan lopettamisesta",
+          "Olympialaisten järjestämisestä"
+        ],
+        "correct": "Ilmaston lämpenemisen hillitsemisestä",
+        "imageUrl": "images/history/hist_9_39.svg",
+        "explanation": "Tavoitteena on pitää maapallon lämpeneminen selvästi alle kahdessa asteessa. Siksi kasvihuonekaasupäästöjä pitää vähentää."
+      },
+      {
+        "id": "hist_9_40",
+        "question": "Kuka kehitti World Wide Webin eli verkkosivujen järjestelmän Sveitsissä vuonna 1989?",
+        "options": [
+          "Tim Berners-Lee",
+          "Bill Gates",
+          "Linus Torvalds",
+          "Steve Jobs"
+        ],
+        "correct": "Tim Berners-Lee",
+        "imageUrl": "images/history/hist_9_40.svg",
+        "explanation": "Berners-Lee työskenteli tutkimuskeskus CERNissä. Hän halusi, ettei keksintöä patentoida, jotta kaikki voisivat käyttää sitä vapaasti."
       }
     ]
   },
