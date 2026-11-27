@@ -225,9 +225,12 @@ function App() {
 
           <div className="quiz-footer">
             {showAnswer && (
-              <p className="feedback">
-                {selected === correctAnswer ? 'Oikein! Hyvä työ.' : `Väärin. Oikea vastaus on: ${correctAnswer}.`}
-              </p>
+              <div className={`feedback ${selected === correctAnswer ? 'feedback-correct' : 'feedback-wrong'}`}>
+                <p className="feedback-verdict">
+                  {selected === correctAnswer ? 'Oikein! Hyvä työ.' : `Väärin. Oikea vastaus on: ${correctAnswer}.`}
+                </p>
+                {question.explanation && <p className="feedback-explanation">{question.explanation}</p>}
+              </div>
             )}
             <button className="primary" onClick={nextQuestion} disabled={!showAnswer}>
               {currentIndex + 1 < gameQuestions.length ? 'Seuraava' : 'Näytä tulokset'}

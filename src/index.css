@@ -231,6 +231,27 @@ select {
   border-radius: 18px;
   background: #eef2ff;
   color: #1f2937;
+  border-left: 6px solid #6366f1;
+}
+
+.feedback-correct {
+  background: #ecfdf3;
+  border-left-color: #16a34a;
+}
+
+.feedback-wrong {
+  background: #fef2f2;
+  border-left-color: #dc2626;
+}
+
+.feedback-verdict {
+  margin: 0;
+  font-weight: 700;
+}
+
+.feedback-explanation {
+  margin: 0.5rem 0 0;
+  line-height: 1.55;
 }
 
 .result-card {
