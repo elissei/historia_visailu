@@ -12,21 +12,43 @@ type Question = {
   explanation?: string;
 };
 
+type Grade = '6' | '7' | '8' | '9' | 'all';
+
 type Result = {
   name: string;
   subject: Subject;
+  grade?: Grade;
   score: number;
   total: number;
   date: string;
 };
 
 const LOCAL_STORAGE_KEY = 'historia-visailu-tulokset';
+const QUESTIONS_PER_ROUND = 10;
+// Luokka on valittavissa vasta, kun sille on tarpeeksi kysymyksiä
+const MIN_QUESTIONS = 5;
+
+const gradeLabels: Record<Grade, string> = {
+  '6': '6. luokka',
+  '7': '7. luokka',
+  '8': '8. luokka',
+  '9': '9. luokka',
+  all: 'Kaikki luokat'
+};
+
+function questionsForGrade(grade: Grade): Question[] {
+  const byGrade = questions.history as Record<string, Question[]>;
+  if (grade === 'all') {
+    return Object.values(byGrade).flat();
+  }
+  return byGrade[grade] ?? [];
+}
 const forbiddenNames = ['pippeli', 'pillu', 'paska', 'perse', 'kyrpä', 'huora'];
 
 const subjectMeta: Record<Subject, { label: string; description: string }> = {
   history: {
     label: 'Historia',
-    description: 'Luokat 6–7: Suomen ja maailman historiaa. Nyt pelataan vain historian kysymyksillä.'
+    description: 'Suomen ja maailman historiaa yläkoulun loppuun asti. Valitse luokka ja testaa tietosi!'
   }
 };
 
@@ -60,6 +82,7 @@ function loadResults(): Result[] {
 
 function App() {
   const [name, setName] = useState('');
+  const [grade, setGrade] = useState<Grade>('6');
   const subject: Subject = 'history';
   const [step, setStep] = useState<'start' | 'quiz' | 'finished'>('start');
   const [gameQuestions, setGameQuestions] = useState<Question[]>([]);
@@ -97,14 +120,14 @@ function App() {
       setNameError('Valitse ystävällisempi ja asiallisempi nimimerkki.');
       return;
     }
-    const availableQuestions = [...questions.history['6'], ...questions.history['7']];
-    if (availableQuestions.length === 0) {
-      setNameError('Ei löytynyt kysymyksiä. Yritä myöhemmin uudelleen.');
+    const availableQuestions = questionsForGrade(grade);
+    if (availableQuestions.length < MIN_QUESTIONS) {
+      setNameError('Tälle luokalle ei ole vielä tarpeeksi kysymyksiä. Valitse toinen luokka.');
       return;
     }
     setNameError(null);
     const newGameQuestions = shuffle(availableQuestions)
-      .slice(0, Math.min(10, availableQuestions.length))
+      .slice(0, Math.min(QUESTIONS_PER_ROUND, availableQuestions.length))
       .map((question) => ({
         ...question,
         options: shuffle(question.options)
@@ -137,6 +160,7 @@ function App() {
     const newResult: Result = {
       name: name.trim(),
       subject: 'history',
+      grade,
       score,
       total: gameQuestions.length * 10,
       date: new Date().toLocaleDateString('fi-FI'),
@@ -177,11 +201,33 @@ function App() {
                 placeholder="Kirjoita nimimerkki"
               />
             </label>
+            <fieldset className="grade-picker">
+              <legend>Luokka</legend>
+              <div className="grade-options">
+                {(Object.keys(gradeLabels) as Grade[]).map((key) => {
+                  const count = questionsForGrade(key).length;
+                  const available = count >= MIN_QUESTIONS;
+                  return (
+                    <button
+                      key={key}
+                      type="button"
+                      className={`grade-option ${grade === key ? 'selected' : ''}`}
+                      aria-pressed={grade === key}
+                      disabled={!available}
+                      onClick={() => setGrade(key)}
+                    >
+                      <span className="grade-option-label">{gradeLabels[key]}</span>
+                      <span className="grade-option-count">{available ? `${count} kysymystä` : 'tulossa'}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </fieldset>
             {nameError && <p className="error-message">{nameError}</p>}
             <button className="primary" onClick={handleStart} disabled={!name.trim()}>
               Aloita testi
             </button>
-            <p className="hint">Peli käyttää nyt enintään 10 kysymystä per kierros. Tämä on historian visailu, jossa kysymykset tulevat 6. ja 7. luokan historiasta.</p>
+            <p className="hint">Jokaisella kierroksella on {QUESTIONS_PER_ROUND} satunnaista kysymystä valitun luokan historiasta.</p>
           </section>
         </main>
       )}
@@ -242,7 +288,7 @@ function App() {
       {step === 'finished' && (
         <main className="card result-card">
           <h2>Tulokset</h2>
-          <p className="summary">{name}, sait {score} / {gameQuestions.length * 10} pistettä historian visailussa.</p>
+          <p className="summary">{name}, sait {score} / {gameQuestions.length * 10} pistettä historian visailussa ({gradeLabels[grade].toLowerCase()}).</p>
           <button className="primary" onClick={restart}>Pelaa uudelleen</button>
           <section className="leaderboard">
             <h3>Parhaat tulokset</h3>
@@ -250,6 +296,7 @@ function App() {
               <thead>
                 <tr>
                   <th>Pelaaja</th>
+                  <th>Luokka</th>
                   <th>Pisteet</th>
                   <th>Päivä</th>
                 </tr>
@@ -258,6 +305,7 @@ function App() {
                 {leaderboard.map((entry, index) => (
                   <tr key={`${entry.name}-${index}`}>
                     <td>{entry.name}</td>
+                    <td>{entry.grade === 'all' ? 'Kaikki' : entry.grade ? `${entry.grade}.` : '6–7'}</td>
                     <td>{entry.score}</td>
                     <td>{entry.date}</td>
                   </tr>

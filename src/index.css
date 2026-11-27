@@ -138,6 +138,60 @@ select {
   color: #111827;
 }
 
+.grade-picker {
+  margin: 0 0 1.15rem;
+  padding: 0;
+  border: none;
+}
+
+.grade-picker legend {
+  padding: 0;
+  margin-bottom: 0.55rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.grade-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.6rem;
+}
+
+.grade-option {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid #d8dce8;
+  border-radius: 16px;
+  background: #fafaff;
+  text-align: left;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.grade-option:hover:not(:disabled) {
+  border-color: #6366f1;
+}
+
+.grade-option.selected {
+  border-color: #4f46e5;
+  background: #eef2ff;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
+}
+
+.grade-option:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.grade-option-label {
+  font-weight: 700;
+}
+
+.grade-option-count {
+  font-size: 0.82rem;
+  color: #6b7280;
+}
+
 .error-message {
   margin: 0 0 1rem;
   color: #dc2626;
