@@ -7,6 +7,8 @@ type Question = {
   question: string;
   options: string[];
   correct: string;
+  imageUrl?: string;
+  imageAlt?: string;
   explanation?: string;
 };
 
@@ -194,7 +196,17 @@ function App() {
             <div className="score-badge">Pisteet: {score}</div>
           </div>
 
-              <div className="answer-grid">
+          {question.imageUrl && (
+            <div className="question-image-wrapper">
+              <img
+                className="question-image"
+                src={`${import.meta.env.BASE_URL}${question.imageUrl}`}
+                alt={question.imageAlt ?? 'Aiheeseen liittyvä kuva'}
+              />
+            </div>
+          )}
+
+          <div className="answer-grid">
             {question.options.map((option) => {
               const isCorrect = showAnswer && option === correctAnswer;
               const isWrong = showAnswer && option === selected && option !== correctAnswer;
