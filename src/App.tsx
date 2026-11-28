@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import questions from './data/questions';
 import { timelineEvents, type TimelineEvent } from './data/timeline';
+import { isCleanName } from './nameFilter';
 import { fetchTopScores, onlineEnabled, submitScore, type OnlineScore } from './leaderboard';
 
 type Subject = 'history';
@@ -92,7 +93,6 @@ function eventsForGrade(grade: Grade): TimelineEvent[] {
   return timelineEvents.filter((e) => e.grade === grade);
 }
 
-const forbiddenNames = ['pippeli', 'pillu', 'paska', 'perse', 'kyrpä', 'huora'];
 
 const subjectMeta: Record<Subject, { label: string; description: string }> = {
   history: {
@@ -106,7 +106,7 @@ function isAllowedName(value: string) {
   if (!normalized) {
     return false;
   }
-  return !forbiddenNames.some((forbidden) => normalized.includes(forbidden));
+  return isCleanName(normalized);
 }
 
 function shuffle<T>(items: T[]) {
