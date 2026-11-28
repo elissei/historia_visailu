@@ -13,6 +13,7 @@ import {
   type Grade,
   type Mode,
   type OnlineScore,
+  type Period,
   type RoundQuestion,
   type SortedEvent,
   type TimelineCard,
@@ -119,6 +120,7 @@ function App() {
   const [onlineTop, setOnlineTop] = useState<OnlineScore[] | 'loading' | 'error' | null>(null);
   const [myOnlineScore, setMyOnlineScore] = useState<OnlineScore | null>(null);
   const [onlineSaved, setOnlineSaved] = useState(true);
+  const [period, setPeriod] = useState<Period>('week');
   const [score, setScore] = useState(0);
   const [maxScore, setMaxScore] = useState(0);
   // Palvelimen kierros; kutsut lähetetään yksi kerrallaan oikeassa järjestyksessä
@@ -212,9 +214,19 @@ function App() {
     enqueue(() => (id ? submitRound(id, entry.name) : Promise.resolve(false)))
       .then((saved) => {
         setOnlineSaved(saved);
-        return fetchTopScores(entry.mode, entry.grade, entry.timed);
+        return fetchTopScores(entry.mode, entry.grade, entry.timed, period);
       })
       .then((top) => setOnlineTop(top ?? 'error'));
+  };
+
+  const changePeriod = (next: Period) => {
+    if (next === period) return;
+    setPeriod(next);
+    if (!myOnlineScore) return;
+    setOnlineTop('loading');
+    fetchTopScores(myOnlineScore.mode, myOnlineScore.grade, myOnlineScore.timed, next).then((top) =>
+      setOnlineTop(top ?? 'error')
+    );
   };
 
   const handleStart = async () => {
@@ -251,7 +263,12 @@ function App() {
       round.current = started.round;
       startQuiz(started.items, false, started.maxScore);
     } catch (error) {
-      setNameError(`Peliä ei saatu käynnistettyä: ${errorText(error)}. Yritä hetken päästä uudelleen.`);
+      const reason = errorText(error);
+      setNameError(
+        /[.!?]$/.test(reason)
+          ? `Peliä ei saatu käynnistettyä. ${reason}`
+          : `Peliä ei saatu käynnistettyä: ${reason}. Yritä hetken päästä uudelleen.`
+      );
     } finally {
       setPending(false);
     }
@@ -703,10 +720,26 @@ function App() {
           {!isReview && onlineTop !== null && (
             <section className="leaderboard">
               <h3>
-                Kaikkien pelaajien parhaat · {modeLabels[mode].label}, {gradeLabels[grade].toLowerCase()}
+                {period === 'week' ? 'Tämän viikon parhaat' : 'Kaikkien aikojen parhaat'} · {modeLabels[mode].label}, {gradeLabels[grade].toLowerCase()}
                 {mode === 'quiz' && timerOn ? ' ⏱' : ''}
               </h3>
+              <div className="period-tabs" role="group" aria-label="Tulostaulun aikaväli">
+                {(['week', 'all'] as const).map((p) => (
+                  <button
+                    key={p}
+                    type="button"
+                    className={period === p ? 'active' : ''}
+                    aria-pressed={period === p}
+                    onClick={() => changePeriod(p)}
+                  >
+                    {p === 'week' ? 'Tämä viikko' : 'Kaikki ajat'}
+                  </button>
+                ))}
+              </div>
               {onlineTop === 'loading' && <p className="hint">Ladataan tulostaulua…</p>}
+              {Array.isArray(onlineTop) && onlineTop.length === 0 && (
+                <p className="hint">{period === "week" ? "Tällä viikolla ei ole vielä tuloksia." : "Ei vielä tuloksia."}</p>
+              )}
               {Array.isArray(onlineTop) && !onlineSaved && (
                 <p className="hint">Tätä tulosta ei voitu tallentaa yhteiselle tulostaululle.</p>
               )}

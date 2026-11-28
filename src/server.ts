@@ -78,7 +78,23 @@ export const submitRound = (round: string, name: string) =>
     () => false
   );
 
-export async function fetchTopScores(mode: string, grade: string, timed: boolean, limit = 10): Promise<OnlineScore[] | null> {
+export type Period = 'week' | 'all';
+
+// Kuluvan viikon maanantai klo 0.00 pelaajan omassa ajassa
+function weekStart(): Date {
+  const d = new Date();
+  d.setHours(0, 0, 0, 0);
+  d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
+  return d;
+}
+
+export async function fetchTopScores(
+  mode: string,
+  grade: string,
+  timed: boolean,
+  period: Period = 'all',
+  limit = 10
+): Promise<OnlineScore[] | null> {
   if (!url || !key) return null;
   const params = new URLSearchParams({
     select: 'name,grade,mode,timed,score,total,created_at',
@@ -88,6 +104,7 @@ export async function fetchTopScores(mode: string, grade: string, timed: boolean
     order: 'score.desc,created_at.asc',
     limit: String(limit),
   });
+  if (period === 'week') params.append('created_at', `gte.${weekStart().toISOString()}`);
   try {
     const res = await fetch(`${url}/rest/v1/scores?${params}`, { headers: headers() });
     return res.ok ? await res.json() : null;

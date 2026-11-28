@@ -605,3 +605,29 @@ tr.my-score td {
   margin: 0 0 0.25rem;
   font-size: 0.88rem;
 }
+
+.period-tabs {
+  display: inline-flex;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.08);
+}
+
+.period-tabs button {
+  border: none;
+  background: transparent;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.9rem;
+  color: #334155;
+  cursor: pointer;
+}
+
+.period-tabs button.active {
+  background: #fff;
+  color: #111827;
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.15);
+}

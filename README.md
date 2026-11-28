@@ -14,3 +14,9 @@ Kysymykset, oikeat vastaukset ja pisteiden laskenta ovat Supabasessa, joten peli
    VITE_SUPABASE_ANON_KEY=<publishable key>
    ```
    Avain on julkinen; tietokanta sallii sillä vain tulostaulun luvun ja pelifunktioiden kutsut.
+
+### Ylläpito
+
+- Pelin aloituksia rajoitetaan samasta osoitteesta 60:een minuutissa ja 400:aan kymmenessä minuutissa (koululuokka mahtuu rajoihin). Rajat ovat funktiossa `start_round` tiedostossa `supabase/game.sql`.
+- Tulostaululla on välilehdet "Tämä viikko" (maanantaista alkaen) ja "Kaikki ajat".
+- Asiattoman tuloksen voi poistaa Supabasen Table Editorissa (taulu `scores`) tai SQL Editorissa: `delete from public.scores where name = '…';`

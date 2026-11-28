@@ -42,6 +42,11 @@ create table if not exists public.rounds (
   submitted boolean not null default false
 );
 
+-- Pyyntöjen rajoitus: pelaajan IP-osoitteen tiiviste (ei itse osoitetta), poistuu vuorokaudessa
+alter table public.rounds add column if not exists client text;
+create index if not exists rounds_client_started_idx on public.rounds (client, started_at);
+create index if not exists rounds_started_idx on public.rounds (started_at);
+
 alter table public.questions enable row level security;
 alter table public.timeline_events enable row level security;
 alter table public.rounds enable row level security;
@@ -80,6 +85,8 @@ declare
   v_items jsonb;
   v_max integer;
   v_round uuid;
+  v_headers jsonb;
+  v_client text;
   v_payload jsonb;
   -- aikajana
   v_gap integer := case p_grade when '6' then 15 when '7' then 4 when '8' then 2 when '9' then 2 when 'all' then 25 else 3 end;
@@ -96,6 +103,22 @@ begin
     raise exception 'Tuntematon pelimuoto tai luokka';
   end if;
   delete from public.rounds where started_at < now() - interval '1 day';
+
+  -- Rajoitus. Koululuokka voi olla saman osoitteen takana, joten rajat ovat väljät.
+  v_headers := coalesce(nullif(current_setting('request.headers', true), ''), '{}')::jsonb;
+  v_client := md5(coalesce(
+    v_headers ->> 'cf-connecting-ip',
+    v_headers ->> 'x-real-ip',
+    trim(split_part(v_headers ->> 'x-forwarded-for', ',', 1)),
+    'tuntematon'
+  ));
+  if (select count(*) from public.rounds where client = v_client and started_at > now() - interval '1 minute') >= 60
+     or (select count(*) from public.rounds where client = v_client and started_at > now() - interval '10 minutes') >= 400 then
+    raise exception 'Liian monta peliä lyhyessä ajassa. Odota hetki ja yritä uudelleen.';
+  end if;
+  if (select count(*) from public.rounds where started_at > now() - interval '1 minute') >= 1000 then
+    raise exception 'Palvelu on juuri nyt ruuhkainen. Yritä hetken päästä uudelleen.';
+  end if;
 
   if p_mode = 'quiz' then
     select jsonb_agg(id) into v_items from (
@@ -164,8 +187,8 @@ begin
     from jsonb_array_elements(v_items) with ordinality p(puzzle, n);
   end if;
 
-  insert into public.rounds (grade, mode, timed, items, max_score)
-  values (p_grade, p_mode, v_timed, v_items, v_max)
+  insert into public.rounds (grade, mode, timed, items, max_score, client)
+  values (p_grade, p_mode, v_timed, v_items, v_max, v_client)
   returning id into v_round;
   return jsonb_build_object('round', v_round, 'maxScore', v_max, 'items', v_payload);
 end;
