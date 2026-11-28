@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img">
+  <defs>
+    <radialGradient id="bg-hist_7_91" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#f0dcb0"/>
+      <stop offset="1" stop-color="#b88a52"/>
+    </radialGradient>
+    <radialGradient id="vig-hist_7_91" cx="50%" cy="50%" r="70%">
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3b2410" stop-opacity="0.45"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8edf0"/><stop offset="0.5" stop-color="#9aa6ad"/><stop offset="1" stop-color="#5b666d"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6c77a"/><stop offset="0.5" stop-color="#c98a3c"/><stop offset="1" stop-color="#7a4a1c"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a5a2b"/><stop offset="0.5" stop-color="#b07a3e"/><stop offset="1" stop-color="#6b4220"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9b3a6"/><stop offset="0.6" stop-color="#7d776b"/><stop offset="1" stop-color="#4d483f"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fae4a"/><stop offset="1" stop-color="#4e6b26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-hist_7_91)"/>
+  <g stroke="#2b1a0c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+    <rect x="0" y="280" width="640" height="80" fill="#8a6a4a"/>
+    <rect x="400" y="50" width="120" height="80" fill="#f7eed8"/>
+    <rect x="400" y="50" width="40" height="80" fill="#2f5d8a"/><rect x="480" y="50" width="40" height="80" fill="#b03a2e"/>
+    <path d="M400 50 V150" stroke-width="5"/>
+    <rect x="60" y="230" width="520" height="14" fill="url(#wood)"/><path d="M74 244 V304 M566 244 V304" stroke-width="8"/>
+    <path d="M200 230 V110 M150 110 H250" stroke-width="7"/>
+    <path d="M200 110 l-10 -12 h20 Z" fill="url(#bronze)"/>
+    <path d="M150 110 L130 170 M150 110 L170 170 M250 110 L230 170 M250 110 L270 170" stroke-width="2" fill="none"/>
+    <path d="M122 170 Q150 192 178 170 Z M222 170 Q250 192 278 170 Z" fill="url(#bronze)"/>
+    <rect x="236" y="150" width="28" height="20" rx="4" fill="#d9b26a"/>
+    <path d="M140 170 h20 v-14 h-20 Z" fill="url(#metal)"/>
+    <path d="M311 230 L315 196 H345 L349 230 Z" fill="url(#metal)"/><rect x="327" y="190" width="6" height="6" fill="url(#metal)" stroke-width="2"/><path d="M356 230 L360 202 H384 L388 230 Z" fill="url(#metal)"/><rect x="369" y="196" width="6" height="6" fill="url(#metal)" stroke-width="2"/><path d="M395 230 L399 208 H417 L421 230 Z" fill="url(#metal)"/><rect x="405" y="202" width="6" height="6" fill="url(#metal)" stroke-width="2"/><path d="M427.5 230 L431.5 213 H444.5 L448.5 230 Z" fill="url(#metal)"/><rect x="435" y="207" width="6" height="6" fill="url(#metal)" stroke-width="2"/><path d="M454 230 L458 218 H466 L470 230 Z" fill="url(#metal)"/><rect x="459" y="212" width="6" height="6" fill="url(#metal)" stroke-width="2"/>
+    <rect x="90" y="250" width="460" height="22" fill="#f2d68a"/>
+    <path d="M90 250 V272" stroke-width="3" fill="none"/><path d="M136 250 V262" stroke-width="3" fill="none"/><path d="M182 250 V262" stroke-width="3" fill="none"/><path d="M228 250 V262" stroke-width="3" fill="none"/><path d="M274 250 V262" stroke-width="3" fill="none"/><path d="M320 250 V272" stroke-width="3" fill="none"/><path d="M366 250 V262" stroke-width="3" fill="none"/><path d="M412 250 V262" stroke-width="3" fill="none"/><path d="M458 250 V262" stroke-width="3" fill="none"/><path d="M504 250 V262" stroke-width="3" fill="none"/><path d="M550 250 V272" stroke-width="3" fill="none"/>
+    <path d="M500 230 V170 H556 V230 Z" fill="#d9c49a"/><path d="M500 170 l14 -12 h56 l-14 12 Z M556 170 l14 -12 V218 l-14 12 Z" fill="#c9b080"/>
+  </g>
+  <rect width="640" height="360" fill="url(#vig-hist_7_91)"/>
+  <rect x="8" y="8" width="624" height="344" rx="18" fill="none" stroke="#5a3a1a" stroke-width="6"/>
+  <rect x="18" y="18" width="604" height="324" rx="12" fill="none" stroke="#c9a15a" stroke-width="2" stroke-dasharray="2 8"/>
+</svg>

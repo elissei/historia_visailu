@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img">
+  <defs>
+    <radialGradient id="bg-hist_8_116" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#e6eef2"/>
+      <stop offset="1" stop-color="#9fb3c2"/>
+    </radialGradient>
+    <radialGradient id="vig-hist_8_116" cx="50%" cy="50%" r="70%">
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3b2410" stop-opacity="0.45"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8edf0"/><stop offset="0.5" stop-color="#9aa6ad"/><stop offset="1" stop-color="#5b666d"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6c77a"/><stop offset="0.5" stop-color="#c98a3c"/><stop offset="1" stop-color="#7a4a1c"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a5a2b"/><stop offset="0.5" stop-color="#b07a3e"/><stop offset="1" stop-color="#6b4220"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9b3a6"/><stop offset="0.6" stop-color="#7d776b"/><stop offset="1" stop-color="#4d483f"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fae4a"/><stop offset="1" stop-color="#4e6b26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-hist_8_116)"/>
+  <g stroke="#2b1a0c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+    <g transform="translate(70 250) scale(1)"><rect x="-6" y="-40" width="12" height="40" fill="url(#wood)"/>
+   <path d="M0 -130 L35 -70 L18 -70 L42 -30 L-42 -30 L-18 -70 L-35 -70 Z" fill="#4e6b26"/></g><g transform="translate(565 250) scale(0.9)"><rect x="-6" y="-40" width="12" height="40" fill="url(#wood)"/>
+   <path d="M0 -130 L35 -70 L18 -70 L42 -30 L-42 -30 L-18 -70 L-35 -70 Z" fill="#4e6b26"/></g><g transform="translate(110 240) scale(0.7)"><rect x="-6" y="-40" width="12" height="40" fill="url(#wood)"/>
+   <path d="M0 -130 L35 -70 L18 -70 L42 -30 L-42 -30 L-18 -70 L-35 -70 Z" fill="#4e6b26"/></g>
+    <g transform="translate(380 230) scale(0.9)">
+    <path d="M-120 0 V-80 L-80 -110 V-80 L-40 -110 V-80 L0 -110 V-80 L40 -110 V0 Z" fill="#9a4a32"/>
+    <rect x="60" y="-200" width="26" height="200" fill="#7a3a2a"/>
+    <rect x="100" y="-160" width="22" height="160" fill="#7a3a2a"/>
+    <rect x="-100" y="-60" width="22" height="26" fill="#f2c14e"/><rect x="-60" y="-60" width="22" height="26" fill="#f2c14e"/><rect x="-20" y="-60" width="22" height="26" fill="#f2c14e"/>
+    <g fill="#6d6a66" stroke="none" opacity="0.85">
+      <circle cx="80" cy="-220" r="18"/><circle cx="100" cy="-245" r="24"/><circle cx="130" cy="-270" r="28"/>
+      <circle cx="115" cy="-180" r="14"/><circle cx="135" cy="-200" r="20"/>
+    </g>
+  </g>
+    <path d="M0 270 Q160 245 320 262 T640 255 V360 H0 Z" fill="url(#grass)"/>
+    <path d="M0 290 Q160 275 320 290 T640 285 V330 H0 Z" fill="#4f86a6"/>
+    <path d="M180 250 L220 292 M200 250 L240 292 M220 252 L260 294" stroke="#cfe6f2" stroke-width="5"/>
+    <g fill="#fbf6ea" stroke="none"><circle cx="230" cy="296" r="8"/><circle cx="250" cy="300" r="6"/><circle cx="214" cy="300" r="6"/></g>
+    <rect x="340" y="300" width="44" height="12" rx="6" fill="url(#wood)"/><rect x="420" y="296" width="44" height="12" rx="6" fill="url(#wood)"/><rect x="470" y="310" width="44" height="12" rx="6" fill="url(#wood)"/>
+    <g transform="translate(120 80) scale(0.8)" fill="#fbf6ea"><path d="M0 0 q0 -24 26 -22 q10 -22 38 -12 q26 -6 30 18 q20 4 14 18 H-6 q-14 -2 6 -2 Z"/></g>
+  </g>
+  <rect width="640" height="360" fill="url(#vig-hist_8_116)"/>
+  <rect x="8" y="8" width="624" height="344" rx="18" fill="none" stroke="#5a3a1a" stroke-width="6"/>
+  <rect x="18" y="18" width="604" height="324" rx="12" fill="none" stroke="#c9a15a" stroke-width="2" stroke-dasharray="2 8"/>
+</svg>

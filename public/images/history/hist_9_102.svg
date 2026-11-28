@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img">
+  <defs>
+    <radialGradient id="bg-hist_9_102" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#eef1ea"/>
+      <stop offset="1" stop-color="#b9c4b4"/>
+    </radialGradient>
+    <radialGradient id="vig-hist_9_102" cx="50%" cy="50%" r="70%">
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3b2410" stop-opacity="0.45"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8edf0"/><stop offset="0.5" stop-color="#9aa6ad"/><stop offset="1" stop-color="#5b666d"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6c77a"/><stop offset="0.5" stop-color="#c98a3c"/><stop offset="1" stop-color="#7a4a1c"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a5a2b"/><stop offset="0.5" stop-color="#b07a3e"/><stop offset="1" stop-color="#6b4220"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9b3a6"/><stop offset="0.6" stop-color="#7d776b"/><stop offset="1" stop-color="#4d483f"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fae4a"/><stop offset="1" stop-color="#4e6b26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-hist_9_102)"/>
+  <g stroke="#2b1a0c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+    <rect x="0" y="300" width="640" height="60" fill="#8a8f86"/>
+    <rect x="60" y="50" width="350" height="200" rx="8" fill="#d8d2c2"/>
+    <rect x="74" y="62" width="160" height="176" fill="#141a1a"/><rect x="238" y="62" width="160" height="176" fill="#141a1a"/>
+    <g transform="translate(154 150)">
+      <ellipse rx="60" ry="72" fill="#e8e6de"/><ellipse rx="50" ry="62" fill="#8a8e8c"/>
+      <path d="M0 -60 V60" stroke="#141a1a" stroke-width="3"/>
+      <path d="M-40 -30 q10 -10 20 0 q10 10 14 -4 M-42 10 q12 -8 20 4 q8 10 16 -4 M-34 40 q10 -8 20 0 M8 -34 q10 -10 20 0 q10 10 14 -4 M8 6 q12 -8 20 4 q8 10 16 -4 M12 40 q10 -8 20 0" fill="none" stroke="#c8ccc8" stroke-width="3"/>
+      <ellipse cx="-12" cy="0" rx="6" ry="14" fill="#2a2e2e" stroke-width="2"/><ellipse cx="12" cy="0" rx="6" ry="14" fill="#2a2e2e" stroke-width="2"/>
+    </g>
+    <g transform="translate(318 150)">
+      <path d="M-56 30 Q-66 -50 0 -64 Q60 -66 64 -10 Q66 18 50 34 L46 64 H-20 L-26 50 Q-50 52 -56 30 Z" fill="#e8e6de"/>
+      <path d="M-46 26 Q-56 -40 0 -54 Q50 -56 54 -10 Q54 14 40 26 Z" fill="#8a8e8c"/>
+      <path d="M-30 -20 q10 -12 22 -2 q10 -14 24 -2 q12 -8 20 6 M-36 6 q12 -10 22 0 q10 -10 22 0 q10 -8 20 4" fill="none" stroke="#c8ccc8" stroke-width="3"/>
+      <path d="M10 26 q6 20 -2 40" fill="none" stroke="#c8ccc8" stroke-width="6"/>
+    </g>
+    <path d="M505 70 v40 a30 30 0 0 0 60 0 v-40 h-18 v40 a12 12 0 0 1 -24 0 v-40 Z" fill="#c8443a"/>
+    <rect x="505" y="56" width="18" height="16" fill="url(#metal)"/><rect x="547" y="56" width="18" height="16" fill="url(#metal)"/>
+    <path d="M514 54 Q535 10 556 54 M500 56 Q535 -10 570 56" fill="none" stroke="#3a6fb0" stroke-width="3" stroke-dasharray="6 6"/>
+    <path d="M492 60 Q470 100 500 150 M578 60 Q600 100 570 150" fill="none" stroke="#3a6fb0" stroke-width="3" stroke-dasharray="6 6"/>
+    <g transform="translate(468 300) scale(1.25)">
+      <path d="M-14 -58 L-44 -86" stroke-width="7"/>
+      <path d="M-20 0 L-16 -60 Q0 -70 16 -60 L20 0 Z" fill="#f4f4ee"/>
+      <path d="M0 -64 V0" stroke-width="2"/>
+      <path d="M-8 -62 q8 16 16 0" fill="none" stroke="#3a6fb0" stroke-width="3"/>
+      <circle cx="0" cy="-82" r="14" fill="#e8b98a"/>
+      <path d="M-15 -84 q0 -18 15 -18 q15 0 15 18 q-6 -10 -15 -10 q-9 0 -15 10 Z" fill="#2b1a0c"/>
+    </g>
+  </g>
+  <rect width="640" height="360" fill="url(#vig-hist_9_102)"/>
+  <rect x="8" y="8" width="624" height="344" rx="18" fill="none" stroke="#5a3a1a" stroke-width="6"/>
+  <rect x="18" y="18" width="604" height="324" rx="12" fill="none" stroke="#c9a15a" stroke-width="2" stroke-dasharray="2 8"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img">
+  <defs>
+    <radialGradient id="bg-hist_7_103" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#d8ecf6"/>
+      <stop offset="1" stop-color="#8fbcd6"/>
+    </radialGradient>
+    <radialGradient id="vig-hist_7_103" cx="50%" cy="50%" r="70%">
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3b2410" stop-opacity="0.45"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8edf0"/><stop offset="0.5" stop-color="#9aa6ad"/><stop offset="1" stop-color="#5b666d"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6c77a"/><stop offset="0.5" stop-color="#c98a3c"/><stop offset="1" stop-color="#7a4a1c"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a5a2b"/><stop offset="0.5" stop-color="#b07a3e"/><stop offset="1" stop-color="#6b4220"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9b3a6"/><stop offset="0.6" stop-color="#7d776b"/><stop offset="1" stop-color="#4d483f"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fae4a"/><stop offset="1" stop-color="#4e6b26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-hist_7_103)"/>
+  <g stroke="#2b1a0c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+    <path d="M0 270 Q160 245 320 262 T640 255 V360 H0 Z" fill="url(#grass)"/>
+    <path d="M24 296 Q120 282 220 292 Q320 300 380 326 Q300 340 24 336 Z" fill="#4f86a6"/>
+    <path d="M60 314 q20 -6 40 0 M220 316 q20 -6 40 0" fill="none" stroke="#cfe6f2" stroke-width="3"/>
+    <path d="M170 290 Q160 220 176 150 L200 150 Q206 220 210 290 Z" fill="url(#wood)"/>
+    <path d="M186 150 Q140 100 90 110 M190 140 Q200 80 250 70 M196 150 Q260 110 300 120" fill="none" stroke="#6b4220" stroke-width="8"/>
+    <path d="M60 100 Q190 30 320 100 Q300 120 290 100 Q200 60 110 100 Q90 120 60 100 Z" fill="#7d9a4e"/>
+    <path d="M70 100 Q64 150 72 190" fill="none" stroke="#6f8f3e" stroke-width="5"/><path d="M90 92.23542864692438 Q84 164 92 206" fill="none" stroke="#6f8f3e" stroke-width="5"/><path d="M110 85 Q104 178 112 222" fill="none" stroke="#6f8f3e" stroke-width="5"/><path d="M130 78.78679656440357 Q124 150 132 238" fill="none" stroke="#6f8f3e" stroke-width="5"/><path d="M150 74.01923788646684 Q144 164 152 190" fill="none" stroke="#6f8f3e" stroke-width="5"/><path d="M170 71.02222521132795 Q164 178 172 206" fill="none" stroke="#6f8f3e" stroke-width="5"/><path d="M190 70 Q184 150 192 222" fill="none" stroke="#6f8f3e" stroke-width="5"/><path d="M210 71.02222521132795 Q204 164 212 238" fill="none" stroke="#6f8f3e" stroke-width="5"/><path d="M230 74.01923788646684 Q224 178 232 190" fill="none" stroke="#6f8f3e" stroke-width="5"/><path d="M250 78.78679656440357 Q244 150 252 206" fill="none" stroke="#6f8f3e" stroke-width="5"/><path d="M270 85 Q264 164 272 222" fill="none" stroke="#6f8f3e" stroke-width="5"/><path d="M290 92.23542864692438 Q284 178 292 238" fill="none" stroke="#6f8f3e" stroke-width="5"/><path d="M310 100 Q304 150 312 190" fill="none" stroke="#6f8f3e" stroke-width="5"/>
+    <rect x="380" y="230" width="210" height="14" fill="url(#wood)"/><path d="M394 244 V304 M576 244 V304" stroke-width="8"/>
+    <path d="M396 228 q30 -14 60 -2 q-30 -8 -60 2 M410 214 q30 -12 56 0 q-26 -6 -56 0" fill="#a07a4a" stroke-width="3"/>
+    <path d="M476 230 L482 196 H530 L536 230 Z" fill="url(#stone)"/>
+    <path d="M512 196 L540 150" stroke="#7d776b" stroke-width="10"/>
+    <path d="M550 230 V206 H584 V230 Z" fill="#f7eed8"/><path d="M584 212 q10 0 10 8 q0 8 -10 8" fill="none" stroke-width="3"/>
+    <ellipse cx="567" cy="206" rx="17" ry="4" fill="#b08a4a" stroke-width="2"/>
+    <path d="M560 196 q-6 -12 2 -20 M572 196 q-6 -12 2 -20" fill="none" stroke="#f7eed8" stroke-width="3"/>
+  </g>
+  <rect width="640" height="360" fill="url(#vig-hist_7_103)"/>
+  <rect x="8" y="8" width="624" height="344" rx="18" fill="none" stroke="#5a3a1a" stroke-width="6"/>
+  <rect x="18" y="18" width="604" height="324" rx="12" fill="none" stroke="#c9a15a" stroke-width="2" stroke-dasharray="2 8"/>
+</svg>

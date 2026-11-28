@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img">
+  <defs>
+    <radialGradient id="bg-hist_9_98" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#f3e3bf"/>
+      <stop offset="1" stop-color="#c9a46a"/>
+    </radialGradient>
+    <radialGradient id="vig-hist_9_98" cx="50%" cy="50%" r="70%">
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3b2410" stop-opacity="0.45"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8edf0"/><stop offset="0.5" stop-color="#9aa6ad"/><stop offset="1" stop-color="#5b666d"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6c77a"/><stop offset="0.5" stop-color="#c98a3c"/><stop offset="1" stop-color="#7a4a1c"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a5a2b"/><stop offset="0.5" stop-color="#b07a3e"/><stop offset="1" stop-color="#6b4220"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9b3a6"/><stop offset="0.6" stop-color="#7d776b"/><stop offset="1" stop-color="#4d483f"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fae4a"/><stop offset="1" stop-color="#4e6b26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-hist_9_98)"/>
+  <g stroke="#2b1a0c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+    <rect x="0" y="300" width="640" height="60" fill="#6b4a2a"/><rect x="40" y="280" width="560" height="22" fill="url(#wood)"/>
+    <g transform="translate(250 282) scale(1.35)">
+    <rect x="-80" y="-150" width="160" height="110" rx="8" fill="#d8d2c2"/>
+    <rect x="-68" y="-138" width="136" height="86" rx="4" fill="#1e2a24"/>
+    <path d="M-16 -40 L-24 -16 H24 L16 -40 Z" fill="#c8c2b2"/>
+    <rect x="-90" y="-10" width="180" height="16" rx="4" fill="#d8d2c2"/>
+    <g transform="translate(0 -95)">
+      <rect x="-56" y="-34" width="112" height="68" fill="#1e2a24" stroke="none"/>
+      <path d="M-52 -26 h40 M-52 -14 h56 M-52 -2 h30" stroke="#7ad87a" stroke-width="3"/>
+      <rect x="10" y="4" width="40" height="24" fill="none" stroke="#7ad87a" stroke-width="3"/>
+      <path d="M22 10 l0 20 l5 -5 l5 9 l4 -2 l-5 -9 l7 0 Z" fill="#f2f7f2" stroke="#f2f7f2" stroke-width="1.5"/></g>
+  </g>
+    <rect x="160" y="264" width="150" height="14" rx="3" fill="#c8c2b2"/>
+    <path d="M170 271 h130" stroke="#8a8478" stroke-width="3" stroke-dasharray="6 4"/>
+    <path d="M300 230 Q360 230 380 262 Q396 286 444 276" fill="none" stroke="#3a3a3a" stroke-width="5"/>
+    <rect x="440" y="260" width="60" height="20" rx="4" fill="url(#wood)"/>
+    <g transform="translate(548 280)">
+      <path d="M-34 0 Q-38 -80 0 -88 Q38 -80 34 0 Z" fill="#5a6f8a"/>
+      <path d="M-24 -62 L-56 -26 L-78 -14" fill="none" stroke="#2b1a0c" stroke-width="16"/>
+      <path d="M-24 -62 L-56 -26 L-78 -14" fill="none" stroke="#5a6f8a" stroke-width="10"/>
+      <rect x="-8" y="-100" width="16" height="14" fill="#e8b98a"/>
+      <circle cx="0" cy="-116" r="24" fill="#e8b98a"/>
+      <path d="M-24 -116 q-2 -32 26 -30 q24 2 22 30 q-4 -8 -10 -10 q-20 2 -30 -6 q-2 10 -8 16 Z" fill="#2b1a0c"/>
+      <circle cx="-16" cy="-114" r="2.5" fill="#2b1a0c" stroke="none"/>
+    </g>
+    <path d="M450 268 Q456 250 476 250 Q490 252 492 264 L494 272 L452 274 Z" fill="#e8b98a"/>
+    <path d="M462 252 v12 M474 250 v14" stroke="#b9875a" stroke-width="3"/>
+  </g>
+  <rect width="640" height="360" fill="url(#vig-hist_9_98)"/>
+  <rect x="8" y="8" width="624" height="344" rx="18" fill="none" stroke="#5a3a1a" stroke-width="6"/>
+  <rect x="18" y="18" width="604" height="324" rx="12" fill="none" stroke="#c9a15a" stroke-width="2" stroke-dasharray="2 8"/>
+</svg>

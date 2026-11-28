@@ -21,6 +21,10 @@ import invC from './images-inv-C.mjs';
 import invD from './images-inv-D.mjs';
 import invE from './images-inv-E.mjs';
 import invF from './images-inv-F.mjs';
+import invG7 from './images-inv2-7.mjs';
+import invG6 from './images-inv2-6.mjs';
+import invG8 from './images-inv2-8.mjs';
+import invG9 from './images-inv2-9.mjs';
 
 const ground = `    <path d="M0 270 Q160 245 320 262 T640 255 V360 H0 Z" fill="url(#grass)"/>`;
 
@@ -118,7 +122,7 @@ const images = {
 };
 
 // Muut kuvat: [runko, {sky}] -parit omista tiedostoistaan
-for (const mod of [images6a, images6b, images6c, images7, imagesMore, images8, images9, imagesMore89, invA, invB, invC, invD, invE, invF]) {
+for (const mod of [images6a, images6b, images6c, images7, imagesMore, images8, images9, imagesMore89, invA, invB, invC, invD, invE, invF, invG6, invG8, invG7, invG9]) {
   for (const [id, def] of Object.entries(mod)) {
     if (def) images[id] = frame(id, def[0], def[1]);
   }

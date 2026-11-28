@@ -31,12 +31,12 @@
       },
       {
         "id": "hist_6_03",
-        "question": "Mitä suurta muutosta ihmisten elämässä kutsutaan maanviljelyn alkamiseksi (neoliittiseksi vallankumoukseksi)?",
+        "question": "Mikä suuri muutos ihmisten elämässä seurasi maanviljelyn alkamisesta (neoliittinen vallankumous)?",
         "options": [
           "Ihmiset alkoivat asettua paikoilleen ja perustaa kyliä",
           "Ihmiset alkoivat asua luolissa",
           "Kaikki metsästys loppui välittömästi",
-          "Ihmiset alkoivat käyttää tietokoneita"
+          "Ihmiset alkoivat elää pelkästään kalastuksella"
         ],
         "correct": "Ihmiset alkoivat asettua paikoilleen ja perustaa kyliä",
         "imageUrl": "images/history/hist_6_03.svg",
@@ -61,15 +61,15 @@
         "id": "hist_6_05",
         "question": "Miksi rauta syrjäytti pronssin työkalujen valmistuksessa rautakauden alkaessa?",
         "options": [
-          "Rauta oli kestävämpää ja rautamalmia löytyi helpommin",
+          "Rautamalmia löytyi lähes kaikkialta, joten rauta oli halvempaa ja yleisempää",
           "Pronssi loppui kokonaan maapallolta",
           "Rauta oli pehmeämpää kuin pronssi",
           "Rautaa oli helpompi muotoilla ilman tulen kuumuutta"
         ],
-        "correct": "Rauta oli kestävämpää ja rautamalmia löytyi helpommin",
+        "correct": "Rautamalmia löytyi lähes kaikkialta, joten rauta oli halvempaa ja yleisempää",
         "imageUrl": "images/history/hist_6_05.svg",
         "imageAlt": "Rautakautisia työkaluja ja aseita",
-        "explanation": "Rautamalmia oli saatavilla laajalti (Suomessakin), ja raudasta valmistetut työkalut olivat erittäin kestäviä."
+        "explanation": "Pronssiin tarvittavaa tinaa oli vähän, mutta rautamalmia löytyi laajalti, Suomestakin järvimalmina. Siksi rautatyökaluja voitiin tehdä paljon useammalle."
       },
       {
         "id": "hist_6_19",
@@ -96,7 +96,7 @@
         ],
         "correct": "Kampakeraaminen kulttuuri",
         "imageUrl": "images/history/hist_6_42.svg",
-        "explanation": "Kampakeraamisen kulttuurin ihmiset elivät Suomessa noin 4000 vuotta eaa. Heidän saviastioitaan löytyy yhä muinaisten asuinpaikkojen kaivauksista."
+        "explanation": "Kampakeraamisen kulttuurin ihmiset elivät Suomessa noin 4000 eaa. Heidän saviastioitaan löytyy yhä muinaisten asuinpaikkojen kaivauksista."
       },
       {
         "id": "hist_6_43",
@@ -126,7 +126,7 @@
       },
       {
         "id": "hist_6_antiquity_01",
-        "question": "Mikä merkittävä keksintö tehtiin muinaisessa Mesopotamiassa noin 3500 vuotta ennen ajanlaskun alkua, mikä helpotti tavaroiden kuljetusta ja vaunujen rakentamista?",
+        "question": "Mikä merkittävä keksintö tehtiin muinaisessa Mesopotamiassa noin 3500 vuotta ennen ajanlaskun alkua, ja se helpotti tavaroiden kuljetusta ja vaunujen rakentamista?",
         "options": [
           "Pyörä",
           "Höyrykone",
@@ -173,7 +173,7 @@
           "Tulivuoren tuhka, kalkki ja kivet",
           "Puu, savi ja heinä",
           "Pelkkä sula rauta ja kupari",
-          "Lasi ja muovi"
+          "Hiekka ja suola"
         ],
         "correct": "Tulivuoren tuhka, kalkki ja kivet",
         "imageUrl": "images/history/hist_6_antiquity_07.svg",
@@ -196,14 +196,14 @@
       },
       {
         "id": "hist_6_middle_03",
-        "question": "Millä matalapohjaisilla puulaivoilla viikingit tekivät rohkeita tutkimus- ja purjehdusretkiä pitkin jokia ja meriä?",
+        "question": "Millä kapeilla ja matalapohjaisilla puulaivoilla viikingit tekivät retkiä pitkin jokia ja meriä?",
         "options": [
-          "Sotapursilla (Drakkar / pitkälaiva)",
+          "Pitkälaivoilla",
           "Höyrylaivoilla",
           "Sukellusveneillä",
-          "Raskailla rahtialuksilla"
+          "Lauttoja muistuttavilla proomuilla"
         ],
-        "correct": "Sotapursilla (Drakkar / pitkälaiva)",
+        "correct": "Pitkälaivoilla",
         "imageUrl": "images/history/hist_6_middle_03.svg",
         "imageAlt": "Osebergin viikinkilaiva Oslossa",
         "explanation": "Viikinkien pitkälaivat olivat ketteriä, sillä ne pystyivät liikkumaan sekä avomerellä että matalissa jokivesissä."
@@ -212,23 +212,23 @@
         "id": "hist_6_middle_05",
         "question": "Mikä tärkeä mekaaninen laite alkoi yleistyä keskiajan lopulla kirkkojen ja kaupunkien torneissa ajan seuraamiseen?",
         "options": [
-          "Mekanisoitu kello",
+          "Mekaaninen kello",
           "Aurinkokello",
           "Digitaalinen näyttö",
-          "Pienoisradiolaite"
+          "Vesikello"
         ],
-        "correct": "Mekanisoitu kello",
+        "correct": "Mekaaninen kello",
         "imageUrl": "images/history/hist_6_middle_05.svg",
         "imageAlt": "Prahan astronominen kello",
         "explanation": "Mekaaninen kello muutti radikaalisti ihmisten elämänrytmiä, kun aikaa voitiin mitata tarkasti riippumatta auringonpaisteesta."
       },
       {
         "id": "hist_6_middle_06",
-        "question": "Mikä oli keskiajan loppupuolella suosittu kirkkoarkkitehtuurin tyyli, jolle olivat tyypillisiä suipot holvit ja isot lasimaalaukset?",
+        "question": "Mikä oli keskiajan loppupuolella suosittu kirkkoarkkitehtuurin tyyli, jolle olivat tyypillisiä suippokaaret ja isot lasimaalaukset?",
         "options": [
           "Goottilainen tyyli",
           "Antiikin pylväsarkkitehtuuri",
-          "Kivikauden pyörömuotoilu",
+          "Romaaninen tyyli",
           "Moderni funktionalismi"
         ],
         "correct": "Goottilainen tyyli",
@@ -256,13 +256,13 @@
         "options": [
           "Aurinkokeskeinen maailmankuva",
           "Maakeskeinen maailmankuva",
-          "Avaruuden pysähtyminen",
-          "Kuun kiertoradan lakkaaminen"
+          "Tähtien liikkeen lakkaaminen",
+          "Litteän maan teoria"
         ],
         "correct": "Aurinkokeskeinen maailmankuva",
         "imageUrl": "images/history/hist_6_ren_03.svg",
         "imageAlt": "Kopernikaaninen aurinkokeskeinen järjestelmä",
-        "explanation": "Nikolaus Kopernikus ja Galileo Galilei muuttivat tieteen suuntaa todistamalla, että Maapallo on vain yksi planeetta muiden joukossa."
+        "explanation": "Nikolaus Kopernikus esitti ja Galileo Galilei tuki havainnoillaan ajatusta, että maapallo on vain yksi planeetta muiden joukossa."
       },
       {
         "id": "hist_6_ren_04",
@@ -294,7 +294,7 @@
       },
       {
         "id": "hist_6_ind_02",
-        "question": "Mikä nopea kulkuväline yhdisti kaupunkeja ja teollisuusalueita, mullistaen matkustamisen ja tavaroiden kuljetuksen maalla?",
+        "question": "Mikä nopea kulkuväline yhdisti 1800-luvulla kaupunkeja ja teollisuusalueita ja mullisti matkustamisen ja tavaroiden kuljetuksen maalla?",
         "options": [
           "Höyryveturi ja rautatie",
           "Moottoriajoneuvo",
@@ -352,12 +352,12 @@
         "id": "hist_6_ind_06",
         "question": "Mikä varhainen valokuvauksen menetelmä kehitettiin 1800-luvulla todellisuuden tarkkaan ikuistamiseen?",
         "options": [
-          "Dagerrotyypia",
-          "Maalaustaide",
-          "Piirustuslevy",
+          "Dagerrotypia",
+          "Kivipaino eli litografia",
+          "Digitaalikuvaus",
           "Röntgenkuvaus"
         ],
-        "correct": "Dagerrotyypia",
+        "correct": "Dagerrotypia",
         "imageUrl": "images/history/hist_6_ind_06.svg",
         "imageAlt": "Louis Daguerre ja varhainen kamera",
         "explanation": "Valokuvaus mullisti tavan tallentaa historiaa, perheitä ja ympäröivää maailmaa pysyvästi kuvan muodossa."
@@ -409,8 +409,8 @@
         "options": [
           "Sukset",
           "Luistimet",
-          "Kelkka-auto",
-          "Lumikengät metallista"
+          "Potkukelkka",
+          "Moottorikelkka"
         ],
         "correct": "Sukset",
         "imageUrl": "images/history/hist_6_52.svg",
@@ -431,14 +431,14 @@
       },
       {
         "id": "hist_6_54",
-        "question": "Minkä kalenterin muinaiset egyptiläiset laativat seuraamalla Niilin tulvia ja tähtiä?",
+        "question": "Kuinka monipäiväisen vuoden muinaiset egyptiläiset laskivat kalenteriinsa seuraamalla Niilin tulvia ja tähtiä?",
         "options": [
-          "365 päivän vuoden",
-          "10 päivän vuoden",
-          "100 päivän vuoden",
-          "1000 päivän vuoden"
+          "365 päivän",
+          "354 päivän",
+          "300 päivän",
+          "400 päivän"
         ],
-        "correct": "365 päivän vuoden",
+        "correct": "365 päivän",
         "imageUrl": "images/history/hist_6_54.svg",
         "explanation": "Egyptiläisten piti tietää, milloin Niili tulvii ja pellot voi kylvää. Heidän kalenterinsa on nykyisen kalenterimme esikuva."
       },
@@ -518,7 +518,7 @@
         ],
         "correct": "Ruuti",
         "imageUrl": "images/history/hist_6_60.svg",
-        "explanation": "Kiinalaiset käyttivät ruutia aluksi ilotulitteisiin. Ruudin ansiosta keksittiin myöhemmin tykit ja kiväärit."
+        "explanation": "Kiinalaiset alkemistit löysivät ruudin etsiessään ikuisen elämän lääkettä. Sitä käytettiin myös ilotulitteisiin. Ruudin ansiosta keksittiin myöhemmin tykit ja kiväärit."
       },
       {
         "id": "hist_6_61",
@@ -545,6 +545,266 @@
         "correct": "Silmälasit",
         "imageUrl": "images/history/hist_6_62.svg",
         "explanation": "Silmälasien ansiosta esimerkiksi munkit ja käsityöläiset pystyivät jatkamaan tarkkaa työtään vanhanakin."
+      },
+      {
+        "id": "hist_6_63",
+        "question": "Millä kivikautisella vesikulkuneuvolla liikuttiin järvillä ja joilla, kun se oli koverrettu yhdestä puunrungosta?",
+        "options": [
+          "Ruuhella",
+          "Höyrylaivalla",
+          "Kaljaasilla",
+          "Sukellusveneellä"
+        ],
+        "correct": "Ruuhella",
+        "imageUrl": "images/history/hist_6_63.svg",
+        "explanation": "Ruuhi tehtiin koverramalla paksu puunrunko ontoksi tulen ja kivityökalujen avulla. Ruuhia on löydetty Suomesta soista ja järvien pohjasta."
+      },
+      {
+        "id": "hist_6_64",
+        "question": "Mikä Mesopotamiassa keksitty pyörivä laite helpotti saviastioiden muotoilua?",
+        "options": [
+          "Dreija eli savenvalajan pyörä",
+          "Kangaspuut",
+          "Rukki",
+          "Vesimylly"
+        ],
+        "correct": "Dreija eli savenvalajan pyörä",
+        "imageUrl": "images/history/hist_6_64.svg",
+        "explanation": "Pyörivällä dreijalla astioista tuli tasaisempia ja niitä syntyi nopeammin kuin käsin muovaamalla."
+      },
+      {
+        "id": "hist_6_65",
+        "question": "Millä laitteella langoista kudotaan kangasta, ja sellaisia käytettiin jo kivikaudella?",
+        "options": [
+          "Kangaspuilla",
+          "Rukilla",
+          "Dreijalla",
+          "Alasimella"
+        ],
+        "correct": "Kangaspuilla",
+        "imageUrl": "images/history/hist_6_65.svg",
+        "explanation": "Kangaspuissa pystylangat pidetään kireällä ja vaakalanka pujotetaan niiden lomitse. Rukilla taas kehrätään villasta lankaa."
+      },
+      {
+        "id": "hist_6_66",
+        "question": "Mikä läpinäkyvä materiaali valmistetaan kuumentamalla hiekkaa erittäin kuumaksi, ja sitä osattiin tehdä jo muinaisessa Mesopotamiassa?",
+        "options": [
+          "Lasi",
+          "Muovi",
+          "Teräs",
+          "Kumi"
+        ],
+        "correct": "Lasi",
+        "imageUrl": "images/history/hist_6_66.svg",
+        "explanation": "Aluksi lasista tehtiin helmiä ja pieniä pulloja. Roomalaiset oppivat puhaltamaan lasia, jolloin lasiastioista tuli yleisempiä."
+      },
+      {
+        "id": "hist_6_67",
+        "question": "Millä muinaisella laitteella aika luettiin auringon luoman varjon paikasta?",
+        "options": [
+          "Aurinkokellolla",
+          "Tiimalasilla",
+          "Heilurikellolla",
+          "Rannekellolla"
+        ],
+        "correct": "Aurinkokellolla",
+        "imageUrl": "images/history/hist_6_67.svg",
+        "explanation": "Aurinkokellossa keppi tai piikki luo varjon, joka liikkuu päivän mittaan. Pilvisellä säällä ja yöllä se ei tietenkään toiminut."
+      },
+      {
+        "id": "hist_6_68",
+        "question": "Minkä kreikkalaisen mukaan on nimetty lause, jolla lasketaan suorakulmaisen kolmion sivujen pituuksia?",
+        "options": [
+          "Pythagoraan",
+          "Arkhimedeen",
+          "Platonin",
+          "Homeroksen"
+        ],
+        "correct": "Pythagoraan",
+        "imageUrl": "images/history/hist_6_68.svg",
+        "explanation": "Pythagoraan lauseen mukaan kateettien neliöiden summa on hypotenuusan neliö. Sitä käytetään yhä esimerkiksi rakentamisessa."
+      },
+      {
+        "id": "hist_6_69",
+        "question": "Mikä Aleksandrian satamaan noin 280 eaa. valmistunut rakennelma ohjasi laivoja valollaan ja oli yksi maailman seitsemästä ihmeestä?",
+        "options": [
+          "Faroksen majakka",
+          "Rodoksen kolossi",
+          "Babylonin riippuvat puutarhat",
+          "Kheopsin pyramidi"
+        ],
+        "correct": "Faroksen majakka",
+        "imageUrl": "images/history/hist_6_69.svg",
+        "explanation": "Majakan huipulla paloi tuli, jonka valo näkyi kauas merelle. Monissa kielissä majakkaa tarkoittava sana tulee Faroksen nimestä, esimerkiksi ranskan phare."
+      },
+      {
+        "id": "hist_6_70",
+        "question": "Miten roomalaiset lämmittivät kylpylöitään ja huviloitaan?",
+        "options": [
+          "Johtamalla kuumaa ilmaa lattian alle",
+          "Sähköpattereilla",
+          "Aurinkopaneeleilla",
+          "Kaukolämpöputkilla"
+        ],
+        "correct": "Johtamalla kuumaa ilmaa lattian alle",
+        "imageUrl": "images/history/hist_6_70.svg",
+        "explanation": "Lattialämmitystä kutsuttiin hypokaustiksi. Uunin kuuma ilma kiersi pylväiden varassa olevan lattian alla ja seinien sisällä."
+      },
+      {
+        "id": "hist_6_71",
+        "question": "Minkä hienon kankaan kiinalaiset osasivat valmistaa perhostoukkien koteloista, ja sen mukaan nimettiin kuuluisa kauppareitti?",
+        "options": [
+          "Silkin",
+          "Puuvillan",
+          "Villan",
+          "Pellavan"
+        ],
+        "correct": "Silkin",
+        "imageUrl": "images/history/hist_6_71.svg",
+        "explanation": "Kiinalaiset pitivät silkin valmistustaidon salaisuutena satoja vuosia. Silkkitie oli reittien verkosto, jota pitkin tavarat ja keksinnöt kulkivat Kiinasta Eurooppaan."
+      },
+      {
+        "id": "hist_6_72",
+        "question": "Mikä ohut, valkoinen ja kova keramiikka keksittiin Kiinassa, ja siitä tehdään yhä kahvikuppeja?",
+        "options": [
+          "Posliini",
+          "Lasi",
+          "Pronssi",
+          "Alumiini"
+        ],
+        "correct": "Posliini",
+        "imageUrl": "images/history/hist_6_72.svg",
+        "explanation": "Posliini poltetaan hyvin kuumassa uunissa. Eurooppalaiset yrittivät satoja vuosia selvittää sen valmistustavan."
+      },
+      {
+        "id": "hist_6_73",
+        "question": "Mikä Aasiasta Eurooppaan levinnyt ratsastusvarusteiden keksintö auttoi ratsastajaa pysymään paremmin hevosen selässä?",
+        "options": [
+          "Jalustimet",
+          "Kannukset",
+          "Hevosenkengät",
+          "Ratsastuskypärä"
+        ],
+        "correct": "Jalustimet",
+        "imageUrl": "images/history/hist_6_73.svg",
+        "explanation": "Jalustimet ovat satulasta roikkuvat astinlaudat, joihin jalat asetetaan. Niiden ansiosta ratsastaja pystyi seisomaan ja pitämään tasapainonsa."
+      },
+      {
+        "id": "hist_6_74",
+        "question": "Minkälainen kirja, jonka sivut on sidottu yhteen selkämyksestä, korvasi antiikin lopulla pitkät kirjakääröt?",
+        "options": [
+          "Koodeksi eli nidottu kirja",
+          "Savitaulu",
+          "Sanomalehti",
+          "Vahataulu"
+        ],
+        "correct": "Koodeksi eli nidottu kirja",
+        "imageUrl": "images/history/hist_6_74.svg",
+        "explanation": "Koodeksista oli helppo etsiä kohta selaamalla, kun kääröä piti kelata auki. Nykyiset kirjat ovat edelleen samaa muotoa."
+      },
+      {
+        "id": "hist_6_75",
+        "question": "Missä kaupungissa perustettiin vuonna 1088 Euroopan vanhin yhä toimiva yliopisto?",
+        "options": [
+          "Bolognassa",
+          "Turussa",
+          "Tukholmassa",
+          "Madridissa"
+        ],
+        "correct": "Bolognassa",
+        "imageUrl": "images/history/hist_6_75.svg",
+        "explanation": "Keskiajan yliopistoissa opiskeltiin esimerkiksi lakia, lääketiedettä ja tähtitiedettä. Yliopistot levittivät tietoa ympäri Eurooppaa."
+      },
+      {
+        "id": "hist_6_76",
+        "question": "Mikä matematiikan ala sai nimensä 800-luvulla Bagdadissa työskennelleen oppineen al-Khwarizmin kirjasta?",
+        "options": [
+          "Algebra",
+          "Geometria",
+          "Tilastotiede",
+          "Trigonometria"
+        ],
+        "correct": "Algebra",
+        "imageUrl": "images/history/hist_6_76.svg",
+        "explanation": "Algebrassa tuntemattomia lukuja merkitään kirjaimilla, kuten x. Al-Khwarizmin nimestä on peräisin myös sana algoritmi."
+      },
+      {
+        "id": "hist_6_77",
+        "question": "Mitä muinaiset babylonialaiset valmistivat jo tuhansia vuosia sitten keittämällä rasvaa ja tuhkaa yhdessä?",
+        "options": [
+          "Saippuaa",
+          "Hammastahnaa",
+          "Hajuvettä",
+          "Liimaa"
+        ],
+        "correct": "Saippuaa",
+        "imageUrl": "images/history/hist_6_77.svg",
+        "explanation": "Saippua irrottaa rasvaa ja likaa. Aluksi sitä käytettiin villan ja kankaiden pesemiseen."
+      },
+      {
+        "id": "hist_6_78",
+        "question": "Millä kirjoitusvälineellä munkit kopioivat kirjoja keskiajan luostareissa?",
+        "options": [
+          "Linnun sulasta tehdyllä kynällä ja musteella",
+          "Kuulakärkikynällä",
+          "Kirjoituskoneella",
+          "Liitutaululla"
+        ],
+        "correct": "Linnun sulasta tehdyllä kynällä ja musteella",
+        "imageUrl": "images/history/hist_6_78.svg",
+        "explanation": "Sulkakynän kärki vuoltiin terävällä veitsellä. Kirjan kopioiminen käsin saattoi kestää kuukausia."
+      },
+      {
+        "id": "hist_6_79",
+        "question": "Mikä keskiajalla yleistynyt laite mittaa aikaa ohuen kaulan läpi valuvan hiekan avulla?",
+        "options": [
+          "Tiimalasi",
+          "Aurinkokello",
+          "Kompassi",
+          "Lämpömittari"
+        ],
+        "correct": "Tiimalasi",
+        "imageUrl": "images/history/hist_6_79.svg",
+        "explanation": "Tiimalasi toimi myös laivoissa, joissa aurinkokello ei keinunnan vuoksi toiminut. Sitä käännettiin aina hiekan valuttua loppuun."
+      },
+      {
+        "id": "hist_6_80",
+        "question": "Minkä laivan ohjauslaitteen, jota kiinalaiset olivat käyttäneet jo aiemmin, eurooppalaiset ottivat käyttöön keskiajalla?",
+        "options": [
+          "Perässä olevan peräsimen",
+          "Potkurin",
+          "Höyrykoneen",
+          "Kaikuluotaimen"
+        ],
+        "correct": "Perässä olevan peräsimen",
+        "imageUrl": "images/history/hist_6_80.svg",
+        "explanation": "Perään kiinnitetyllä peräsimellä isoakin laivaa oli helpompi ohjata kuin sivulla olevalla melalla. Se auttoi myöhemmin löytöretkillä."
+      },
+      {
+        "id": "hist_6_81",
+        "question": "Mikä on Suomen vanhin saunatyyppi, jossa ei ole savupiippua, vaan savu täyttää saunan lämmityksen aikana?",
+        "options": [
+          "Savusauna",
+          "Sähkösauna",
+          "Infrapunasauna",
+          "Höyryhuone"
+        ],
+        "correct": "Savusauna",
+        "imageUrl": "images/history/hist_6_81.svg",
+        "explanation": "Savusaunassa ei ole savupiippua, joten seinät nokeentuvat mustiksi. Saunaperinne on Suomessa tuhansia vuosia vanha."
+      },
+      {
+        "id": "hist_6_82",
+        "question": "Millä laskuvälineellä laskettiin muinoin siirtelemällä helmiä tai kiviä riveissä?",
+        "options": [
+          "Abakuksella eli helmitaululla",
+          "Taskulaskimella",
+          "Laskutikulla",
+          "Mekaanisella laskukoneella"
+        ],
+        "correct": "Abakuksella eli helmitaululla",
+        "imageUrl": "images/history/hist_6_82.svg",
+        "explanation": "Abakusta käytettiin esimerkiksi Mesopotamiassa ja Kiinassa. Taitava käyttäjä laskee sillä yhä hyvin nopeasti."
       }
     ],
     "7": [
@@ -723,13 +983,13 @@
         "question": "Mitä hollantilainen Antoni van Leeuwenhoek näki ensimmäisenä ihmisenä 1670-luvulla itse rakentamallaan mikroskoopilla?",
         "options": [
           "Bakteereja ja muita pieneliöitä",
-          "Jupiterin kuut",
+          "Jupiterin kuita",
           "Atomeja",
-          "Sähkövirran"
+          "Sähkövirtaa"
         ],
         "correct": "Bakteereja ja muita pieneliöitä",
         "imageUrl": "images/history/hist_7_61.svg",
-        "explanation": "Hän kutsui näkemiään pieneliöitä \"eläimenpoikasiksi\". Löytö avasi kokonaan uuden mikroskooppisen maailman."
+        "explanation": "Hän kutsui näkemiään pieneliöitä \"pikkueläimiksi\". Löytö avasi kokonaan uuden mikroskooppisen maailman."
       },
       {
         "id": "hist_7_62",
@@ -759,7 +1019,7 @@
       },
       {
         "id": "hist_7_64",
-        "question": "Minkä keksinnön Benjamin Franklin teki tutkittuaan salamaa leijan avulla 1700-luvulla?",
+        "question": "Minkä keksinnön Benjamin Franklin teki salamaa tutkiessaan 1700-luvulla?",
         "options": [
           "Ukkosenjohdattimen",
           "Hehkulampun",
@@ -813,12 +1073,12 @@
         "id": "hist_7_68",
         "question": "Mikä 1800-luvun alussa keksitty tapa mahdollisti ruoan säilyttämisen kuukausia tiiviisti suljetussa astiassa?",
         "options": [
-          "Säilykkeet",
-          "Pakastin",
-          "Mikroaaltouuni",
-          "Jääkaappi"
+          "Säilöminen tölkkeihin",
+          "Pakastaminen",
+          "Kuivaaminen mikroaaltouunissa",
+          "Sähköjääkaappi"
         ],
-        "correct": "Säilykkeet",
+        "correct": "Säilöminen tölkkeihin",
         "imageUrl": "images/history/hist_7_68.svg",
         "explanation": "Ranskalainen Nicolas Appert keksi säilöä ruokaa kuumentamalla sen suljetuissa astioissa. Peltipurkit yleistyivät pian merimiesten ja sotilaiden muonana."
       },
@@ -941,7 +1201,7 @@
       },
       {
         "id": "hist_7_78",
-        "question": "Kuka ranskalainen tiedemies keksi 1860-luvulla, että kuumentaminen tappaa maidon ja viinin bakteerit?",
+        "question": "Kuka ranskalainen tiedemies keksi 1860-luvulla, että kuumentaminen tappaa viinin ja oluen pilaavat pieneliöt?",
         "options": [
           "Louis Pasteur",
           "Edward Jenner",
@@ -950,7 +1210,7 @@
         ],
         "correct": "Louis Pasteur",
         "imageUrl": "images/history/hist_7_78.svg",
-        "explanation": "Menetelmää kutsutaan pastöroinniksi. Pasteur osoitti myös, että monet taudit johtuvat pieneliöistä."
+        "explanation": "Menetelmää kutsutaan pastöroinniksi, ja myöhemmin sitä alettiin käyttää myös maitoon. Pasteur osoitti myös, että monet taudit johtuvat pieneliöistä."
       },
       {
         "id": "hist_7_79",
@@ -1068,6 +1328,266 @@
         "correct": "Guglielmo Marconi",
         "imageUrl": "images/history/hist_7_87.svg",
         "explanation": "Vuonna 1901 Marconin radioviesti ylitti Atlantin. Radiosta tuli pian laivojen tärkein hätäviestin väline."
+      },
+      {
+        "id": "hist_7_88",
+        "question": "Minkä kirjoitusvälineen syntyyn vaikutti Englannista 1500-luvulla löydetty suuri grafiittiesiintymä?",
+        "options": [
+          "Lyijykynän",
+          "Kuulakärkikynän",
+          "Täytekynän",
+          "Liidun"
+        ],
+        "correct": "Lyijykynän",
+        "imageUrl": "images/history/hist_7_88.svg",
+        "explanation": "Lyijykynässä ei ole lyijyä vaan grafiittia. Nimi tulee siitä, että grafiittia luultiin aluksi lyijyksi."
+      },
+      {
+        "id": "hist_7_89",
+        "question": "Minkä aiempaa paljon tarkemman kellon hollantilainen Christiaan Huygens rakensi vuonna 1656?",
+        "options": [
+          "Heilurikellon",
+          "Rannekellon",
+          "Atomikellon",
+          "Aurinkokellon"
+        ],
+        "correct": "Heilurikellon",
+        "imageUrl": "images/history/hist_7_89.svg",
+        "explanation": "Heiluri heilahtaa aina yhtä nopeasti, joten kello pysyi ajassa minuutin tarkkuudella vuorokaudessa. Aiemmat kellot saattoivat heittää jopa vartin."
+      },
+      {
+        "id": "hist_7_90",
+        "question": "Minkä koneen englantilainen James Hargreaves keksi 1760-luvulla langan kehräämiseen monella värttinällä yhtä aikaa?",
+        "options": [
+          "Kehruu-Jennyn",
+          "Ompelukoneen",
+          "Höyryveturin",
+          "Kirjoituskoneen"
+        ],
+        "correct": "Kehruu-Jennyn",
+        "imageUrl": "images/history/hist_7_90.svg",
+        "explanation": "Yksi työntekijä pystyi kehräämään kehruu-Jennyllä kerralla kahdeksan lankaa. Kone vauhditti tekstiiliteollisuuden koneellistumista."
+      },
+      {
+        "id": "hist_7_91",
+        "question": "Mikä mittajärjestelmä otettiin käyttöön Ranskassa 1790-luvulla, ja sitä käytetään nykyään lähes koko maailmassa?",
+        "options": [
+          "Metrijärjestelmä",
+          "Kyynärä- ja tuumajärjestelmä",
+          "Virstajärjestelmä",
+          "Peninkulmajärjestelmä"
+        ],
+        "correct": "Metrijärjestelmä",
+        "imageUrl": "images/history/hist_7_91.svg",
+        "explanation": "Metrijärjestelmässä yksiköt ovat kymmenen kerrannaisia, mikä helpottaa laskemista. Aiemmin mitat vaihtelivat kaupungista toiseen."
+      },
+      {
+        "id": "hist_7_92",
+        "question": "Minkä lääkärin työvälineen ranskalainen René Laënnec keksi vuonna 1816 sydämen ja keuhkojen kuunteluun?",
+        "options": [
+          "Stetoskoopin",
+          "Kuumemittarin",
+          "Röntgenlaitteen",
+          "Verenpainemittarin"
+        ],
+        "correct": "Stetoskoopin",
+        "imageUrl": "images/history/hist_7_92.svg",
+        "explanation": "Ensimmäinen stetoskooppi oli puinen putki. Nykyään lääkärit kantavat sitä kaulassaan."
+      },
+      {
+        "id": "hist_7_93",
+        "question": "Mikä arkinen keksintö tehtiin 1820-luvulla Englannissa, ja ruotsalaiset kehittivät siitä myöhemmin turvallisemman version?",
+        "options": [
+          "Tulitikku",
+          "Taskulamppu",
+          "Sytytin",
+          "Kynttilä"
+        ],
+        "correct": "Tulitikku",
+        "imageUrl": "images/history/hist_7_93.svg",
+        "explanation": "Ruotsalainen turvatulitikku syttyy vain, kun sitä raapaistaan rasian kylkeen. Aiemmin tulen tekeminen vaati piikiveä ja tuluksia."
+      },
+      {
+        "id": "hist_7_94",
+        "question": "Mikä 1800-luvun puolivälissä yleistynyt kone nopeutti vaatteiden valmistusta kodeissa ja tehtaissa?",
+        "options": [
+          "Ompelukone",
+          "Pesukone",
+          "Pölynimuri",
+          "Kehruu-Jenny"
+        ],
+        "correct": "Ompelukone",
+        "imageUrl": "images/history/hist_7_94.svg",
+        "explanation": "Käsin ommeltuun paitaan saattoi mennä yli kymmenen tuntia, ompelukoneella vain murto-osa siitä. Singer-yhtiön koneista tuli maailmankuuluja."
+      },
+      {
+        "id": "hist_7_95",
+        "question": "Kuka englantilainen matemaatikko kirjoitti 1840-luvulla Charles Babbagen suunnittelemalle laskukoneelle ohjeet, joita pidetään ensimmäisenä tietokoneohjelmana?",
+        "options": [
+          "Ada Lovelace",
+          "Marie Curie",
+          "Florence Nightingale",
+          "Jane Austen"
+        ],
+        "correct": "Ada Lovelace",
+        "imageUrl": "images/history/hist_7_95.svg",
+        "explanation": "Babbagen konetta ei koskaan rakennettu valmiiksi, mutta Lovelace ymmärsi, että kone voisi käsitellä numeroiden lisäksi myös esimerkiksi musiikkia."
+      },
+      {
+        "id": "hist_7_96",
+        "question": "Mitä unkarilainen lääkäri Ignaz Semmelweis vaati 1840-luvulla lääkäreitä tekemään ennen kuin he hoitivat synnyttäviä äitejä?",
+        "options": [
+          "Pesemään kätensä",
+          "Pukemaan valkoisen takin",
+          "Käyttämään hengityssuojainta",
+          "Avaamaan ikkunat"
+        ],
+        "correct": "Pesemään kätensä",
+        "imageUrl": "images/history/hist_7_96.svg",
+        "explanation": "Käsienpesu vähensi äitien kuolemia jyrkästi. Silti monet lääkärit eivät aluksi uskoneet häntä, koska bakteereista ei vielä tiedetty."
+      },
+      {
+        "id": "hist_7_97",
+        "question": "Mitkä maanosat yhdistettiin ensimmäisen kerran pysyvästi vuonna 1866 meren pohjaan lasketulla lennätinkaapelilla?",
+        "options": [
+          "Eurooppa ja Pohjois-Amerikka",
+          "Afrikka ja Australia",
+          "Aasia ja Etelä-Amerikka",
+          "Eurooppa ja Etelämanner"
+        ],
+        "correct": "Eurooppa ja Pohjois-Amerikka",
+        "imageUrl": "images/history/hist_7_97.svg",
+        "explanation": "Ennen kaapelia viesti Atlantin yli kulki laivalla noin kymmenen päivää. Kaapelia pitkin se oli perillä muutamassa minuutissa."
+      },
+      {
+        "id": "hist_7_98",
+        "question": "Mikä vuonna 1869 avattu kanava yhdisti Välimeren ja Punaisenmeren?",
+        "options": [
+          "Suezin kanava",
+          "Panaman kanava",
+          "Saimaan kanava",
+          "Kielin kanava"
+        ],
+        "correct": "Suezin kanava",
+        "imageUrl": "images/history/hist_7_98.svg",
+        "explanation": "Kanavan ansiosta laivojen ei tarvinnut kiertää Afrikan eteläkärjen kautta Euroopasta Aasiaan. Matka lyheni tuhansia kilometrejä."
+      },
+      {
+        "id": "hist_7_99",
+        "question": "Mikä 1870-luvulla myyntiin tullut kone nopeutti tekstin tuottamista toimistoissa, ja siitä on peräisin QWERTY-näppäimistö?",
+        "options": [
+          "Kirjoituskone",
+          "Puhelin",
+          "Lennätin",
+          "Painokone"
+        ],
+        "correct": "Kirjoituskone",
+        "imageUrl": "images/history/hist_7_99.svg",
+        "explanation": "Kirjoituskoneen näppäinten järjestys valittiin niin, etteivät koneen osat menisi helposti jumiin. Sama järjestys on yhä tietokoneissa."
+      },
+      {
+        "id": "hist_7_100",
+        "question": "Minkä koneen ruotsalainen Gustaf de Laval keksi 1870-luvun lopulla erottamaan kerman maidosta nopeasti?",
+        "options": [
+          "Separaattorin eli kermanerottimen",
+          "Lypsykoneen",
+          "Jääkaapin",
+          "Pakastimen"
+        ],
+        "correct": "Separaattorin eli kermanerottimen",
+        "imageUrl": "images/history/hist_7_100.svg",
+        "explanation": "Separaattori pyörii nopeasti, jolloin kevyempi kerma erottuu maidosta. Se vauhditti myös suomalaisten meijereiden voin valmistusta."
+      },
+      {
+        "id": "hist_7_101",
+        "question": "Missä kaupungissa avattiin vuonna 1863 maailman ensimmäinen maanalainen rautatie eli metro?",
+        "options": [
+          "Lontoossa",
+          "Helsingissä",
+          "Pariisissa",
+          "New Yorkissa"
+        ],
+        "correct": "Lontoossa",
+        "imageUrl": "images/history/hist_7_101.svg",
+        "explanation": "Ensimmäiset metrojunat kulkivat höyryllä, joten tunneleissa oli savuista. Sähköjunat tulivat vasta myöhemmin."
+      },
+      {
+        "id": "hist_7_102",
+        "question": "Minkä keksinnön skotlantilainen John Dunlop teki vuonna 1888 tehdäkseen poikansa kolmipyöräisen pyörän mukavammaksi?",
+        "options": [
+          "Ilmatäytteisen kumirenkaan",
+          "Polkupyörän vaihteet",
+          "Jalkajarrun",
+          "Polkupyörän ketjun"
+        ],
+        "correct": "Ilmatäytteisen kumirenkaan",
+        "imageUrl": "images/history/hist_7_102.svg",
+        "explanation": "Ennen ilmarenkaita pyörissä oli kovat renkaat, joten kuoppaisilla teillä ajaminen tärisytti. Ilmarenkaita käytetään nyt myös autoissa."
+      },
+      {
+        "id": "hist_7_103",
+        "question": "Mikä pajunkuoresta löytyvän aineen pohjalta kehitetty kipulääke tuli myyntiin 1890-luvun lopulla?",
+        "options": [
+          "Aspiriini",
+          "Penisilliini",
+          "Insuliini",
+          "Rokote"
+        ],
+        "correct": "Aspiriini",
+        "imageUrl": "images/history/hist_7_103.svg",
+        "explanation": "Jo muinaiset egyptiläiset käyttivät pajunkuorta kipuun. Saksalainen Bayer-yhtiö kehitti siitä vatsaystävällisemmän tabletin."
+      },
+      {
+        "id": "hist_7_104",
+        "question": "Mikä keksintö yleistyi 1800-luvulla kaupunkien kodeissa viemäreiden rakentamisen myötä ja paransi hygieniaa?",
+        "options": [
+          "Vesivessa",
+          "Ulkohuussi",
+          "Savusauna",
+          "Kaivo"
+        ],
+        "correct": "Vesivessa",
+        "imageUrl": "images/history/hist_7_104.svg",
+        "explanation": "Viemärit ja puhdas vesijohtovesi vähensivät koleran kaltaisia tauteja. Vesivessat yleistyivät suomalaiskodeissa kuitenkin vasta 1900-luvulla."
+      },
+      {
+        "id": "hist_7_105",
+        "question": "Minkä laivojen suunnittelussa Suomi on nykyään maailman kärkeä? Suomen ensimmäinen tällainen laiva hankittiin vuonna 1890 pitämään talvisatamat auki.",
+        "options": [
+          "Jäänmurtajien",
+          "Sukellusveneiden",
+          "Lentotukialusten",
+          "Purjelaivojen"
+        ],
+        "correct": "Jäänmurtajien",
+        "imageUrl": "images/history/hist_7_105.svg",
+        "explanation": "Jäänmurtaja nousee keulallaan jään päälle ja murskaa sen painollaan. Suurin osa maailman jäänmurtajista on suunniteltu Suomessa."
+      },
+      {
+        "id": "hist_7_106",
+        "question": "Kuka munkki selvitti 1860-luvulla herneillä tehdyillä kokeilla, miten ominaisuudet periytyvät vanhemmilta jälkeläisille?",
+        "options": [
+          "Gregor Mendel",
+          "Charles Darwin",
+          "Louis Pasteur",
+          "Isaac Newton"
+        ],
+        "correct": "Gregor Mendel",
+        "imageUrl": "images/history/hist_7_106.svg",
+        "explanation": "Mendel risteytti tuhansia hernekasveja ja laski, miten esimerkiksi kukkien väri periytyi. Häntä pidetään perinnöllisyystieteen isänä."
+      },
+      {
+        "id": "hist_7_107",
+        "question": "Mikä moottorityyppi on nimetty sen 1890-luvulla kehittäneen saksalaisen insinöörin mukaan?",
+        "options": [
+          "Dieselmoottori",
+          "Höyrykone",
+          "Sähkömoottori",
+          "Suihkumoottori"
+        ],
+        "correct": "Dieselmoottori",
+        "imageUrl": "images/history/hist_7_107.svg",
+        "explanation": "Dieselmoottorissa polttoaine syttyy puristuksen kuumentamassa ilmassa ilman sytytystulppaa. Sitä käytetään yhä rekoissa, laivoissa ja traktoreissa."
       }
     ],
     "8": [
@@ -1076,8 +1596,8 @@
         "question": "Mikä oli merkittävä muutos yhteiskunnassa teollisen vallankumouksen myötä?",
         "options": [
           "Ihmiset alkoivat työskennellä tehtaissa",
-          "He palasivat maaseudulle asumaan",
-          "Kivikausi alkoi",
+          "Ihmiset muuttivat takaisin maaseudulle",
+          "Maanviljely loppui kokonaan",
           "Kirjoitettiin ensimmäiset historialliset kertomukset"
         ],
         "correct": "Ihmiset alkoivat työskennellä tehtaissa",
@@ -1138,14 +1658,14 @@
       },
       {
         "id": "hist_8_65",
-        "question": "Mitä Haberin ja Boschin keksimällä menetelmällä on valmistettu vuodesta 1909 lähtien?",
+        "question": "Mitä Haberin ja Boschin menetelmällä on valmistettu teollisesti vuodesta 1913 lähtien?",
         "options": [
-          "Keinolannoitetta ilman typestä",
+          "Ammoniakkia lannoitteisiin ilmakehän typestä",
           "Bensiiniä öljystä",
           "Terästä raudasta",
           "Paperia puusta"
         ],
-        "correct": "Keinolannoitetta ilman typestä",
+        "correct": "Ammoniakkia lannoitteisiin ilmakehän typestä",
         "imageUrl": "images/history/hist_8_65.svg",
         "explanation": "Keinolannoitteiden ansiosta pelloilta saadaan paljon suurempia satoja. Ilman niitä maapallo ei pystyisi ruokkimaan nykyistä väestöään."
       },
@@ -1177,7 +1697,7 @@
       },
       {
         "id": "hist_8_68",
-        "question": "Mikä vaatteiden kiinnitin patentoitiin nykyisessä muodossaan vuonna 1913?",
+        "question": "Mikä vaatteiden kiinnitin kehitettiin nykyiseen muotoonsa vuonna 1913?",
         "options": [
           "Vetoketju",
           "Tarranauha",
@@ -1221,7 +1741,7 @@
           "Aero Oy",
           "Suomen Ilmalaiva Oy",
           "Lento-Suomi",
-          "Nokia Air"
+          "Ilmailu-Suomi"
         ],
         "correct": "Aero Oy",
         "imageUrl": "images/history/hist_8_71.svg",
@@ -1229,7 +1749,7 @@
       },
       {
         "id": "hist_8_72",
-        "question": "Mikä yhtiö aloitti Suomessa säännölliset radiolähetykset vuonna 1926?",
+        "question": "Mikä yhtiö perustettiin vuonna 1926 hoitamaan radiolähetyksiä koko Suomessa?",
         "options": [
           "Yleisradio",
           "Nokia",
@@ -1251,7 +1771,7 @@
         ],
         "correct": "John Logie Baird",
         "imageUrl": "images/history/hist_8_73.svg",
-        "explanation": "Bairdin television kuva oli pieni ja epätarkka. Suomessa säännölliset televisiolähetykset alkoivat vasta vuonna 1958."
+        "explanation": "Bairdin television kuva oli pieni ja epätarkka. Yleisradion säännölliset televisiolähetykset alkoivat vuonna 1958."
       },
       {
         "id": "hist_8_74",
@@ -1346,20 +1866,20 @@
       },
       {
         "id": "hist_8_81",
-        "question": "Mikä menetelmä yleistyi 1920-luvulla, kun Clarence Birdseye keksi pakastaa ruokaa nopeasti?",
+        "question": "Mikä menetelmä yleistyi 1920-luvulla, kun Clarence Birdseye kehitti pikapakastuksen?",
         "options": [
-          "Pakasteet",
-          "Säilykkeet",
-          "Suolaus",
-          "Savustus"
+          "Pakastaminen",
+          "Säilöminen purkkeihin",
+          "Suolaaminen",
+          "Savustaminen"
         ],
-        "correct": "Pakasteet",
+        "correct": "Pakastaminen",
         "imageUrl": "images/history/hist_8_81.svg",
         "explanation": "Birdseye sai idean nähtyään inuiittien pakastavan kalaa kovassa pakkasessa. Nopeasti pakastettu ruoka säilyi maukkaana."
       },
       {
         "id": "hist_8_82",
-        "question": "Minkä nimiset kuorma-autot ja linja-autot alkoi valmistaa vuonna 1931 perustettu Suomen Autoteollisuus?",
+        "question": "Minkä nimisiä kuorma-autoja ja linja-autoja alkoi valmistaa vuonna 1931 perustettu Suomen Autoteollisuus?",
         "options": [
           "Sisu",
           "Volvo",
@@ -1381,24 +1901,24 @@
         ],
         "correct": "Alvar Aalto",
         "imageUrl": "images/history/hist_8_83.svg",
-        "explanation": "Aalto ja hänen vaimonsa Aino Aalto perustivat Artek-yhtiön. Jakkaraa valmistetaan yhä ja sitä myydään ympäri maailmaa."
+        "explanation": "Alvar ja Aino Aalto perustivat Artek-yhtiön yhdessä Maire Gullichsenin ja Nils-Gustav Hahlin kanssa. Jakkaraa valmistetaan yhä ja sitä myydään ympäri maailmaa."
       },
       {
         "id": "hist_8_84",
-        "question": "Minkä soittimen sähköinen versio kehitettiin 1930-luvulla?",
+        "question": "Minkä soittimen 1930-luvulla kehitetystä sähköisestä versiosta tuli myöhemmin rockmusiikin tärkein soitin?",
         "options": [
           "Kitaran",
-          "Viulun",
-          "Pianon",
+          "Trumpetin",
+          "Harpun",
           "Huilun"
         ],
         "correct": "Kitaran",
         "imageUrl": "images/history/hist_8_84.svg",
-        "explanation": "Sähkökitaran ääntä voitiin vahvistaa niin, että se kuului isossa orkesterissa. Siitä tuli myöhemmin rock-musiikin tärkein soitin."
+        "explanation": "Sähkökitaran ääntä voitiin vahvistaa niin, että se kuului isossakin orkesterissa. Rockmusiikin aikana siitä tuli kaikkein tunnetuin soitin."
       },
       {
         "id": "hist_8_85",
-        "question": "Mikä yhtiön DuPont vuonna 1935 keksimä muovikuitu korvasi silkin esimerkiksi sukkahousuissa?",
+        "question": "Mikä DuPont-yhtiön vuonna 1935 keksimä tekokuitu korvasi silkin esimerkiksi naisten sukissa?",
         "options": [
           "Nailon",
           "Bakeliitti",
@@ -1450,7 +1970,7 @@
       },
       {
         "id": "hist_8_89",
-        "question": "Mitä Lise Meitner ja Otto Hahn selvittivät vuonna 1938?",
+        "question": "Mitä Otto Hahn ja Lise Meitner selvittivät vuosina 1938–1939?",
         "options": [
           "Että uraaniatomi voi haljeta ja vapauttaa valtavasti energiaa",
           "Että valo on aaltoliikettä",
@@ -1554,7 +2074,7 @@
       },
       {
         "id": "hist_8_97",
-        "question": "Minkä kameran Edwin Land esitteli vuonna 1948?",
+        "question": "Minkä kameran Edwin Land toi myyntiin vuonna 1948?",
         "options": [
           "Pikakameran, joka kehitti kuvan heti",
           "Digitaalikameran",
@@ -1590,6 +2110,266 @@
         "correct": "Sähköjääkaappi",
         "imageUrl": "images/history/hist_8_99.svg",
         "explanation": "Jääkaapin ansiosta ruoka säilyi pidempään ja kaupassa piti käydä harvemmin. Suomen kodeissa jääkaapit yleistyivät vasta 1950–1960-luvuilla."
+      },
+      {
+        "id": "hist_8_100",
+        "question": "Mikä keksintö syntyi noin vuonna 1908, kun amerikkalainen kauppias lähetti asiakkailleen näytteitä pienissä kangaspusseissa?",
+        "options": [
+          "Teepussi",
+          "Kahvinkeitin",
+          "Pikakahvi",
+          "Termospullo"
+        ],
+        "correct": "Teepussi",
+        "imageUrl": "images/history/hist_8_100.svg",
+        "explanation": "Asiakkaat upottivat pussit sellaisenaan kuumaan veteen, vaikka niitä ei ollut tarkoitettu siihen. Pian teepusseja alettiin valmistaa tarkoituksella."
+      },
+      {
+        "id": "hist_8_101",
+        "question": "Mikä Pariisissa vuonna 1910 esitelty valo hehkuu kirkkaan värisenä kaasulla täytetyssä lasiputkessa?",
+        "options": [
+          "Neonvalo",
+          "Ledivalo",
+          "Taskulamppu",
+          "Kaasulyhty"
+        ],
+        "correct": "Neonvalo",
+        "imageUrl": "images/history/hist_8_101.svg",
+        "explanation": "Neonkaasu hehkuu oranssinpunaisena, kun sen läpi johdetaan sähköä. Neonvaloista tehtiin kauppojen ja ravintoloiden valomainoksia."
+      },
+      {
+        "id": "hist_8_102",
+        "question": "Minkä nimen Casimir Funk antoi vuonna 1912 ravinnon aineille, joita elimistö tarvitsee vain pieniä määriä pysyäkseen terveenä?",
+        "options": [
+          "Vitamiinit",
+          "Antibiootit",
+          "Hormonit",
+          "Rokotteet"
+        ],
+        "correct": "Vitamiinit",
+        "imageUrl": "images/history/hist_8_102.svg",
+        "explanation": "Vitamiinien puute aiheuttaa sairauksia, kuten C-vitamiinin puute keripukkia. Tieto muutti käsityksiä terveellisestä ruoasta."
+      },
+      {
+        "id": "hist_8_103",
+        "question": "Mikä metalliseos keksittiin Englannissa vuonna 1913, ja siitä tehdään nykyään esimerkiksi ruokailuvälineitä ja tiskialtaita?",
+        "options": [
+          "Ruostumaton teräs",
+          "Pronssi",
+          "Valurauta",
+          "Messinki"
+        ],
+        "correct": "Ruostumaton teräs",
+        "imageUrl": "images/history/hist_8_103.svg",
+        "explanation": "Ruostumattomassa teräksessä on kromia, joka muodostaa pintaan suojaavan kalvon. Siksi haarukka ei ruostu tiskikoneessa."
+      },
+      {
+        "id": "hist_8_104",
+        "question": "Mikä sähköllä toimiva kodinkone alkoi 1900-luvun alussa helpottaa vaatteiden pesua, kun aiemmin pyykit hangattiin käsin pesulautaa vasten?",
+        "options": [
+          "Pesukone",
+          "Ompelukone",
+          "Mikroaaltouuni",
+          "Astianpesukone"
+        ],
+        "correct": "Pesukone",
+        "imageUrl": "images/history/hist_8_104.svg",
+        "explanation": "Pyykkipäivä oli ennen raskasta koko päivän työtä. Kotien pesukoneet yleistyivät Suomessa kuitenkin vasta 1960-luvulla."
+      },
+      {
+        "id": "hist_8_105",
+        "question": "Mikä liukas muovi keksittiin vahingossa vuonna 1938, ja sitä käytetään esimerkiksi paistinpannujen pinnoitteena?",
+        "options": [
+          "Teflon",
+          "Bakeliitti",
+          "Nailon",
+          "Kumi"
+        ],
+        "correct": "Teflon",
+        "imageUrl": "images/history/hist_8_105.svg",
+        "explanation": "Kemisti Roy Plunkett yritti valmistaa uutta jäähdytysainetta, mutta astiaan jäi liukasta valkoista jauhetta. Ruoka ei tartu teflonpintaan."
+      },
+      {
+        "id": "hist_8_106",
+        "question": "Minkä toimistotyötä mullistavan menetelmän amerikkalainen Chester Carlson keksi vuonna 1938?",
+        "options": [
+          "Valokopioinnin",
+          "Sähköpostin",
+          "Faksin",
+          "Kirjoituskoneen"
+        ],
+        "correct": "Valokopioinnin",
+        "imageUrl": "images/history/hist_8_106.svg",
+        "explanation": "Ennen kopiokoneita asiakirjat piti kirjoittaa uudelleen tai käyttää hiilipaperia. Carlsonin keksinnöstä syntyi Xerox-kopiokone."
+      },
+      {
+        "id": "hist_8_107",
+        "question": "Minkä tanskalaisen yrityksen nimi tarkoittaa \"leiki hyvin\", ja se alkoi valmistaa muovisia rakennuspalikoita vuonna 1949?",
+        "options": [
+          "LEGO",
+          "Playmobil",
+          "Fisher-Price",
+          "Brio"
+        ],
+        "correct": "LEGO",
+        "imageUrl": "images/history/hist_8_107.svg",
+        "explanation": "Nimi tulee tanskan sanoista \"leg godt\". Nykyiset palikat sopivat yhä yhteen vuodesta 1958 alkaen valmistettujen palikoiden kanssa."
+      },
+      {
+        "id": "hist_8_108",
+        "question": "Mikä suomalainen maitosuklaa tuli myyntiin vuonna 1922, ja sen kääre on yhä samanvärinen?",
+        "options": [
+          "Fazerin Sininen",
+          "Marabou",
+          "Toblerone",
+          "Mars"
+        ],
+        "correct": "Fazerin Sininen",
+        "imageUrl": "images/history/hist_8_108.svg",
+        "explanation": "Karl Fazerin yritys on yksi Suomen tunnetuimmista elintarvikealan yrityksistä. Sinisen käärepaperin väri on tavaramerkkinä suojattu."
+      },
+      {
+        "id": "hist_8_109",
+        "question": "Mitä itävaltalainen Karl Landsteiner löysi vuonna 1901, minkä ansiosta verensiirroista tuli turvallisia?",
+        "options": [
+          "Veriryhmät",
+          "Bakteerit",
+          "Vitamiinit",
+          "DNA"
+        ],
+        "correct": "Veriryhmät",
+        "imageUrl": "images/history/hist_8_109.svg",
+        "explanation": "Väärän veriryhmän veri voi aiheuttaa vakavan reaktion. Nykyään veri testataan aina ennen siirtoa, ja Suomessa verta luovutetaan Veripalvelussa."
+      },
+      {
+        "id": "hist_8_110",
+        "question": "Minkä tutkimusmenetelmän hollantilainen Willem Einthoven kehitti 1900-luvun alussa sydämen sähköisen toiminnan tutkimiseen?",
+        "options": [
+          "Sydänsähkökäyrän eli EKG:n",
+          "Stetoskooppikuuntelun",
+          "Röntgenkuvauksen",
+          "Magneettikuvauksen"
+        ],
+        "correct": "Sydänsähkökäyrän eli EKG:n",
+        "imageUrl": "images/history/hist_8_110.svg",
+        "explanation": "Sydän toimii pienten sähköimpulssien avulla. EKG piirtää niistä käyrän, josta lääkäri näkee sydämen rytmin."
+      },
+      {
+        "id": "hist_8_111",
+        "question": "Minkä rohkean ajatuksen saksalainen Alfred Wegener esitti vuonna 1912?",
+        "options": [
+          "Mantereet liikkuvat hitaasti paikasta toiseen",
+          "Maa kiertää Aurinkoa",
+          "Maapallo on pyöreä",
+          "Kuu aiheuttaa vuorovedet"
+        ],
+        "correct": "Mantereet liikkuvat hitaasti paikasta toiseen",
+        "imageUrl": "images/history/hist_8_111.svg",
+        "explanation": "Wegener huomasi, että Afrikan ja Etelä-Amerikan rannikot sopivat yhteen kuin palapelin palat. Teoria hyväksyttiin vasta vuosikymmeniä myöhemmin."
+      },
+      {
+        "id": "hist_8_112",
+        "question": "Mikä taivaankappale löydettiin vuonna 1930, ja sitä pidettiin vuoteen 2006 asti aurinkokunnan yhdeksäntenä planeettana?",
+        "options": [
+          "Pluto",
+          "Neptunus",
+          "Kuu",
+          "Halleyn komeetta"
+        ],
+        "correct": "Pluto",
+        "imageUrl": "images/history/hist_8_112.svg",
+        "explanation": "Pluton löysi nuori amerikkalainen Clyde Tombaugh. Nykyään se luokitellaan kääpiöplaneetaksi."
+      },
+      {
+        "id": "hist_8_113",
+        "question": "Mikä San Franciscon kuuluisa punainen riippusilta valmistui vuonna 1937?",
+        "options": [
+          "Golden Gate",
+          "Tower Bridge",
+          "Brooklyn Bridge",
+          "Öresundin silta"
+        ],
+        "correct": "Golden Gate",
+        "imageUrl": "images/history/hist_8_113.svg",
+        "explanation": "Valmistuessaan Golden Gate oli maailman pisin riippusilta. Sen kannatinvaijerit on punottu kymmenistä tuhansista teräslangoista."
+      },
+      {
+        "id": "hist_8_114",
+        "question": "Mikä New Yorkin pilvenpiirtäjä valmistui vuonna 1931 ja oli lähes 40 vuotta maailman korkein rakennus?",
+        "options": [
+          "Empire State Building",
+          "Eiffel-torni",
+          "Burj Khalifa",
+          "Big Ben"
+        ],
+        "correct": "Empire State Building",
+        "imageUrl": "images/history/hist_8_114.svg",
+        "explanation": "Rakennus valmistui hämmästyttävän nopeasti, alle puolessatoista vuodessa. Siinä on 102 kerrosta."
+      },
+      {
+        "id": "hist_8_115",
+        "question": "Mikä kaupan väline keksittiin Yhdysvalloissa vuonna 1937, jotta asiakkaat voisivat ostaa kerralla enemmän kuin jaksoivat kantaa?",
+        "options": [
+          "Ostoskärry",
+          "Kassakone",
+          "Viivakoodi",
+          "Muovikassi"
+        ],
+        "correct": "Ostoskärry",
+        "imageUrl": "images/history/hist_8_115.svg",
+        "explanation": "Kauppias Sylvan Goldman kiinnitti tuoliin pyörät ja kaksi koria. Aluksi asiakkaat vierastivat kärryjä, mutta pian ne löytyivät joka kaupasta."
+      },
+      {
+        "id": "hist_8_116",
+        "question": "Mitä Nokian kumitehdas valmisti 1900-luvun alkupuolella, kauan ennen matkapuhelimia?",
+        "options": [
+          "Kumisaappaita ja renkaita",
+          "Lentokoneita",
+          "Televisioita",
+          "Tietokoneita"
+        ],
+        "correct": "Kumisaappaita ja renkaita",
+        "imageUrl": "images/history/hist_8_116.svg",
+        "explanation": "Nokia sai alkunsa jo 1800-luvulla puuhiomosta. Myöhemmin siihen yhdistettiin kumitehdas ja kaapelitehdas, ja vasta paljon myöhemmin siitä tuli puhelinyhtiö."
+      },
+      {
+        "id": "hist_8_117",
+        "question": "Mikä laite otettiin käyttöön Oklahoma Cityssä vuonna 1935, kun autoja oli kaduilla liikaa?",
+        "options": [
+          "Pysäköintimittari",
+          "Liikenneympyrä",
+          "Nopeuskamera",
+          "Tietulli"
+        ],
+        "correct": "Pysäköintimittari",
+        "imageUrl": "images/history/hist_8_117.svg",
+        "explanation": "Pysäköintimittariin laitettiin kolikko, ja se näytti, kuinka kauan autoa sai pitää paikallaan. Nykyään pysäköinnin voi maksaa puhelimella."
+      },
+      {
+        "id": "hist_8_118",
+        "question": "Mikä 1930-luvulla kehitetty laite pystyy näyttämään jopa viruksia, koska se käyttää valon sijaan elektroneja?",
+        "options": [
+          "Elektronimikroskooppi",
+          "Kaukoputki",
+          "Suurennuslasi",
+          "Röntgenlaite"
+        ],
+        "correct": "Elektronimikroskooppi",
+        "imageUrl": "images/history/hist_8_118.svg",
+        "explanation": "Tavallisella valomikroskoopilla virukset ovat liian pieniä nähtäviksi. Elektronimikroskooppi suurentaa kohteen jopa miljoonakertaiseksi."
+      },
+      {
+        "id": "hist_8_119",
+        "question": "Mitkä tiiviillä kansilla varustetut muoviset ruokarasiat tulivat myyntiin Yhdysvalloissa vuonna 1946?",
+        "options": [
+          "Tupperware-rasiat",
+          "Säilykepurkit",
+          "Lasiset hillopurkit",
+          "Pahviset maitotölkit"
+        ],
+        "correct": "Tupperware-rasiat",
+        "imageUrl": "images/history/hist_8_119.svg",
+        "explanation": "Rasioita myytiin kotikutsuilla, joilla myyjä esitteli tuotteita ystävien kotona. Tiiviit kannet pitivät ruoan tuoreena jääkaapissa."
       }
     ],
     "9": [
@@ -1630,20 +2410,20 @@
         ],
         "correct": "Neil Armstrong",
         "imageUrl": "images/history/hist_9_10.svg",
-        "explanation": "Apollo 11 -lennon Armstrong sanoi astuessaan Kuuhun: \"Pieni askel ihmiselle, suuri harppaus ihmiskunnalle.\""
+        "explanation": "Apollo 11 -lennon komentaja Neil Armstrong sanoi astuessaan Kuun pinnalle: \"Pieni askel ihmiselle, mutta suuri harppaus ihmiskunnalle.\""
       },
       {
         "id": "hist_9_29",
         "question": "Mikä suomalainen yritys oli 2000-luvun alussa maailman suurin matkapuhelinvalmistaja?",
         "options": [
           "Nokia",
-          "Kone",
+          "KONE",
           "Fazer",
           "Marimekko"
         ],
         "correct": "Nokia",
         "imageUrl": "images/history/hist_9_29.svg",
-        "explanation": "Nokia kasvoi kumisaappaita ja kaapeleita tehneestä yhtiöstä matkapuhelinjätiksi. Se nosti Suomen ulos lamasta ja teki maasta tunnetun teknologiamaan."
+        "explanation": "Nokia kasvoi kumisaappaita ja kaapeleita tehneestä yhtiöstä matkapuhelinjätiksi. Se auttoi Suomea nousemaan 1990-luvun lamasta ja teki maasta tunnetun teknologiamaan."
       },
       {
         "id": "hist_9_40",
@@ -1656,7 +2436,7 @@
         ],
         "correct": "Tim Berners-Lee",
         "imageUrl": "images/history/hist_9_40.svg",
-        "explanation": "Berners-Lee työskenteli tutkimuskeskus CERNissä. Hän halusi, ettei keksintöä patentoida, jotta kaikki voisivat käyttää sitä vapaasti."
+        "explanation": "Berners-Lee työskenteli tutkimuskeskus CERNissä. Hän halusi, ettei keksintöä patentoitaisi, jotta kaikki voisivat käyttää sitä vapaasti."
       },
       {
         "id": "hist_9_53",
@@ -1714,23 +2494,23 @@
         "id": "hist_9_64",
         "question": "Mikä aurinkoenergiaa suoraan sähköksi muuttava laite kehitettiin käyttökelpoiseksi vuonna 1954?",
         "options": [
-          "Aurinkopaneeli",
+          "Aurinkokenno",
           "Tuulivoimala",
           "Ydinreaktori",
           "Höyryturbiini"
         ],
-        "correct": "Aurinkopaneeli",
+        "correct": "Aurinkokenno",
         "imageUrl": "images/history/hist_9_64.svg",
-        "explanation": "Ensimmäiset aurinkopaneelit olivat kalliita ja niitä käytettiin satelliiteissa. Nykyään niitä näkee talojen katoilla myös Suomessa."
+        "explanation": "Ensimmäiset aurinkokennot olivat kalliita ja niitä käytettiin satelliiteissa. Nykyään niitä näkee talojen katoilla myös Suomessa."
       },
       {
         "id": "hist_9_65",
-        "question": "Mikä vuonna 1958 keksitty pieni elektroniikan osa sisältää kokonaisen virtapiirin yhdellä piilevyllä?",
+        "question": "Mikä vuonna 1958 keksitty pieni elektroniikan osa sisältää kokonaisen virtapiirin yhdellä pienellä puolijohdepalalla?",
         "options": [
           "Mikrosiru",
           "Hehkulamppu",
           "Radioputki",
-          "Kuulakärki"
+          "Transistori"
         ],
         "correct": "Mikrosiru",
         "imageUrl": "images/history/hist_9_65.svg",
@@ -1764,7 +2544,7 @@
       },
       {
         "id": "hist_9_68",
-        "question": "Minkä suomalainen yhtiö Fiskars toi myyntiin vuonna 1967, ja niistä tuli maailmankuulu muotoiluklassikko?",
+        "question": "Mitkä tuotteet suomalainen Fiskars toi myyntiin vuonna 1967, ja niistä tuli maailmankuulu muotoiluklassikko?",
         "options": [
           "Oranssikahvaiset sakset",
           "Kumisaappaat",
@@ -1773,7 +2553,7 @@
         ],
         "correct": "Oranssikahvaiset sakset",
         "imageUrl": "images/history/hist_9_68.svg",
-        "explanation": "Saksien kahvat olivat ensimmäisiä muovisia kahvoja. Oranssi väri oli sattumaa, mutta siitä tuli Fiskarsin tavaramerkki."
+        "explanation": "Ne olivat maailman ensimmäiset muovikahvaiset sakset. Oranssi väri oli sattumaa, mutta siitä tuli Fiskarsin tavaramerkki."
       },
       {
         "id": "hist_9_69",
@@ -1786,7 +2566,7 @@
         ],
         "correct": "ARPANET",
         "imageUrl": "images/history/hist_9_69.svg",
-        "explanation": "ARPANET yhdisti aluksi neljä yliopistojen tietokonetta Yhdysvalloissa. Siitä kasvoi vähitellen maailmanlaajuinen internet."
+        "explanation": "ARPANET yhdisti aluksi neljä tietokonetta yliopistoissa ja tutkimuslaitoksissa Yhdysvalloissa. Siitä kasvoi vähitellen maailmanlaajuinen internet."
       },
       {
         "id": "hist_9_70",
@@ -1803,7 +2583,7 @@
       },
       {
         "id": "hist_9_71",
-        "question": "Mitä tuotteessa luettiin ensimmäisen kerran kaupan kassalla vuonna 1974?",
+        "question": "Mikä tuotteeseen painettu merkintä luettiin ensimmäisen kerran koneellisesti kaupan kassalla vuonna 1974?",
         "options": [
           "Viivakoodi",
           "Lähimaksusiru",
@@ -1860,7 +2640,7 @@
           "Apple ja IBM",
           "Nokia ja Kone",
           "Ford ja Benz",
-          "Disney ja Fazer"
+          "Sony ja Nintendo"
         ],
         "correct": "Apple ja IBM",
         "imageUrl": "images/history/hist_9_75.svg",
@@ -1976,7 +2756,7 @@
         "options": [
           "Litiumioniakku",
           "Lyijyakku",
-          "Höyrykattila",
+          "Nikkelikadmiumakku",
           "Voltan paristo"
         ],
         "correct": "Litiumioniakku",
@@ -2002,7 +2782,7 @@
         "options": [
           "Dolly-lammas",
           "Laika-koira",
-          "Hiiri Mikki",
+          "Kissa Félicette",
           "Simpanssi Ham"
         ],
         "correct": "Dolly-lammas",
@@ -2102,7 +2882,7 @@
       },
       {
         "id": "hist_9_94",
-        "question": "Mihin satelliittipaikannusjärjestelmää GPS käytetään?",
+        "question": "Mihin 1970–1990-luvuilla rakennettua GPS-satelliittipaikannusjärjestelmää käytetään?",
         "options": [
           "Sijainnin selvittämiseen kartalla",
           "Sään muuttamiseen",
@@ -2112,6 +2892,266 @@
         "correct": "Sijainnin selvittämiseen kartalla",
         "imageUrl": "images/history/hist_9_94.svg",
         "explanation": "Puhelin laskee sijaintinsa useiden satelliittien signaaleista. Tarkka paikannus edellyttää Einsteinin suhteellisuusteorian huomioimista."
+      },
+      {
+        "id": "hist_9_95",
+        "question": "Minkä suomalaisen yrityksen kuuluisa Unikko-kuosi suunniteltiin vuonna 1964?",
+        "options": [
+          "Marimekon",
+          "Iittalan",
+          "Fiskarsin",
+          "Artekin"
+        ],
+        "correct": "Marimekon",
+        "imageUrl": "images/history/hist_9_95.svg",
+        "explanation": "Maija Isolan suunnittelemat isot kukat tunnetaan ympäri maailmaa. Suomalainen muotoilu tunnetaan laajalti maailmalla."
+      },
+      {
+        "id": "hist_9_96",
+        "question": "Mikä lumella kulkeva ajoneuvo yleistyi 1960-luvulla ja muutti liikkumista Lapin erämaissa?",
+        "options": [
+          "Moottorikelkka",
+          "Mönkijä",
+          "Lumilauta",
+          "Ilmatyynyalus"
+        ],
+        "correct": "Moottorikelkka",
+        "imageUrl": "images/history/hist_9_96.svg",
+        "explanation": "Ennen moottorikelkkoja porot ja hiihtäminen olivat pohjoisen talviliikkumisen tärkeimmät keinot. Kelkka helpotti esimerkiksi poronhoitoa."
+      },
+      {
+        "id": "hist_9_97",
+        "question": "Mikä uudelleen käytettävä avaruusalus teki ensimmäisen lentonsa vuonna 1981?",
+        "options": [
+          "Avaruussukkula",
+          "Sputnik",
+          "Apollo 11",
+          "Kansainvälinen avaruusasema"
+        ],
+        "correct": "Avaruussukkula",
+        "imageUrl": "images/history/hist_9_97.svg",
+        "explanation": "Sukkula laukaistiin raketin tavoin, mutta se laskeutui kiitoradalle kuin lentokone. Sukkuloilla vietiin avaruuteen muun muassa Hubble-teleskooppi."
+      },
+      {
+        "id": "hist_9_98",
+        "question": "Minkä tietokoneen ohjauslaitteen amerikkalainen Douglas Engelbart esitteli vuonna 1968?",
+        "options": [
+          "Hiiren",
+          "Kosketusnäytön",
+          "Peliohjaimen",
+          "Mikrofonin"
+        ],
+        "correct": "Hiiren",
+        "imageUrl": "images/history/hist_9_98.svg",
+        "explanation": "Ensimmäinen hiiri oli puulaatikko, jonka alla oli kaksi metallirullaa. Nimen se sai johdostaan, joka muistutti häntää."
+      },
+      {
+        "id": "hist_9_99",
+        "question": "Mikä laite yleistyi 1970-luvulla, kun mikrosirut tekivät siitä niin pienen, että se mahtui taskuun?",
+        "options": [
+          "Taskulaskin",
+          "Älypuhelin",
+          "Kannettava tietokone",
+          "Tabletti"
+        ],
+        "correct": "Taskulaskin",
+        "imageUrl": "images/history/hist_9_99.svg",
+        "explanation": "Ennen taskulaskimia laskettiin päässä, paperilla tai laskutikulla. Ensimmäiset taskulaskimet maksoivat paljon."
+      },
+      {
+        "id": "hist_9_100",
+        "question": "Minkä taskuun mahtuvan kasettisoittimen japanilainen Sony toi myyntiin vuonna 1979?",
+        "options": [
+          "Walkmanin",
+          "iPodin",
+          "Gramofonin",
+          "CD-soittimen"
+        ],
+        "correct": "Walkmanin",
+        "imageUrl": "images/history/hist_9_100.svg",
+        "explanation": "Walkmanin ansiosta omaa musiikkia pystyi kuuntelemaan kasetilta kuulokkeilla vaikka kävellessä. Se oli nykyisten musiikkipalveluiden kaukainen edeltäjä."
+      },
+      {
+        "id": "hist_9_101",
+        "question": "Mikä laite asennettiin ensimmäisen kerran potilaalle Ruotsissa vuonna 1958 sydämen rytmin tasaamiseksi?",
+        "options": [
+          "Sydämentahdistin",
+          "Tekosydän",
+          "Kuulolaite",
+          "Insuliinipumppu"
+        ],
+        "correct": "Sydämentahdistin",
+        "imageUrl": "images/history/hist_9_101.svg",
+        "explanation": "Tahdistin antaa sydämelle pieniä sähköimpulsseja, jos se lyö liian hitaasti. Nykyiset tahdistimet ovat pienempiä kuin tulitikkurasia."
+      },
+      {
+        "id": "hist_9_102",
+        "question": "Millä 1970-luvulla kehitetyllä menetelmällä kehon sisäosia voidaan kuvata ilman röntgensäteitä voimakkaan magneetin avulla?",
+        "options": [
+          "Magneettikuvauksella",
+          "Ultraäänellä",
+          "Valokuvauksella",
+          "Lämpökameralla"
+        ],
+        "correct": "Magneettikuvauksella",
+        "imageUrl": "images/history/hist_9_102.svg",
+        "explanation": "Magneettikuvauksella nähdään tarkasti esimerkiksi aivot ja nivelet. Kuvauksen aikana laite pitää kovaa kolinaa."
+      },
+      {
+        "id": "hist_9_103",
+        "question": "Mikä viestimuoto lähetettiin ensimmäisen kerran vuonna 1992, ja suomalaista Matti Makkosta kutsutaan sen isäksi?",
+        "options": [
+          "Tekstiviesti",
+          "Sähköposti",
+          "Faksi",
+          "Pikaviesti"
+        ],
+        "correct": "Tekstiviesti",
+        "imageUrl": "images/history/hist_9_103.svg",
+        "explanation": "Ensimmäinen tekstiviesti toivotti hyvää joulua. Viestin pituus rajattiin 160 merkkiin, ja suomalaisista tuli innokkaita tekstaajia."
+      },
+      {
+        "id": "hist_9_104",
+        "question": "Mikä internetin hakukone perustettiin Kaliforniassa vuonna 1998?",
+        "options": [
+          "Google",
+          "Wikipedia",
+          "Facebook",
+          "Spotify"
+        ],
+        "correct": "Google",
+        "imageUrl": "images/history/hist_9_104.svg",
+        "explanation": "Larry Page ja Sergey Brin kehittivät sen opiskellessaan. Hakukone järjesti sivut sen mukaan, kuinka moni muu sivu linkitti niihin."
+      },
+      {
+        "id": "hist_9_105",
+        "question": "Mitä amerikkalainen insinööri Martin Cooper teki ensimmäisenä maailmassa vuonna 1973 New Yorkin kadulla?",
+        "options": [
+          "Soitti puhelun kädessä pidettävällä matkapuhelimella",
+          "Lähetti ensimmäisen sähköpostin",
+          "Otti ensimmäisen digitaalisen valokuvan",
+          "Pelasi ensimmäisen videopelin"
+        ],
+        "correct": "Soitti puhelun kädessä pidettävällä matkapuhelimella",
+        "imageUrl": "images/history/hist_9_105.svg",
+        "explanation": "Ensimmäinen kännykkä painoi yli kilon, ja sen akulla jaksoi puhua noin puoli tuntia. Akun lataaminen kesti kymmenen tuntia."
+      },
+      {
+        "id": "hist_9_106",
+        "question": "Mikä suomalainen peliyhtiö julkaisi vuonna 2012 maailmanlaajuisesti suositun Clash of Clans -pelin?",
+        "options": [
+          "Supercell",
+          "Rovio",
+          "Nokia",
+          "Remedy"
+        ],
+        "correct": "Supercell",
+        "imageUrl": "images/history/hist_9_106.svg",
+        "explanation": "Supercell perustettiin Helsingissä vuonna 2010. Suomalaiset peliyhtiöt ovat tehneet pelejä, joita pelataan ympäri maailmaa."
+      },
+      {
+        "id": "hist_9_107",
+        "question": "Minkälaiset autot yleistyivät 2010-luvulla, kun akut paranivat ja niillä pystyi ajamaan satoja kilometrejä yhdellä latauksella?",
+        "options": [
+          "Sähköautot",
+          "Höyryautot",
+          "Aurinkoautot",
+          "Hevosvaunut"
+        ],
+        "correct": "Sähköautot",
+        "imageUrl": "images/history/hist_9_107.svg",
+        "explanation": "Sähköautoja kokeiltiin jo 1800-luvulla, mutta akut olivat silloin liian heikkoja. Sähköauto ei tuota pakokaasuja ajaessaan."
+      },
+      {
+        "id": "hist_9_108",
+        "question": "Mikä 1980-luvulla keksitty laite valmistaa esineitä kerros kerrallaan tietokoneella tehdyn mallin mukaan?",
+        "options": [
+          "3D-tulostin",
+          "Laserkirjoitin",
+          "Kopiokone",
+          "Ompelukone"
+        ],
+        "correct": "3D-tulostin",
+        "imageUrl": "images/history/hist_9_108.svg",
+        "explanation": "3D-tulostimella voidaan tehdä muovista leluja, varaosia ja jopa lääketieteen apuvälineitä. Monissa kouluissakin on nykyään 3D-tulostin."
+      },
+      {
+        "id": "hist_9_109",
+        "question": "Kuka unkarilainen arkkitehti keksi vuonna 1974 kuuluisan kuusivärisen kääntöpalapelikuution?",
+        "options": [
+          "Ernő Rubik",
+          "László Bíró",
+          "Linus Torvalds",
+          "Alan Turing"
+        ],
+        "correct": "Ernő Rubik",
+        "imageUrl": "images/history/hist_9_109.svg",
+        "explanation": "Kuution sivuja voi kääntää yli 43 triljoonaan eri asentoon. Nopeimmat ratkaisijat saavat sen järjestykseen alle viidessä sekunnissa."
+      },
+      {
+        "id": "hist_9_110",
+        "question": "Minkä geenien muokkaamiseen käytettävän menetelmän eli \"geenisaksien\" kehittäjät saivat Nobelin palkinnon vuonna 2020?",
+        "options": [
+          "CRISPR",
+          "ARPANET",
+          "GPS",
+          "GSM"
+        ],
+        "correct": "CRISPR",
+        "imageUrl": "images/history/hist_9_110.svg",
+        "explanation": "Emmanuelle Charpentier ja Jennifer Doudna kehittivät tavan muuttaa DNA:ta tarkasti. Menetelmää tutkitaan esimerkiksi perinnöllisten sairauksien hoidossa."
+      },
+      {
+        "id": "hist_9_111",
+        "question": "Mikä uudenlainen rokotetyyppi otettiin laajaan käyttöön ensimmäisen kerran vuonna 2020?",
+        "options": [
+          "mRNA-rokote",
+          "Isorokkorokote",
+          "Poliorokote",
+          "Influenssarokote kananmunissa"
+        ],
+        "correct": "mRNA-rokote",
+        "imageUrl": "images/history/hist_9_111.svg",
+        "explanation": "mRNA-rokote antaa elimistölle ohjeen, jonka avulla se oppii tunnistamaan viruksen. Rokotteita voitiin kehittää ennätysnopeasti."
+      },
+      {
+        "id": "hist_9_112",
+        "question": "Mikä tekoälyyn perustuva keskusteleva ohjelma julkaistiin vuonna 2022 ja nosti tekoälyn kaikkien puheenaiheeksi?",
+        "options": [
+          "ChatGPT",
+          "Deep Blue",
+          "Linux",
+          "Tetris"
+        ],
+        "correct": "ChatGPT",
+        "imageUrl": "images/history/hist_9_112.svg",
+        "explanation": "Kielimallit oppivat valtavasta määrästä tekstiä. Ne voivat auttaa kirjoittamisessa ja opiskelussa, mutta ne voivat myös erehtyä, joten tiedot kannattaa tarkistaa."
+      },
+      {
+        "id": "hist_9_113",
+        "question": "Mikä Hubblen seuraajaksi rakennettu avaruusteleskooppi laukaistiin joulukuussa 2021?",
+        "options": [
+          "James Webb",
+          "Sputnik",
+          "Kepler",
+          "Voyager"
+        ],
+        "correct": "James Webb",
+        "imageUrl": "images/history/hist_9_113.svg",
+        "explanation": "James Webb näkee infrapunavaloa ja kuvaa galakseja, jotka syntyivät pian maailmankaikkeuden alun jälkeen. Sen peili on kullattu."
+      },
+      {
+        "id": "hist_9_114",
+        "question": "Mikä suomalainen yritys toi vuonna 1996 markkinoille hissin, joka ei tarvitse erillistä konehuonetta rakennuksen katolla?",
+        "options": [
+          "KONE",
+          "Nokia",
+          "Fiskars",
+          "Valmet"
+        ],
+        "correct": "KONE",
+        "imageUrl": "images/history/hist_9_114.svg",
+        "explanation": "KONE on yksi maailman suurimmista hissi- ja liukuporrasyhtiöistä. KONEen hissit ja liukuportaat kuljettavat päivittäin yli kaksi miljardia ihmistä."
       }
     ]
   },
@@ -2120,7 +3160,12 @@
       {
         "id": "geo_6_01",
         "question": "Mikä on maapallon suurin valtameri?",
-        "options": ["Tyyni valtameri", "Atlantin valtameri", "Intian valtameri", "Pohjoinen jäämeri"],
+        "options": [
+          "Tyyni valtameri",
+          "Atlantin valtameri",
+          "Intian valtameri",
+          "Pohjoinen jäämeri"
+        ],
         "correct": "Tyyni valtameri",
         "explanation": "Tyyni valtameri on maailman suurin valtameri, kattaa kolmanneksen maapallon pinta-alasta."
       }
@@ -2129,7 +3174,12 @@
       {
         "id": "geo_7_01",
         "question": "Mikä väri kartalla kuvaa tavallisesti vettä?",
-        "options": ["Sininen", "Vihreä", "Punainen", "Keltainen"],
+        "options": [
+          "Sininen",
+          "Vihreä",
+          "Punainen",
+          "Keltainen"
+        ],
         "correct": "Sininen",
         "explanation": "Kartalla vesi, kuten meret ja järvet, merkitään usein sinisellä värillä."
       }
@@ -2138,7 +3188,12 @@
       {
         "id": "geo_8_01",
         "question": "Mitä kartan mittakaava kertoo?",
-        "options": ["Etäisyyden todellisen ja kartalla olevan suhteen", "Kartan värin", "Ilmaston tyypin", "Paikan korkeuden"],
+        "options": [
+          "Etäisyyden todellisen ja kartalla olevan suhteen",
+          "Kartan värin",
+          "Ilmaston tyypin",
+          "Paikan korkeuden"
+        ],
         "correct": "Etäisyyden todellisen ja kartalla olevan suhteen",
         "explanation": "Mittakaava kertoo kuinka monta metriä tai kilometriä vastaa yhtä senttimetriä kartalla."
       }
@@ -2147,7 +3202,12 @@
       {
         "id": "geo_9_01",
         "question": "Mikä tekijä vaikuttaa voimakkaasti alueen ilmastoon?",
-        "options": ["Leveyspiiri", "Kielen käyttö", "Valuutta", "Rautatien olemassaolo"],
+        "options": [
+          "Leveyspiiri",
+          "Kielen käyttö",
+          "Valuutta",
+          "Rautatien olemassaolo"
+        ],
         "correct": "Leveyspiiri",
         "explanation": "Leveyspiiri vaikuttaa auringon säteilyn määrään ja siten alueen lämpötilaan ja ilmastoon."
       }
@@ -2158,7 +3218,12 @@
       {
         "id": "math_6_01",
         "question": "Paljonko 7 + 5 on?",
-        "options": ["12", "10", "13", "11"],
+        "options": [
+          "12",
+          "10",
+          "13",
+          "11"
+        ],
         "correct": "12",
         "explanation": "7 plus 5 on 12."
       }
@@ -2167,7 +3232,12 @@
       {
         "id": "math_7_01",
         "question": "Mikä on murtoluvun 1/2 suuruus desimaalina?",
-        "options": ["0,5", "0,2", "2", "1,5"],
+        "options": [
+          "0,5",
+          "0,2",
+          "2",
+          "1,5"
+        ],
         "correct": "0,5",
         "explanation": "Yksi puolikas on desimaalina 0,5."
       }
@@ -2176,7 +3246,12 @@
       {
         "id": "math_8_01",
         "question": "Ratkaise x yhtälöstä x + 4 = 11.",
-        "options": ["7", "15", "5", "11"],
+        "options": [
+          "7",
+          "15",
+          "5",
+          "11"
+        ],
         "correct": "7",
         "explanation": "Kun x + 4 = 11, x = 11 - 4 = 7."
       }
@@ -2185,7 +3260,12 @@
       {
         "id": "math_9_01",
         "question": "Mikä on hypotenuusan pituus suorakulmaisessa kolmiossa, jos kateetit ovat 3 ja 4?",
-        "options": ["5", "6", "4", "7"],
+        "options": [
+          "5",
+          "6",
+          "4",
+          "7"
+        ],
         "correct": "5",
         "explanation": "Pythagoraan lauseen mukaan hypotenuusa on √(3² + 4²) = 5."
       }
@@ -2196,7 +3276,12 @@
       {
         "id": "fin_6_01",
         "question": "Mikä sana esittää kysymyksen suomen kielessä?",
-        "options": ["Mikä", "On", "Siis", "Ja"],
+        "options": [
+          "Mikä",
+          "On",
+          "Siis",
+          "Ja"
+        ],
         "correct": "Mikä",
         "explanation": "Kysymyslauseessa käytetään usein sanaa 'mikä' esittämään kysytyn asian luonteen."
       }
@@ -2205,7 +3290,12 @@
       {
         "id": "fin_7_01",
         "question": "Mikä on oikein kirjoitettu yhdyssana?",
-        "options": ["aurinkokello", "aurinko kello", "aurinko-kello", "aurinko kello"],
+        "options": [
+          "aurinkokello",
+          "aurinko kello",
+          "aurinko-kello",
+          "aurinko kello"
+        ],
         "correct": "aurinkokello",
         "explanation": "Suomen kielessä yhdyssanat kirjoitetaan yleensä yhteen ilman välilyöntiä."
       }
@@ -2214,7 +3304,12 @@
       {
         "id": "fin_8_01",
         "question": "Mikä tekstilaji on uutinen?",
-        "options": ["Uutinen", "Runo", "Essee", "Kirje"],
+        "options": [
+          "Uutinen",
+          "Runo",
+          "Essee",
+          "Kirje"
+        ],
         "correct": "Uutinen",
         "explanation": "Uutinen on informatiivinen teksti, joka kertoo ajankohtaisista tapahtumista."
       }
@@ -2223,7 +3318,12 @@
       {
         "id": "fin_9_01",
         "question": "Mikä on synonyymi sanalle 'nopea'?",
-        "options": ["Vikkelä", "Hidas", "Kokoinen", "Paksu"],
+        "options": [
+          "Vikkelä",
+          "Hidas",
+          "Kokoinen",
+          "Paksu"
+        ],
         "correct": "Vikkelä",
         "explanation": "'Vikkelä' tarkoittaa samaa kuin 'nopea' eli nopeasti liikkuva tai toimiva."
       }
@@ -2234,7 +3334,12 @@
       {
         "id": "bio_6_01",
         "question": "Mistä kasvit saavat energiansa?",
-        "options": ["Auringosta", "Maan sisältä", "Tuulesta", "Kivistä"],
+        "options": [
+          "Auringosta",
+          "Maan sisältä",
+          "Tuulesta",
+          "Kivistä"
+        ],
         "correct": "Auringosta",
         "explanation": "Kasvit tekevät fotosynteesin avulla energiaa auringon valosta."
       }
@@ -2243,7 +3348,12 @@
       {
         "id": "bio_7_01",
         "question": "Mikä ainesosa sisältää solun perintöaineksen?",
-        "options": ["DNA", "Glukoosi", "Vesi", "Rauta"],
+        "options": [
+          "DNA",
+          "Glukoosi",
+          "Vesi",
+          "Rauta"
+        ],
         "correct": "DNA",
         "explanation": "DNA sisältää solun perintöaineksen eli tiedon, joka ohjaa soluja."
       }
@@ -2252,7 +3362,12 @@
       {
         "id": "bio_8_01",
         "question": "Mikä prosessi tuottaa kasveille sokeria?",
-        "options": ["Fotosynteesi", "Hengitys", "Ruokailu", "Reproduktio"],
+        "options": [
+          "Fotosynteesi",
+          "Hengitys",
+          "Ruokailu",
+          "Reproduktio"
+        ],
         "correct": "Fotosynteesi",
         "explanation": "Fotosynteesissä kasvit muuntavat auringon valon energiaksi ja tekevät sokeria hiilidioksidista ja vedestä."
       }
@@ -2261,7 +3376,12 @@
       {
         "id": "bio_9_01",
         "question": "Mitä evoluutio tarkoittaa?",
-        "options": ["Lajien muuttumista ajan kuluessa", "Sääolosuhteiden vaihtelua", "Eläinten lemmikkejä", "Elimistön aineenvaihduntaa"],
+        "options": [
+          "Lajien muuttumista ajan kuluessa",
+          "Sääolosuhteiden vaihtelua",
+          "Eläinten lemmikkejä",
+          "Elimistön aineenvaihduntaa"
+        ],
         "correct": "Lajien muuttumista ajan kuluessa",
         "explanation": "Evoluutio tarkoittaa, että lajien ominaisuudet muuttuvat ja kehittyvät sukupolvien aikana."
       }
@@ -2272,7 +3392,12 @@
       {
         "id": "chem_6_01",
         "question": "Mikä on veden kolme olomuotoa?",
-        "options": ["Kiinteä, neste ja kaasu", "Pelkästään neste", "Savu, liekki ja tuuli", "Puinen, metallinen ja muovinen"],
+        "options": [
+          "Kiinteä, neste ja kaasu",
+          "Pelkästään neste",
+          "Savu, liekki ja tuuli",
+          "Puinen, metallinen ja muovinen"
+        ],
         "correct": "Kiinteä, neste ja kaasu",
         "explanation": "Vesi esiintyy kiinteänä (jää), nestemäisenä ja kaasuna (vesihöyry)."
       }
@@ -2281,7 +3406,12 @@
       {
         "id": "chem_7_01",
         "question": "Mikä on atomin pienin osanen, jolla on positiivinen varaus?",
-        "options": ["Protoni", "Elektroni", "Neutroni", "Molekyyli"],
+        "options": [
+          "Protoni",
+          "Elektroni",
+          "Neutroni",
+          "Molekyyli"
+        ],
         "correct": "Protoni",
         "explanation": "Protoni on atomin ytimessä oleva positiivisesti varautunut hiukkanen."
       }
@@ -2290,7 +3420,12 @@
       {
         "id": "chem_8_01",
         "question": "Mikä aine on emäksinen, jos sen pH-arvo on yli 7?",
-        "options": ["Ammoniakki", "Sitruunamehu", "Vesi", "Suola"],
+        "options": [
+          "Ammoniakki",
+          "Sitruunamehu",
+          "Vesi",
+          "Suola"
+        ],
         "correct": "Ammoniakki",
         "explanation": "Emäksinen aine antaa vedessä hydroksidi-ioneja ja sen pH on yli 7."
       }
@@ -2299,7 +3434,12 @@
       {
         "id": "chem_9_01",
         "question": "Mikä on kemiallisen reaktion tunnusmerkki?",
-        "options": ["Uusien aineiden muodostuminen", "Veden kiehuminen", "Kiven murtuminen", "Valon heijastuminen"],
+        "options": [
+          "Uusien aineiden muodostuminen",
+          "Veden kiehuminen",
+          "Kiven murtuminen",
+          "Valon heijastuminen"
+        ],
         "correct": "Uusien aineiden muodostuminen",
         "explanation": "Kemiallisessa reaktiossa aineet muuttuvat uusiksi aineiksi."
       }
@@ -2310,7 +3450,12 @@
       {
         "id": "phys_6_01",
         "question": "Mikä voima saa esineet putoamaan maahan?",
-        "options": ["Painovoima", "Vetovoima", "Lentovoima", "Kitka"],
+        "options": [
+          "Painovoima",
+          "Vetovoima",
+          "Lentovoima",
+          "Kitka"
+        ],
         "correct": "Painovoima",
         "explanation": "Painovoima vetää esineet kohti maapallon keskustaa."
       }
@@ -2319,7 +3464,12 @@
       {
         "id": "phys_7_01",
         "question": "Miten nopeus lasketaan?",
-        "options": ["Matka jaettuna ajalla", "Paino kertaa aika", "Aika plus matka", "Voima jaettuna painolla"],
+        "options": [
+          "Matka jaettuna ajalla",
+          "Paino kertaa aika",
+          "Aika plus matka",
+          "Voima jaettuna painolla"
+        ],
         "correct": "Matka jaettuna ajalla",
         "explanation": "Nopeus kertoo, kuinka paljon matkaa kuljetaan tietyssä ajassa."
       }
@@ -2328,7 +3478,12 @@
       {
         "id": "phys_8_01",
         "question": "Mikä kulkee nopeammin, ääni vai valo?",
-        "options": ["Valo", "Ääni", "Ne kulkevat yhtä nopeasti", "Molemmat pysähtyvät"],
+        "options": [
+          "Valo",
+          "Ääni",
+          "Ne kulkevat yhtä nopeasti",
+          "Molemmat pysähtyvät"
+        ],
         "correct": "Valo",
         "explanation": "Valo kulkee paljon nopeammin kuin ääni."
       }
@@ -2337,7 +3492,12 @@
       {
         "id": "phys_9_01",
         "question": "Mikä on sähkövirran yksikkö?",
-        "options": ["Ampeeri", "Voltti", "Watti", "Jouli"],
+        "options": [
+          "Ampeeri",
+          "Voltti",
+          "Watti",
+          "Jouli"
+        ],
         "correct": "Ampeeri",
         "explanation": "Ampeeri on sähkövirran voimakkuuden yksikkö."
       }

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img">
+  <defs>
+    <radialGradient id="bg-hist_9_109" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#f3e3bf"/>
+      <stop offset="1" stop-color="#c9a46a"/>
+    </radialGradient>
+    <radialGradient id="vig-hist_9_109" cx="50%" cy="50%" r="70%">
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3b2410" stop-opacity="0.45"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8edf0"/><stop offset="0.5" stop-color="#9aa6ad"/><stop offset="1" stop-color="#5b666d"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6c77a"/><stop offset="0.5" stop-color="#c98a3c"/><stop offset="1" stop-color="#7a4a1c"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a5a2b"/><stop offset="0.5" stop-color="#b07a3e"/><stop offset="1" stop-color="#6b4220"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9b3a6"/><stop offset="0.6" stop-color="#7d776b"/><stop offset="1" stop-color="#4d483f"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fae4a"/><stop offset="1" stop-color="#4e6b26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-hist_9_109)"/>
+  <g stroke="#2b1a0c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+    <rect x="0" y="290" width="640" height="70" fill="#6b4a2a"/>
+    <path d="M50 250 L90 70 L280 90 L250 270 Z" fill="#f4f0e2"/>
+    <path d="M90 70 L50 250 M250 270 L280 90" stroke-width="5"/>
+    <path d="M60 212 L262 232" stroke="url(#wood)" stroke-width="10"/><rect x="40" y="200" width="22" height="26" fill="url(#wood)"/>
+    <g fill="none" stroke="#3a6fb0" stroke-width="3">
+      <path d="M140 116 l30 -12 l30 12 l-30 12 Z M140 116 v36 l30 12 v-36 M200 116 v36 l-30 12"/>
+      <path d="M150 122 l30 -12 M160 128 l30 -12 M158 112 l30 12 M148 108 l30 12"/>
+      <path d="M100 190 h60 M100 176 h40"/>
+    </g>
+    <path d="M90 250 l-10 40 M240 270 l10 20" stroke-width="6"/>
+    <g transform="translate(300 270) rotate(20)"><rect x="0" y="0" width="70" height="8" fill="#f2c14e" stroke-width="3"/><path d="M70 2 l10 2 l-10 2" fill="#2b1a0c" stroke-width="2"/></g>
+    <g><polygon points="430.0,180.0 386.7,155.0 430.0,130.0 473.3,155.0" fill="#f4f4ee" stroke-width="5"/><polygon points="473.3,155.0 430.0,130.0 473.3,105.0 516.6,130.0" fill="#d8443a" stroke-width="5"/><polygon points="516.6,130.0 473.3,105.0 516.6,80.0 559.9,105.0" fill="#f4f4ee" stroke-width="5"/><polygon points="386.7,155.0 343.4,130.0 386.7,105.0 430.0,130.0" fill="#3a7ab0" stroke-width="5"/><polygon points="430.0,130.0 386.7,105.0 430.0,80.0 473.3,105.0" fill="#f4f4ee" stroke-width="5"/><polygon points="473.3,105.0 430.0,80.0 473.3,55.0 516.6,80.0" fill="#f2c14e" stroke-width="5"/><polygon points="343.4,130.0 300.1,105.0 343.4,80.0 386.7,105.0" fill="#4e8a4a" stroke-width="5"/><polygon points="386.7,105.0 343.4,80.0 386.7,55.0 430.0,80.0" fill="#f4f4ee" stroke-width="5"/><polygon points="430.0,80.0 386.7,55.0 430.0,30.0 473.3,55.0" fill="#f28a2a" stroke-width="5"/><polygon points="430.0,180.0 386.7,155.0 386.7,205.0 430.0,230.0" fill="#d8443a" stroke-width="5"/><polygon points="430.0,230.0 386.7,205.0 386.7,255.0 430.0,280.0" fill="#d8443a" stroke-width="5"/><polygon points="430.0,280.0 386.7,255.0 386.7,305.0 430.0,330.0" fill="#4e8a4a" stroke-width="5"/><polygon points="386.7,155.0 343.4,130.0 343.4,180.0 386.7,205.0" fill="#f2c14e" stroke-width="5"/><polygon points="386.7,205.0 343.4,180.0 343.4,230.0 386.7,255.0" fill="#d8443a" stroke-width="5"/><polygon points="386.7,255.0 343.4,230.0 343.4,280.0 386.7,305.0" fill="#d8443a" stroke-width="5"/><polygon points="343.4,130.0 300.1,105.0 300.1,155.0 343.4,180.0" fill="#d8443a" stroke-width="5"/><polygon points="343.4,180.0 300.1,155.0 300.1,205.0 343.4,230.0" fill="#3a7ab0" stroke-width="5"/><polygon points="343.4,230.0 300.1,205.0 300.1,255.0 343.4,280.0" fill="#d8443a" stroke-width="5"/><polygon points="430.0,180.0 473.3,155.0 473.3,205.0 430.0,230.0" fill="#3a7ab0" stroke-width="5"/><polygon points="430.0,230.0 473.3,205.0 473.3,255.0 430.0,280.0" fill="#f28a2a" stroke-width="5"/><polygon points="430.0,280.0 473.3,255.0 473.3,305.0 430.0,330.0" fill="#3a7ab0" stroke-width="5"/><polygon points="473.3,155.0 516.6,130.0 516.6,180.0 473.3,205.0" fill="#3a7ab0" stroke-width="5"/><polygon points="473.3,205.0 516.6,180.0 516.6,230.0 473.3,255.0" fill="#3a7ab0" stroke-width="5"/><polygon points="473.3,255.0 516.6,230.0 516.6,280.0 473.3,305.0" fill="#f4f4ee" stroke-width="5"/><polygon points="516.6,130.0 559.9,105.0 559.9,155.0 516.6,180.0" fill="#f2c14e" stroke-width="5"/><polygon points="516.6,180.0 559.9,155.0 559.9,205.0 516.6,230.0" fill="#3a7ab0" stroke-width="5"/><polygon points="516.6,230.0 559.9,205.0 559.9,255.0 516.6,280.0" fill="#3a7ab0" stroke-width="5"/></g>
+    <path d="M322 92 Q340 52 400 44" fill="none" stroke-width="5"/><path d="M392 32 L410 44 L390 54" fill="none" stroke-width="5"/>
+    <g stroke-width="3"><rect x="520" y="262" width="28" height="28" fill="#c69a5f"/><rect x="552" y="262" width="28" height="28" fill="#b07a3e"/><rect x="536" y="234" width="28" height="28" fill="#d8b070"/></g>
+  </g>
+  <rect width="640" height="360" fill="url(#vig-hist_9_109)"/>
+  <rect x="8" y="8" width="624" height="344" rx="18" fill="none" stroke="#5a3a1a" stroke-width="6"/>
+  <rect x="18" y="18" width="604" height="324" rx="12" fill="none" stroke="#c9a15a" stroke-width="2" stroke-dasharray="2 8"/>
+</svg>
