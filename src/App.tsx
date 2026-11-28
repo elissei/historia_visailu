@@ -353,6 +353,31 @@ function App() {
     setIsReview(false);
   };
 
+  // Näppäimistö: 1–4 valitsee vastauksen, Enter siirtyy eteenpäin
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement;
+      if (target.tagName === 'INPUT' || e.altKey || e.ctrlKey || e.metaKey) return;
+      if (step === 'quiz' && question) {
+        const n = Number(e.key);
+        if (!showAnswer && n >= 1 && n <= question.options.length) {
+          e.preventDefault();
+          submitAnswer(question.options[n - 1]);
+        } else if (showAnswer && e.key === 'Enter' && target.tagName !== 'BUTTON') {
+          e.preventDefault();
+          nextQuestion();
+        }
+      }
+      if (step === 'timeline' && e.key === 'Enter' && target.tagName !== 'BUTTON') {
+        e.preventDefault();
+        if (checked) nextPuzzle();
+        else checkTimeline();
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  });
+
   const imageSrc = (url: string) => `${import.meta.env.BASE_URL}${url}`;
   const timelineCorrect = order.filter((e, i) => e.id === sortedOrder[i]?.id).length;
 
@@ -473,7 +498,7 @@ function App() {
           )}
 
           <div className="answer-grid">
-            {question.options.map((option) => {
+            {question.options.map((option, optionIndex) => {
               const isCorrect = showAnswer && option === correctAnswer;
               const isWrong = showAnswer && option === selected && option !== correctAnswer;
               return (
@@ -483,6 +508,7 @@ function App() {
                   onClick={() => submitAnswer(option)}
                   disabled={showAnswer}
                 >
+                  <span className="answer-key" aria-hidden="true">{optionIndex + 1}</span>
                   {option}
                 </button>
               );
@@ -491,7 +517,11 @@ function App() {
 
           <div className="quiz-footer">
             {showAnswer && (
-              <div className={`feedback ${selected === correctAnswer ? 'feedback-correct' : 'feedback-wrong'}`}>
+              <div
+                className={`feedback ${selected === correctAnswer ? 'feedback-correct' : 'feedback-wrong'}`}
+                role="status"
+                aria-live="polite"
+              >
                 <p className="feedback-verdict">
                   {selected === correctAnswer
                     ? `Oikein! +${lastPoints} pistettä.`
@@ -505,6 +535,7 @@ function App() {
             <button className="primary" onClick={nextQuestion} disabled={!showAnswer}>
               {currentIndex + 1 < gameQuestions.length ? 'Seuraava' : 'Näytä tulokset'}
             </button>
+            <p className="key-hint">Vinkki: vastaa näppäimillä 1–4 ja jatka Enterillä.</p>
           </div>
         </main>
       )}
@@ -560,7 +591,11 @@ function App() {
 
           <div className="quiz-footer">
             {checked && (
-              <div className={`feedback ${timelineCorrect === order.length ? 'feedback-correct' : 'feedback-wrong'}`}>
+              <div
+                className={`feedback ${timelineCorrect === order.length ? 'feedback-correct' : 'feedback-wrong'}`}
+                role="status"
+                aria-live="polite"
+              >
                 <p className="feedback-verdict">
                   {timelineCorrect === order.length
                     ? 'Täydellinen aikajana!'

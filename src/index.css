@@ -564,3 +564,34 @@ tbody tr:nth-child(odd) {
     grid-template-columns: 80px 1fr;
   }
 }
+
+.answer-key {
+  display: inline-grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-right: 0.6rem;
+  border-radius: 8px;
+  background: #eef2ff;
+  color: #4338ca;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.key-hint {
+  font-size: 0.85rem;
+  color: #6b7280;
+  text-align: center;
+}
+
+@media (hover: none) {
+  .answer-key,
+  .key-hint {
+    display: none;
+  }
+}
+
+button:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
