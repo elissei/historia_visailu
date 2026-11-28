@@ -499,3 +499,68 @@ tbody tr:nth-child(odd) {
   font-size: 0.9rem;
   color: #1f2937;
 }
+
+.recap {
+  margin-top: 1.25rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 0.85rem 1rem;
+  background: #fdfcf8;
+}
+
+.recap summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #3730a3;
+}
+
+.recap-list {
+  list-style: none;
+  margin: 0.85rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.recap-card {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 0.85rem;
+  align-items: start;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.recap-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.recap-card p + p {
+  margin-top: 0.25rem;
+}
+
+.recap-title {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.recap-question {
+  color: #6b7280;
+}
+
+.recap-ok {
+  color: #16a34a;
+}
+
+.recap-miss {
+  color: #dc2626;
+}
+
+@media (max-width: 520px) {
+  .recap-card {
+    grid-template-columns: 80px 1fr;
+  }
+}

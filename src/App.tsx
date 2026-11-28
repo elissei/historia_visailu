@@ -147,6 +147,8 @@ function makeTimelinePuzzles(grade: Grade): TimelineEvent[][] {
   return puzzles;
 }
 
+const explanationById = new Map(questionsForGrade('all').map((q) => [q.id, q.explanation]));
+
 function loadResults(): Result[] {
   try {
     const stored = localStorage.getItem(LOCAL_STORAGE_KEY);
@@ -178,6 +180,8 @@ function App() {
   const [timerOn, setTimerOn] = useState(false);
   const [timeLeft, setTimeLeft] = useState(QUESTION_TIME);
   const [lastPoints, setLastPoints] = useState(0);
+  // Kierroksen vastaukset yhteenvetoa varten
+  const [answered, setAnswered] = useState<{ question: Question; ok: boolean }[]>([]);
 
   // Aikajana
   const [puzzles, setPuzzles] = useState<TimelineEvent[][]>([]);
@@ -204,6 +208,7 @@ function App() {
       setShowAnswer(true);
       setLastPoints(0);
       setWrongQuestions((prev) => [...prev, question]);
+      setAnswered((prev) => [...prev, { question, ok: false }]);
       return;
     }
     const timer = setTimeout(() => setTimeLeft((t) => t - 1), 1000);
@@ -269,6 +274,7 @@ function App() {
 
   const startQuiz = (list: Question[], review: boolean) => {
     setGameQuestions(list);
+    setAnswered([]);
     setIsReview(review);
     setWrongQuestions([]);
     setMaxScore(list.length * (timerOn ? 10 + speedBonus(QUESTION_TIME) : 10));
@@ -286,6 +292,7 @@ function App() {
     if (showAnswer) return;
     setSelected(answer);
     setShowAnswer(true);
+    setAnswered((prev) => [...prev, { question, ok: answer === correctAnswer }]);
     if (answer === correctAnswer) {
       const points = 10 + (timerOn ? speedBonus(timeLeft) : 0);
       setLastPoints(points);
@@ -594,6 +601,39 @@ function App() {
             <p className="hint">Kaikki oikein{isReview ? ' kertauksessa' : ''}, hienoa!</p>
           )}
           <button className="primary secondary" onClick={restart}>Pelaa uudelleen</button>
+
+          <details className="recap">
+            <summary>Tiesitkö? Kierroksen keksinnöt ({mode === 'quiz' ? answered.length : puzzles.flat().length})</summary>
+            <ul className="recap-list">
+              {mode === 'quiz'
+                ? answered.map(({ question: q, ok }) => (
+                    <li key={q.id} className="recap-card">
+                      {q.imageUrl && <img src={imageSrc(q.imageUrl)} alt="" />}
+                      <div>
+                        <p className="recap-title">
+                          <span className={ok ? 'recap-ok' : 'recap-miss'} aria-label={ok ? 'Oikein' : 'Väärin'}>
+                            {ok ? '✓' : '✗'}
+                          </span>{' '}
+                          {q.correct}
+                        </p>
+                        <p className="recap-question">{q.question}</p>
+                        {q.explanation && <p>{q.explanation}</p>}
+                      </div>
+                    </li>
+                  ))
+                : [...puzzles.flat()]
+                    .sort((a, b) => a.year - b.year)
+                    .map((e) => (
+                      <li key={e.id} className="recap-card">
+                        {e.imageUrl && <img src={imageSrc(e.imageUrl)} alt="" />}
+                        <div>
+                          <p className="recap-title">{e.when}: {e.label}</p>
+                          <p>{explanationById.get(e.id)}</p>
+                        </div>
+                      </li>
+                    ))}
+            </ul>
+          </details>
           <section className="leaderboard">
             <h3>Parhaat tulokset</h3>
             <table>
