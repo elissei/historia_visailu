@@ -12,7 +12,7 @@
         ],
         "correct": "Kivi (sekä luu ja puu)",
         "imageUrl": "images/history/hist_6_01.svg",
-        "imageAlt": "Kivikautisia piikivikirveitä",
+        "imageAlt": "Puuvartinen kirves, terävä harmaa työkalu ja vaalea kiekko ruohikolla.",
         "explanation": "Kivikaudella metallien työstöä ei vielä osattu, joten kovat kivilajit (kuten piikivi ja kvartsi) olivat parhaat materiaalit teräville työkaluille."
       },
       {
@@ -26,7 +26,7 @@
         ],
         "correct": "Metsästämällä, kalastamalla ja kasveja keräämällä",
         "imageUrl": "images/history/hist_6_02.svg",
-        "imageAlt": "Kivikautinen luolamaalaus metsästettävästä eläimestä",
+        "imageAlt": "Jousi ja nuoli, sininen kala sekä punaisia ja sinisiä marjoja ruohikolla.",
         "explanation": "Ennen maanviljelyä ihmiset olivat nomadisia keräilijä-metsästäjiä, jotka muuttivat saaliseläinten ja satokausien perässä."
       },
       {
@@ -40,7 +40,7 @@
         ],
         "correct": "Ihmiset alkoivat asettua paikoilleen ja perustaa kyliä",
         "imageUrl": "images/history/hist_6_03.svg",
-        "imageAlt": "Varhaista maanviljelyä ja kyläelämää",
+        "imageAlt": "Kaksi olkikattoista majaa ja tähkäpäinen viljapelto vihreällä mäellä auringon paistaessa.",
         "explanation": "Maanviljelyn myötä ruokaa voitiin tuottaa yhdessä paikassa, mikä mahdollisti kiinteiden kylien ja myöhemmin kaupunkien synnyn."
       },
       {
@@ -54,7 +54,7 @@
         ],
         "correct": "Kuparista ja tinasta",
         "imageUrl": "images/history/hist_6_04.svg",
-        "imageAlt": "Pronssikauden kirveitä ja työkaluja",
+        "imageAlt": "Punaruskea ja harmaa metallinpala yhdistyvät liekkien yllä kullanruskeaksi harkoksi.",
         "explanation": "Pronssi on metalliseos. Kun pehmeään kupariin sekoitetaan hieman tinaa, saadaan huomattavasti kovempaa ja kestävämpää pronssia."
       },
       {
@@ -68,7 +68,7 @@
         ],
         "correct": "Rautamalmia löytyi lähes kaikkialta, joten rauta oli halvempaa ja yleisempää",
         "imageUrl": "images/history/hist_6_05.svg",
-        "imageAlt": "Rautakautisia työkaluja ja aseita",
+        "imageAlt": "Hehkuvan kuuma metallitanko alasimella, vasara sen yllä ja ilmassa kipinöitä.",
         "explanation": "Pronssiin tarvittavaa tinaa oli vähän, mutta rautamalmia löytyi laajalti, Suomestakin järvimalmina. Siksi rautatyökaluja voitiin tehdä paljon useammalle."
       },
       {
@@ -82,7 +82,7 @@
         ],
         "correct": "Johannes Gutenberg",
         "imageUrl": "images/history/hist_6_19.svg",
-        "imageAlt": "Gutenbergin painokone",
+        "imageAlt": "Puinen puristinlaite, jossa on vipu ja metallilaatta, sekä vieressä tekstirivejä täynnä oleva paperiarkki.",
         "explanation": "Painokoneen ansiosta kirjoja pystyttiin valmistamaan nopeasti ja halvalla, mikä lisäsi lukutaitoa ja tiedon leviämistä."
       },
       {
@@ -96,6 +96,7 @@
         ],
         "correct": "Kampakeraaminen kulttuuri",
         "imageUrl": "images/history/hist_6_42.svg",
+        "imageAlt": "Suuri saviastia, jonka kylkeä koristavat siksak- ja pistekuviot, ja sen vieressä pieni nuotio.",
         "explanation": "Kampakeraamisen kulttuurin ihmiset elivät Suomessa noin 4000 eaa. Heidän saviastioitaan löytyy yhä muinaisten asuinpaikkojen kaivauksista."
       },
       {
@@ -109,6 +110,7 @@
         ],
         "correct": "Hieroglyfit",
         "imageUrl": "images/history/hist_6_43.svg",
+        "imageAlt": "Kaksi kolmiomaista kivirakennelmaa aavikolla joen rannalla, kaislikkoa ja kirkas aurinko.",
         "explanation": "Hieroglyfejä kirjoitettiin temppelien seiniin ja papyrukselle. Ne opittiin lukemaan uudelleen vasta 1820-luvulla Rosettan kiven avulla."
       },
       {
@@ -122,6 +124,7 @@
         ],
         "correct": "Nuolenpääkirjoitus",
         "imageUrl": "images/history/hist_6_44.svg",
+        "imageAlt": "Kahden joen välissä palmujen keskellä tyhjä ruskea savitaulu ja terävä puikko.",
         "explanation": "Sumerilaiset kehittivät nuolenpääkirjoituksen noin 3200 eaa. Aluksi sillä kirjattiin muistiin esimerkiksi viljavarastoja ja kauppaa."
       },
       {
@@ -135,7 +138,7 @@
         ],
         "correct": "Pyörä",
         "imageUrl": "images/history/hist_6_antiquity_01.svg",
-        "imageAlt": "Muinainen sotavaunu ja pyörä",
+        "imageAlt": "Porrastettu tiilitemppeli ja kolmiomaisin merkein koristeltu savitaulu aurinkoisessa maisemassa.",
         "explanation": "Pyörän keksintö oli mullistava askel ihmiskunnan historiassa, sillä se tehosti kaupankäyntiä ja liikkumista huomattavasti."
       },
       {
@@ -149,7 +152,7 @@
         ],
         "correct": "Pyramidit",
         "imageUrl": "images/history/hist_6_antiquity_02.svg",
-        "imageAlt": "Gizan pyramidit Egyptissä",
+        "imageAlt": "Faaraon kasvot raidallisessa päähineessä palmujen ja joen keskellä auringon paistaessa.",
         "explanation": "Egyptiläiset pyramidit ovat säilyneet tuhansia vuosia osoituksena muinaisen kansan hämmästyttävästä arkkitehtuurista ja rakennustaidosta."
       },
       {
@@ -163,7 +166,7 @@
         ],
         "correct": "Puhtaan veden kuljettamiseen kaupunkeihin kaukaisista lähteistä",
         "imageUrl": "images/history/hist_6_antiquity_05.svg",
-        "imageAlt": "Pont du Gard -akvedukti Ranskassa",
+        "imageAlt": "Pitkä kivinen kaarisilta, jonka yläreunaa pitkin kulkee sininen uoma vihreän maiseman yllä.",
         "explanation": "Akveduktit toivat vettä suihkulähteisiin, kylpylöihin ja kotitalouksiin, mikä paransi merkittävästi kaupunkilaisten hygieniaa."
       },
       {
@@ -177,7 +180,7 @@
         ],
         "correct": "Tulivuoren tuhka, kalkki ja kivet",
         "imageUrl": "images/history/hist_6_antiquity_07.svg",
-        "imageAlt": "Colosseum Roomassa",
+        "imageAlt": "Pylväikköinen kupolirakennus ja sen vieressä harmaa laari täynnä rakennusainetta.",
         "explanation": "Roomalainen betoni oli niin lujaa, että se kovettui jopa meriveden alla vulkaanisen tuhkan ansiosta."
       },
       {
@@ -191,7 +194,7 @@
         ],
         "correct": "Aleksandria",
         "imageUrl": "images/history/hist_6_antiquity_08.svg",
-        "imageAlt": "Moderni Aleksandrian kirjasto Egyptissä",
+        "imageAlt": "Kahden pylvään välissä kolme pitkää hyllyä täynnä rullalle käärittyjä kirjakääröjä.",
         "explanation": "Egyptissä sijainnut Aleksandria keräsi yhteen aikansa oppineita ja kirjallisuutta kaikkialta silloisesta maailmasta."
       },
       {
@@ -205,7 +208,7 @@
         ],
         "correct": "Pitkälaivoilla",
         "imageUrl": "images/history/hist_6_middle_03.svg",
-        "imageAlt": "Osebergin viikinkilaiva Oslossa",
+        "imageAlt": "Puulaiva, jossa on punavalkoraitainen purje ja kyljessä pyöreitä kilpiä, vuorten välisellä vedellä.",
         "explanation": "Viikinkien pitkälaivat olivat ketteriä, sillä ne pystyivät liikkumaan sekä avomerellä että matalissa jokivesissä."
       },
       {
@@ -219,7 +222,7 @@
         ],
         "correct": "Mekaaninen kello",
         "imageUrl": "images/history/hist_6_middle_05.svg",
-        "imageAlt": "Prahan astronominen kello",
+        "imageAlt": "Torni, jonka seinässä on viisarillinen taulu, ja sen vieressä kolme toisiinsa tarttuvaa hammasratasta.",
         "explanation": "Mekaaninen kello muutti radikaalisti ihmisten elämänrytmiä, kun aikaa voitiin mitata tarkasti riippumatta auringonpaisteesta."
       },
       {
@@ -233,7 +236,7 @@
         ],
         "correct": "Goottilainen tyyli",
         "imageUrl": "images/history/hist_6_middle_06.svg",
-        "imageAlt": "Notre-Damen katedraali Pariisissa",
+        "imageAlt": "Kirkon julkisivu, jossa on kapeat värilasi-ikkunat, pyöreä ruusuikkuna ja kaareva oviaukko.",
         "explanation": "Goottilaiset katedraalit kurkottivat korkeuksiin ja niiden suuret värilliset lasi-ikkunat loivat saliin taivaallisen valon."
       },
       {
@@ -247,7 +250,7 @@
         ],
         "correct": "Leonardo da Vinci",
         "imageUrl": "images/history/hist_6_ren_02.svg",
-        "imageAlt": "Mona Lisa",
+        "imageAlt": "Paperille piirretty luonnos lepakonsiipisestä laitteesta ja maalaustelineellä naisen muotokuva.",
         "explanation": "Leonardo da Vinci tutki luontoa, fysiikkaa ja ihmisen anatomiaa ennakkoluulottomasti yhdistäen taiteen ja tieteen."
       },
       {
@@ -261,7 +264,7 @@
         ],
         "correct": "Aurinkokeskeinen maailmankuva",
         "imageUrl": "images/history/hist_6_ren_03.svg",
-        "imageAlt": "Kopernikaaninen aurinkokeskeinen järjestelmä",
+        "imageAlt": "Tähtitaivaalla planeetat kiertävät katkoviivaratoja pitkin keskellä olevaa suurta keltaista palloa.",
         "explanation": "Nikolaus Kopernikus esitti ja Galileo Galilei tuki havainnoillaan ajatusta, että maapallo on vain yksi planeetta muiden joukossa."
       },
       {
@@ -275,7 +278,7 @@
         ],
         "correct": "Kompassi",
         "imageUrl": "images/history/hist_6_ren_04.svg",
-        "imageAlt": "Magneettinen kompassi",
+        "imageAlt": "Punaristipurjeinen puulaiva aaltoilevalla merellä synkän myrskytaivaan alla salaman välähtäessä.",
         "explanation": "Magneettisen neulan ansiosta merenkulkijat saattoivat luotettavasti navigoida myös silloin, kun taivas oli pilvessä."
       },
       {
@@ -289,7 +292,7 @@
         ],
         "correct": "Höyrykone",
         "imageUrl": "images/history/hist_6_ind_01.svg",
-        "imageAlt": "James Wattin höyrykone",
+        "imageAlt": "Punatiilinen tehdas, savuavat piiput ja putkella rakennukseen yhdistetty pyöreä metallisäiliö.",
         "explanation": "Höyrykone mahdollisti tehtaiden koneellisen massatuotannon ja korvasi ihmisten ja eläinten raskaan fyysisen työn."
       },
       {
@@ -303,7 +306,7 @@
         ],
         "correct": "Höyryveturi ja rautatie",
         "imageUrl": "images/history/hist_6_ind_02.svg",
-        "imageAlt": "Varhainen höyryveturi",
+        "imageAlt": "Savua tupruttava musta-punainen kulkuneuvo punaisilla pyörillä kiskoilla vihreällä niityllä.",
         "explanation": "Rautatiet toivat vauhtia kaupankäyntiin ja mahdollistivat sen, että tavarat ja ihmiset siirtyivät nopeasti paikasta toiseen."
       },
       {
@@ -317,7 +320,7 @@
         ],
         "correct": "Kaupunkeihin tehtaiden lähelle",
         "imageUrl": "images/history/hist_6_ind_03.svg",
-        "imageAlt": "Teollinen tehdas ja työläisiä",
+        "imageAlt": "Perhe kävelee polkua pitkin pieneltä mökiltä kohti savuavia punatiilisiä tehdasrakennuksia.",
         "explanation": "Kaupungistuminen kiihtyi, kun uudet tehtaat tarvitsivat valtavasti työntekijöitä tuotantolaitostensa ympärille."
       },
       {
@@ -331,7 +334,7 @@
         ],
         "correct": "Thomas Edison",
         "imageUrl": "images/history/hist_6_ind_04.svg",
-        "imageAlt": "Thomas Edison",
+        "imageAlt": "Hehkuva lasikupu roikkuu johdon varassa pimeässä huoneessa puulaatikon yläpuolella.",
         "explanation": "Sähkövalo pidensi ihmisten hereilläoloaikaa ja vapautti toiminnan luonnonvalon asettamista rajoista."
       },
       {
@@ -345,7 +348,7 @@
         ],
         "correct": "Lennätin",
         "imageUrl": "images/history/hist_6_ind_05.svg",
-        "imageAlt": "Lennätinlaitteisto",
+        "imageAlt": "Puupylväiden välillä kulkee pitkä johto, ja maassa on puulaatikko, jonka päällä on metallivipu.",
         "explanation": "Lennätin ja Morse-aakkoset nopeuttivat tiedonvälitystä valtavasti, kun uutiset saatiin maasta toiseen sekunneissa."
       },
       {
@@ -359,7 +362,7 @@
         ],
         "correct": "Dagerrotypia",
         "imageUrl": "images/history/hist_6_ind_06.svg",
-        "imageAlt": "Louis Daguerre ja varhainen kamera",
+        "imageAlt": "Kolmijalan päällä palkeellinen puinen kamera ja seinällä kehystetty mustavalkoinen muotokuva.",
         "explanation": "Valokuvaus mullisti tavan tallentaa historiaa, perheitä ja ympäröivää maailmaa pysyvästi kuvan muodossa."
       },
       {
@@ -373,7 +376,7 @@
         ],
         "correct": "Polkupyörä",
         "imageUrl": "images/history/hist_6_ind_07.svg",
-        "imageAlt": "Polkupyörän kehitys",
+        "imageAlt": "Kulkuneuvo, jossa on valtava etupyörä ja pieni takapyörä, metsätiellä kahden kuusen välissä.",
         "explanation": "Polkupyörästä tuli nopeasti suosittu, kätevä ja edullinen kulkuväline tavalliselle kansalle."
       },
       {
@@ -387,7 +390,7 @@
         ],
         "correct": "Kuumailmapallo",
         "imageUrl": "images/history/hist_6_ind_08.svg",
-        "imageAlt": "Montgolfierin kuumailmapallo 1783",
+        "imageAlt": "Sininen, kultaraidoin koristeltu kupu ja sen alla roikkuva kori leijuvat taivaalla pilvien seassa.",
         "explanation": "Kuumailmapallon lennot herättivät valtavaa ihmetystä ja antoivat sysäyksen ihmiskunnan pitkäaikaiselle lentohaaveelle."
       },
       {
@@ -401,6 +404,7 @@
         ],
         "correct": "Tulen",
         "imageUrl": "images/history/hist_6_51.svg",
+        "imageAlt": "Kaksi ihmistä istuu kallioluolan suulla hehkuvan valon äärellä tähtikirkkaana talviyönä.",
         "explanation": "Tulen avulla ihmiset pystyivät elämään kylmillä alueilla, pitämään pedot loitolla ja tekemään ruoasta helpommin sulavaa."
       },
       {
@@ -414,6 +418,7 @@
         ],
         "correct": "Sukset",
         "imageUrl": "images/history/hist_6_52.svg",
+        "imageAlt": "Lumisessa metsässä kulkee kaksi rinnakkaista uraa, hangessa on kärjellinen sauva ja taustalla sarvipäinen eläin.",
         "explanation": "Sukset helpottivat metsästystä ja liikkumista lumessa. Suomesta on löydetty kivikautisia suksen kappaleita soista, joissa puu on säilynyt."
       },
       {
@@ -427,6 +432,7 @@
         ],
         "correct": "Aura",
         "imageUrl": "images/history/hist_6_53.svg",
+        "imageAlt": "Kaksi ikeeseen valjastettua härkää vakoisella pellolla auringonpaisteessa.",
         "explanation": "Aluksi auraa veti ihminen, myöhemmin härät ja hevoset. Auran ansiosta peltoa voitiin viljellä paljon aiempaa laajemmin."
       },
       {
@@ -440,6 +446,7 @@
         ],
         "correct": "365 päivän",
         "imageUrl": "images/history/hist_6_54.svg",
+        "imageAlt": "Kaksi kolmiomaista kivirakennelmaa ja palmuja joen rannalla, taivaalla aurinko ja kirkas tähti.",
         "explanation": "Egyptiläisten piti tietää, milloin Niili tulvii ja pellot voi kylvää. Heidän kalenterinsa on nykyisen kalenterimme esikuva."
       },
       {
@@ -453,6 +460,7 @@
         ],
         "correct": "Foinikialaiset",
         "imageUrl": "images/history/hist_6_55.svg",
+        "imageAlt": "Purjelaiva merellä, rannalla saviruukkuja, purppurainen kangas ja kivitaulu täynnä merkkejä.",
         "explanation": "Aakkosia oli helpompi oppia kuin satoja kuvamerkkejä. Kreikkalaiset ja roomalaiset muokkasivat niistä omat aakkosensa, joista meidän kirjaimemme ovat peräisin."
       },
       {
@@ -466,6 +474,7 @@
         ],
         "correct": "Metallikolikot",
         "imageUrl": "images/history/hist_6_56.svg",
+        "imageAlt": "Punakattoisen katoksen alla vaaka, jonka kupeissa on kultaisia kappaleita, vieressä säkki ja lammas.",
         "explanation": "Ennen kolikoita käytiin vaihtokauppaa. Kolikoiden arvo oli helppo tunnistaa, mikä vauhditti kauppaa."
       },
       {
@@ -479,6 +488,7 @@
         ],
         "correct": "Arkhimedes",
         "imageUrl": "images/history/hist_6_57.svg",
+        "imageAlt": "Kahden pylvään välissä yli läikkyvä kylpyamme ja sen vieressä kultainen kruunu jalustalla.",
         "explanation": "Arkhimedes keksi nosteen periaatteen. Hän tutki myös vipuja ja suunnitteli vettä nostavan ruuvin."
       },
       {
@@ -492,6 +502,7 @@
         ],
         "correct": "Intiasta",
         "imageUrl": "images/history/hist_6_58.svg",
+        "imageAlt": "Puupöydällä kehys, jonka pystytangoissa on helmiä, sekä paperikäärö ja sulka.",
         "explanation": "Arabialaiset oppineet levittivät intialaiset numerot Eurooppaan. Roomalaisilla numeroilla, kuten XIV, laskeminen oli paljon työläämpää."
       },
       {
@@ -505,6 +516,7 @@
         ],
         "correct": "Kiinassa",
         "imageUrl": "images/history/hist_6_59.svg",
+        "imageAlt": "Narulla roikkuu vaaleita arkkeja kuivumassa, alla puinen sammio ja kehys, vieressä kuusi.",
         "explanation": "Paperia tehtiin kasvikuiduista. Taito levisi Eurooppaan vasta keskiajalla, ja ennen sitä kirjoitettiin esimerkiksi pergamentille eli eläimen nahalle."
       },
       {
@@ -518,6 +530,7 @@
         ],
         "correct": "Ruuti",
         "imageUrl": "images/history/hist_6_60.svg",
+        "imageAlt": "Värikkäitä ilotulitteita räjähtää tähtitaivaalla kahden pienen talon yllä.",
         "explanation": "Kiinalaiset alkemistit löysivät ruudin etsiessään ikuisen elämän lääkettä. Sitä käytettiin myös ilotulitteisiin. Ruudin ansiosta keksittiin myöhemmin tykit ja kiväärit."
       },
       {
@@ -531,6 +544,7 @@
         ],
         "correct": "Tuulimylly",
         "imageUrl": "images/history/hist_6_61.svg",
+        "imageAlt": "Kaksi pyöreää kiveä päällekkäin ja kaksi valkoista säkkiä tuulisella viljapellolla.",
         "explanation": "Tuulimyllyt ja vesimyllyt korvasivat raskaan käsin jauhamisen. Ne olivat keskiajan tärkeimpiä koneita."
       },
       {
@@ -544,6 +558,7 @@
         ],
         "correct": "Silmälasit",
         "imageUrl": "images/history/hist_6_62.svg",
+        "imageAlt": "Avoin kirja ja sulka puupöydällä palavan kynttilän ja kaari-ikkunan vieressä.",
         "explanation": "Silmälasien ansiosta esimerkiksi munkit ja käsityöläiset pystyivät jatkamaan tarkkaa työtään vanhanakin."
       },
       {
@@ -557,6 +572,7 @@
         ],
         "correct": "Ruuhella",
         "imageUrl": "images/history/hist_6_63.svg",
+        "imageAlt": "Rannalla mies keihäineen ja puunrunko, jonka sisällä palaa tuli; järvellä ihminen meloo kapeaa venettä.",
         "explanation": "Ruuhi tehtiin koverramalla paksu puunrunko ontoksi tulen ja kivityökalujen avulla. Ruuhia on löydetty Suomesta soista ja järvien pohjasta."
       },
       {
@@ -570,6 +586,7 @@
         ],
         "correct": "Dreija eli savenvalajan pyörä",
         "imageUrl": "images/history/hist_6_64.svg",
+        "imageAlt": "Ihminen muotoilee saviruukkua pyöreällä jalustalla porrastemppelin edessä, vieressä valmiita ruukkuja.",
         "explanation": "Pyörivällä dreijalla astioista tuli tasaisempia ja niitä syntyi nopeammin kuin käsin muovaamalla."
       },
       {
@@ -583,6 +600,7 @@
         ],
         "correct": "Kangaspuilla",
         "imageUrl": "images/history/hist_6_65.svg",
+        "imageAlt": "Ihminen kutoo raidallista kangasta puukehikossa, jonka langoissa roikkuu kivipainoja, taustalla maja.",
         "explanation": "Kangaspuissa pystylangat pidetään kireällä ja vaakalanka pujotetaan niiden lomitse. Rukilla taas kehrätään villasta lankaa."
       },
       {
@@ -596,6 +614,7 @@
         ],
         "correct": "Lasi",
         "imageUrl": "images/history/hist_6_66.svg",
+        "imageAlt": "Ihminen pitää putken päässä hehkuvaa möhkälettä uunissa, vieressä hiekkakasa ja värikkäitä maljakoita.",
         "explanation": "Aluksi lasista tehtiin helmiä ja pieniä pulloja. Roomalaiset oppivat puhaltamaan lasia, jolloin lasiastioista tuli yleisempiä."
       },
       {
@@ -609,6 +628,7 @@
         ],
         "correct": "Aurinkokellolla",
         "imageUrl": "images/history/hist_6_67.svg",
+        "imageAlt": "Korkea obeliski luo varjon hiekalle rivin kiviä yli, vieressä kaksi ihmistä ja palmu.",
         "explanation": "Aurinkokellossa keppi tai piikki luo varjon, joka liikkuu päivän mittaan. Pilvisellä säällä ja yöllä se ei tietenkään toiminut."
       },
       {
@@ -622,6 +642,7 @@
         ],
         "correct": "Pythagoraan",
         "imageUrl": "images/history/hist_6_68.svg",
+        "imageAlt": "Opettaja osoittaa sauvalla taulua, jossa on kolmio ja sen sivuille piirretyt neliöt, oppilas nostaa kättään.",
         "explanation": "Pythagoraan lauseen mukaan kateettien neliöiden summa on hypotenuusan neliö. Sitä käytetään yhä esimerkiksi rakentamisessa."
       },
       {
@@ -635,6 +656,7 @@
         ],
         "correct": "Faroksen majakka",
         "imageUrl": "images/history/hist_6_69.svg",
+        "imageAlt": "Saaren tornin huipulla palaa tuli, jonka valo leviää yöllä merelle kahden purjelaivan väliin.",
         "explanation": "Majakan huipulla paloi tuli, jonka valo näkyi kauas merelle. Monissa kielissä majakkaa tarkoittava sana tulee Faroksen nimestä, esimerkiksi ranskan phare."
       },
       {
@@ -648,6 +670,7 @@
         ],
         "correct": "Johtamalla kuumaa ilmaa lattian alle",
         "imageUrl": "images/history/hist_6_70.svg",
+        "imageAlt": "Ihminen kylpee höyryävässä altaassa, jonka alla on tiilipilareita ja sivussa tulisija.",
         "explanation": "Lattialämmitystä kutsuttiin hypokaustiksi. Uunin kuuma ilma kiersi pylväiden varassa olevan lattian alla ja seinien sisällä."
       },
       {
@@ -661,6 +684,7 @@
         ],
         "correct": "Silkin",
         "imageUrl": "images/history/hist_6_71.svg",
+        "imageAlt": "Puu, laatikollinen valkoisia koteloita, ihminen värjättyjen lankojen äärellä ja taustalla kamelikaravaani.",
         "explanation": "Kiinalaiset pitivät silkin valmistustaidon salaisuutena satoja vuosia. Silkkitie oli reittien verkosto, jota pitkin tavarat ja keksinnöt kulkivat Kiinasta Eurooppaan."
       },
       {
@@ -674,6 +698,7 @@
         ],
         "correct": "Posliini",
         "imageUrl": "images/history/hist_6_72.svg",
+        "imageAlt": "Sinivalkoisia maljakoita ja kulhoja puupöydällä, taustalla rinteeseen rakennettu savuava uuni.",
         "explanation": "Posliini poltetaan hyvin kuumassa uunissa. Eurooppalaiset yrittivät satoja vuosia selvittää sen valmistustavan."
       },
       {
@@ -687,6 +712,7 @@
         ],
         "correct": "Jalustimet",
         "imageUrl": "images/history/hist_6_73.svg",
+        "imageAlt": "Ratsastaja ampuu jousella laukkaavan hevosen selästä aroilla, taustalla pyöreä teltta.",
         "explanation": "Jalustimet ovat satulasta roikkuvat astinlaudat, joihin jalat asetetaan. Niiden ansiosta ratsastaja pystyi seisomaan ja pitämään tasapainonsa."
       },
       {
@@ -700,6 +726,7 @@
         ],
         "correct": "Koodeksi eli nidottu kirja",
         "imageUrl": "images/history/hist_6_74.svg",
+        "imageAlt": "Kaapuun pukeutunut oppinut pöydän ääressä, pöydällä aukinainen teos ja vieressä kääröjä täynnä oleva hylly.",
         "explanation": "Koodeksista oli helppo etsiä kohta selaamalla, kun kääröä piti kelata auki. Nykyiset kirjat ovat edelleen samaa muotoa."
       },
       {
@@ -713,6 +740,7 @@
         ],
         "correct": "Bolognassa",
         "imageUrl": "images/history/hist_6_75.svg",
+        "imageAlt": "Opettaja puhuu korokkeelta neljälle pöydän ääressä istuvalle oppilaalle kaari-ikkunaisessa salissa.",
         "explanation": "Keskiajan yliopistoissa opiskeltiin esimerkiksi lakia, lääketiedettä ja tähtitiedettä. Yliopistot levittivät tietoa ympäri Eurooppaa."
       },
       {
@@ -726,6 +754,7 @@
         ],
         "correct": "Algebra",
         "imageUrl": "images/history/hist_6_76.svg",
+        "imageAlt": "Oppinut lukee kaarikäytävän alla, vieressä kirjahylly ja pyöreä messinkinen tähtitieteellinen laite.",
         "explanation": "Algebrassa tuntemattomia lukuja merkitään kirjaimilla, kuten x. Al-Khwarizmin nimestä on peräisin myös sana algoritmi."
       },
       {
@@ -739,6 +768,7 @@
         ],
         "correct": "Saippuaa",
         "imageUrl": "images/history/hist_6_77.svg",
+        "imageAlt": "Ihminen hämmentää kuplivaa pataa nuotiolla, ja joessa toinen ihminen peseytyy vaahdon keskellä.",
         "explanation": "Saippua irrottaa rasvaa ja likaa. Aluksi sitä käytettiin villan ja kankaiden pesemiseen."
       },
       {
@@ -752,6 +782,7 @@
         ],
         "correct": "Linnun sulasta tehdyllä kynällä ja musteella",
         "imageUrl": "images/history/hist_6_78.svg",
+        "imageAlt": "Munkki työskentelee kaltevan pulpetin ääressä kirjahyllyn, kaari-ikkunan ja palavan kynttilän vieressä.",
         "explanation": "Sulkakynän kärki vuoltiin terävällä veitsellä. Kirjan kopioiminen käsin saattoi kestää kuukausia."
       },
       {
@@ -765,6 +796,7 @@
         ],
         "correct": "Tiimalasi",
         "imageUrl": "images/history/hist_6_79.svg",
+        "imageAlt": "Merimies pitelee laivan kannella tynnyrin päällä lasista ja puusta tehtyä esinettä purjeen alla.",
         "explanation": "Tiimalasi toimi myös laivoissa, joissa aurinkokello ei keinunnan vuoksi toiminut. Sitä käännettiin aina hiekan valuttua loppuun."
       },
       {
@@ -778,6 +810,7 @@
         ],
         "correct": "Perässä olevan peräsimen",
         "imageUrl": "images/history/hist_6_80.svg",
+        "imageAlt": "Punaristipurjeinen puulaiva merellä, ja takakannella seisova merimies ohjaa sitä vivulla.",
         "explanation": "Perään kiinnitetyllä peräsimellä isoakin laivaa oli helpompi ohjata kuin sivulla olevalla melalla. Se auttoi myöhemmin löytöretkillä."
       },
       {
@@ -791,6 +824,7 @@
         ],
         "correct": "Savusauna",
         "imageUrl": "images/history/hist_6_81.svg",
+        "imageAlt": "Hirsimökki, jonka katolta ja ovesta tupruaa savua, koivujen keskellä järven rannalla laiturin vieressä.",
         "explanation": "Savusaunassa ei ole savupiippua, joten seinät nokeentuvat mustiksi. Saunaperinne on Suomessa tuhansia vuosia vanha."
       },
       {
@@ -804,6 +838,7 @@
         ],
         "correct": "Abakuksella eli helmitaululla",
         "imageUrl": "images/history/hist_6_82.svg",
+        "imageAlt": "Kauppias katoksen alla tiskin takana punaisia helmiä sisältävän kehyksen kanssa, vieressä kolikoita ja säkkejä.",
         "explanation": "Abakusta käytettiin esimerkiksi Mesopotamiassa ja Kiinassa. Taitava käyttäjä laskee sillä yhä hyvin nopeasti."
       }
     ],
@@ -819,6 +854,7 @@
         ],
         "correct": "Isosta-Britanniasta",
         "imageUrl": "images/history/hist_6_ind_01.svg",
+        "imageAlt": "Punatiilinen tehdas, savuavat piiput ja putkella rakennukseen yhdistetty pyöreä metallisäiliö.",
         "explanation": "Isossa-Britanniassa oli runsaasti hiiltä ja rautaa, laajaa kauppaa ja pääomaa, joten tehtaat syntyivät sinne ensimmäisinä."
       },
       {
@@ -832,6 +868,7 @@
         ],
         "correct": "Tekstiiliteollisuus",
         "imageUrl": "images/history/hist_6_ind_01.svg",
+        "imageAlt": "Punatiilinen tehdas, savuavat piiput ja putkella rakennukseen yhdistetty pyöreä metallisäiliö.",
         "explanation": "Kehruu- ja kutomakoneet tekivät puuvillakankaan valmistamisesta moninkertaisesti nopeampaa kuin käsityönä."
       },
       {
@@ -845,6 +882,7 @@
         ],
         "correct": "James Watt",
         "imageUrl": "images/history/hist_6_ind_01.svg",
+        "imageAlt": "Punatiilinen tehdas, savuavat piiput ja putkella rakennukseen yhdistetty pyöreä metallisäiliö.",
         "explanation": "Wattin höyrykone kulutti vähemmän polttoainetta, ja sillä voitiin pyörittää tehtaiden koneita. Tehon yksikkö watti on nimetty hänen mukaansa."
       },
       {
@@ -858,6 +896,7 @@
         ],
         "correct": "Työpäivät olivat pitkiä ja myös lapset tekivät töitä",
         "imageUrl": "images/history/hist_6_ind_03.svg",
+        "imageAlt": "Perhe kävelee polkua pitkin pieneltä mökiltä kohti savuavia punatiilisiä tehdasrakennuksia.",
         "explanation": "Työpäivät saattoivat kestää 12–16 tuntia, ja pieniäkin lapsia työskenteli tehtaissa. Lait alkoivat vähitellen rajoittaa lapsityötä."
       },
       {
@@ -871,6 +910,7 @@
         ],
         "correct": "Charles Darwin",
         "imageUrl": "images/history/hist_7_19.svg",
+        "imageAlt": "Suurennuslasi jättiläiskilpikonnan yllä hiekkarannalla, taivaalla kaksi pientä lintua.",
         "explanation": "Darwinin mukaan lajit muuttuvat vähitellen luonnonvalinnan kautta. Teoria herätti aikanaan kiivasta keskustelua."
       },
       {
@@ -884,7 +924,7 @@
         ],
         "correct": "Helsinki–Hämeenlinna",
         "imageUrl": "images/history/hist_6_ind_02.svg",
-        "imageAlt": "Höyryveturi kiskoilla",
+        "imageAlt": "Savua tupruttava musta-punainen kulkuneuvo punaisilla pyörillä kiskoilla vihreällä niityllä.",
         "explanation": "Ensimmäinen rata oli noin 100 kilometriä pitkä. Rautatiet nopeuttivat liikkumista ja edistivät teollisuuden kasvua."
       },
       {
@@ -898,6 +938,7 @@
         ],
         "correct": "Alexander Graham Bell",
         "imageUrl": "images/history/hist_7_46.svg",
+        "imageAlt": "Vanhanaikainen puinen seinälaite, jossa on kaksi kelloa, suukappale ja johdolla roikkuva kuuloke.",
         "explanation": "Puhelin mullisti viestinnän, koska ääni kulki nyt sähköisesti johtoja pitkin. Suomeen ensimmäiset puhelimet tulivat jo 1877."
       },
       {
@@ -911,6 +952,7 @@
         ],
         "correct": "Henry Ford",
         "imageUrl": "images/history/hist_7_47.svg",
+        "imageAlt": "Musta vanhanaikainen auto kuljetinhihnalla, taustalla savuava tehdas.",
         "explanation": "Liukuhihna teki Ford T-mallista niin edullisen, että tavallisillakin perheillä oli varaa autoon."
       },
       {
@@ -924,6 +966,7 @@
         ],
         "correct": "Wrightin veljekset",
         "imageUrl": "images/history/hist_7_48.svg",
+        "imageAlt": "Kaksitasoinen lentokone, jossa istuu yksi lentäjä, lentää hiekkadyynien yllä.",
         "explanation": "Orville ja Wilbur Wrightin ensimmäinen lento Kitty Hawkissa kesti vain 12 sekuntia. Montgolfierin veljekset puolestaan lennättivät kuumailmapalloja."
       },
       {
@@ -937,6 +980,7 @@
         ],
         "correct": "Saimaan kanava",
         "imageUrl": "images/history/hist_7_51.svg",
+        "imageAlt": "Puinen proomu kapeassa kanavassa kahden puupylvään välissä, rannoilla kuusia.",
         "explanation": "Saimaan kanava helpotti puutavaran ja muiden tuotteiden kuljettamista Itä-Suomesta maailmalle Viipurin kautta."
       },
       {
@@ -950,6 +994,7 @@
         ],
         "correct": "Galileo Galilei",
         "imageUrl": "images/history/hist_7_58.svg",
+        "imageAlt": "Kaukoputki osoittaa tähtitaivaalle raidallista planeettaa, jonka ympärillä on neljä pientä pistettä.",
         "explanation": "Galileo paransi kaukoputkea ja tutki taivasta. Havainnot tukivat ajatusta, että Maa kiertää Aurinkoa."
       },
       {
@@ -963,6 +1008,7 @@
         ],
         "correct": "Mekaanisen laskukoneen",
         "imageUrl": "images/history/hist_7_59.svg",
+        "imageAlt": "Puulaatikko, jossa on neljä numerokiekkoa, sen yllä hammasrattaita ja vieressä paperikäärö.",
         "explanation": "Laskukone osasi laskea yhteen ja vähentää hammasrattaiden avulla. Se oli tietokoneiden kaukainen esi-isä."
       },
       {
@@ -976,6 +1022,7 @@
         ],
         "correct": "Ilmanpainetta",
         "imageUrl": "images/history/hist_7_60.svg",
+        "imageAlt": "Pystysuora lasiputki, jossa on asteikko ja hopeanhohtoinen neste, sekä ikkuna aurinkoiseen taivaaseen.",
         "explanation": "Ilmanpaineen muutoksista voi ennustaa säätä. Barometri oli tärkeä keksintö sääennusteiden kehitykselle."
       },
       {
@@ -989,6 +1036,7 @@
         ],
         "correct": "Bakteereja ja muita pieneliöitä",
         "imageUrl": "images/history/hist_7_61.svg",
+        "imageAlt": "Pöydällä pieni linssillinen puulevy, lasilevy ja vesipisara sekä vihertävää vettä sisältävä lasipurkki.",
         "explanation": "Hän kutsui näkemiään pieneliöitä \"pikkueläimiksi\". Löytö avasi kokonaan uuden mikroskooppisen maailman."
       },
       {
@@ -1002,6 +1050,7 @@
         ],
         "correct": "Isaac Newton",
         "imageUrl": "images/history/hist_7_62.svg",
+        "imageAlt": "Omena putoaa omenapuusta, ja taivaalla pieni planeetta kiertää aurinkoa katkoviivarataa pitkin.",
         "explanation": "Tarinan mukaan omenan putoaminen sai Newtonin pohtimaan painovoimaa. Hän selitti, miksi planeetat kiertävät Aurinkoa."
       },
       {
@@ -1015,6 +1064,7 @@
         ],
         "correct": "Anders Celsius",
         "imageUrl": "images/history/hist_9_39.svg",
+        "imageAlt": "Aurinko, maapallo ja punainen lämpömittari, jossa on asteikko.",
         "explanation": "Celsiuksen asteikossa vesi jäätyy nollassa ja kiehuu sadassa asteessa. Alun perin asteikko oli tosin toisin päin."
       },
       {
@@ -1028,6 +1078,7 @@
         ],
         "correct": "Ukkosenjohdattimen",
         "imageUrl": "images/history/hist_7_64.svg",
+        "imageAlt": "Leija lentää ukkospilvien alla, narussa roikkuu avain ja salama välähtää talon lähellä.",
         "explanation": "Ukkosenjohdatin johtaa salaman maahan, jolloin rakennus ei syty palamaan. Se pelasti lukemattomia taloja ja kirkkoja."
       },
       {
@@ -1041,6 +1092,7 @@
         ],
         "correct": "Edward Jenner",
         "imageUrl": "images/history/hist_7_65.svg",
+        "imageAlt": "Lehmä aitauksessa kuusen vieressä, aidan päällä musta laukku aurinkoisena päivänä.",
         "explanation": "Jenner huomasi, että lehmärokkoa sairastaneet eivät saaneet isorokkoa. Rokotteiden ansiosta isorokko on nykyään hävitetty maailmasta."
       },
       {
@@ -1054,6 +1106,7 @@
         ],
         "correct": "Sähköpariston",
         "imageUrl": "images/history/hist_7_66.svg",
+        "imageAlt": "Pöydällä pinoja vuorottelevia metallikiekkoja ja nestekulho, josta nousee kaksi johtoa ja kipinä.",
         "explanation": "Voltan paristo tuotti ensimmäistä kertaa tasaista sähkövirtaa. Jännitteen yksikkö voltti on nimetty hänen mukaansa."
       },
       {
@@ -1067,6 +1120,7 @@
         ],
         "correct": "Höyrylaiva",
         "imageUrl": "images/history/hist_7_67.svg",
+        "imageAlt": "Purjevene, jonka purje roikkuu tyynessä, joella, jossa nuolet osoittavat virran suuntaan.",
         "explanation": "Höyrylaiva pystyi kulkemaan vastavirtaan ja tuulesta riippumatta. Se nopeutti matkustamista joilla ja merillä."
       },
       {
@@ -1080,6 +1134,7 @@
         ],
         "correct": "Säilöminen tölkkeihin",
         "imageUrl": "images/history/hist_7_68.svg",
+        "imageAlt": "Suljettuja lasipulloja kiehuvassa vesiastiassa tulisijan päällä, pöydällä hedelmiä ja vihanneksia.",
         "explanation": "Ranskalainen Nicolas Appert keksi säilöä ruokaa kuumentamalla sen suljetuissa astioissa. Peltipurkit yleistyivät pian merimiesten ja sotilaiden muonana."
       },
       {
@@ -1093,6 +1148,7 @@
         ],
         "correct": "Sokeiden pistekirjoituksen",
         "imageUrl": "images/history/hist_7_69.svg",
+        "imageAlt": "Puukehyksessä paperiarkki täynnä pieniä pisteryhmiä, vieressä piikkimäinen työkalu ja paperilappu.",
         "explanation": "Braille sokeutui itse lapsena. Pistekirjoitusta luetaan sormilla tunnustelemalla, ja sitä käytetään yhä kaikkialla maailmassa."
       },
       {
@@ -1106,6 +1162,7 @@
         ],
         "correct": "James Finlayson",
         "imageUrl": "images/history/hist_8_05.svg",
+        "imageAlt": "Punatiiliset tehdasrakennukset savuavine piippuineen kuohuvan kosken molemmin puolin.",
         "explanation": "Tammerkosken vesivoima pyöritti tehtaan koneita. Tampereesta tuli Suomen tärkein teollisuuskaupunki."
       },
       {
@@ -1119,6 +1176,7 @@
         ],
         "correct": "Miten liike ja magneetti saadaan tuottamaan sähköä",
         "imageUrl": "images/history/hist_7_71.svg",
+        "imageAlt": "Pöydällä punainen hevosenkengän muotoinen kappale, kuparilankakela ja mittari, jonka viisari värähtää.",
         "explanation": "Faradayn löytö on sähkögeneraattorien ja sähkömoottorien perusta. Lähes kaikki sähkö tuotetaan yhä hänen keksimällään periaatteella."
       },
       {
@@ -1132,6 +1190,7 @@
         ],
         "correct": "Pisteistä ja viivoista koostuvat morseaakkoset",
         "imageUrl": "images/history/hist_7_72.svg",
+        "imageAlt": "Pöydällä johtoon kytketty metallivipuinen laite, ikkunasta näkyy pylväiden välillä kulkevia johtoja.",
         "explanation": "Esimerkiksi hätäviesti SOS on morseaakkosilla kolme pistettä, kolme viivaa ja kolme pistettä."
       },
       {
@@ -1145,6 +1204,7 @@
         ],
         "correct": "Kestävän kumin, josta voitiin tehdä esimerkiksi renkaita",
         "imageUrl": "images/history/hist_7_73.svg",
+        "imageAlt": "Höyryävä pata tulisijan päällä, pöydällä keltaista jauhetta kulhossa ja tumma laatta.",
         "explanation": "Käsittelemätön luonnonkumi suli kuumalla ja haurastui pakkasella. Vulkanoitu kumi mahdollisti myöhemmin autonrenkaat ja kumisaappaat."
       },
       {
@@ -1158,6 +1218,7 @@
         ],
         "correct": "Postimerkki",
         "imageUrl": "images/history/hist_7_74.svg",
+        "imageAlt": "Kaksi kirjekuorta, joiden kulmissa on pienet värilliset laput, ja punainen postilaatikko.",
         "explanation": "Ensimmäisessä postimerkissä oli kuningatar Viktorian kuva. Kirjeiden lähettäminen halpeni ja yleistyi nopeasti."
       },
       {
@@ -1171,6 +1232,7 @@
         ],
         "correct": "Nukutus eli anestesia",
         "imageUrl": "images/history/hist_7_75.svg",
+        "imageAlt": "Potilas makaa silmät kiinni pöydällä, vieressä pullo, josta letku johtaa hänen kasvoilleen.",
         "explanation": "Ennen nukutusta potilaat olivat leikkauksissa hereillä. Eetterillä nukuttaminen mullisti kirurgian."
       },
       {
@@ -1184,6 +1246,7 @@
         ],
         "correct": "Turvallisen hissin, joka ei putoa köyden katketessa",
         "imageUrl": "images/history/hist_7_76.svg",
+        "imageAlt": "Puinen koppi pystykuilussa, jonka reunoissa on hammastetut kiskot, ja sen vieressä kaksi katsojaa.",
         "explanation": "Otis esitteli keksintöään katkaisemalla hissin köyden yleisön edessä. Hissi pysähtyi turvajarrun ansiosta."
       },
       {
@@ -1197,6 +1260,7 @@
         ],
         "correct": "Puusta",
         "imageUrl": "images/history/hist_7_77.svg",
+        "imageAlt": "Punainen tehdasrakennus joen rannalla ja sen vieressä iso valkoinen rulla sekä pino arkkeja.",
         "explanation": "Aiemmin paperia tehtiin vanhoista lumpuista eli kangasrievuista. Puusta valmistettu paperi oli halpaa, ja sanomalehdet yleistyivät."
       },
       {
@@ -1210,6 +1274,7 @@
         ],
         "correct": "Louis Pasteur",
         "imageUrl": "images/history/hist_7_78.svg",
+        "imageAlt": "Pöydällä pulloja lämpimässä vesihauteessa, joutsenkaulainen lasipullo ja mikroskooppi.",
         "explanation": "Menetelmää kutsutaan pastöroinniksi, ja myöhemmin sitä alettiin käyttää myös maitoon. Pasteur osoitti myös, että monet taudit johtuvat pieneliöistä."
       },
       {
@@ -1223,6 +1288,7 @@
         ],
         "correct": "Dynamiitin",
         "imageUrl": "images/history/hist_7_79.svg",
+        "imageAlt": "Kallioon louhitun tunnelin suu, edessä kiskot, hakku ja kivillä täytetty kaivosvaunu.",
         "explanation": "Dynamiittia käytettiin esimerkiksi tunneleiden ja kanavien räjäyttämiseen. Omaisuudellaan Nobel perusti Nobelin palkinnot."
       },
       {
@@ -1236,6 +1302,7 @@
         ],
         "correct": "Dmitri Mendelejev",
         "imageUrl": "images/history/hist_7_80.svg",
+        "imageAlt": "Seinällä värikäs ruudukkotaulukko, jossa on muutama tyhjä paikka, edessä kaksi kemian pulloa.",
         "explanation": "Mendelejev jätti taulukkoonsa aukkoja alkuaineille, joita ei vielä tunnettu. Ne löydettiin myöhemmin juuri niin kuin hän oli ennustanut."
       },
       {
@@ -1249,6 +1316,7 @@
         ],
         "correct": "Fonografin",
         "imageUrl": "images/history/hist_7_81.svg",
+        "imageAlt": "Pöydällä puualusta, jossa on kammella pyöritettävä lieriö ja suuri metallitorvi, ympärillä nuotteja.",
         "explanation": "Fonografi tallensi äänen urina pyörivälle lieriölle. Ensimmäiseksi Edison äänitti lastenlaulun."
       },
       {
@@ -1262,6 +1330,7 @@
         ],
         "correct": "Tampereella",
         "imageUrl": "images/history/hist_7_82.svg",
+        "imageAlt": "Punatiilisen tehtaan ikkunat loistavat lumisena iltana kosken rannalla, vieressä riippuva lamppu.",
         "explanation": "Sähkölamput sytytettiin Finlaysonin tehtaan kutomosaliin. Ne olivat turvallisempia kuin tulipaloja aiheuttaneet öljylamput."
       },
       {
@@ -1275,6 +1344,7 @@
         ],
         "correct": "Karl Benz",
         "imageUrl": "images/history/hist_7_83.svg",
+        "imageAlt": "Kolmipyöräinen varhainen auto, jossa on punainen istuin ja ohjaustanko, hiekkatiellä.",
         "explanation": "Benzin kolmipyöräinen auto kulki noin 16 kilometriä tunnissa. Hänen vaimonsa Bertha teki sillä ensimmäisen pitkän automatkan."
       },
       {
@@ -1288,6 +1358,7 @@
         ],
         "correct": "Eiffel-torni",
         "imageUrl": "images/history/hist_7_84.svg",
+        "imageAlt": "Korkea ristikkorakenteinen metallirakennelma kohoaa pienten talojen keskellä.",
         "explanation": "Torni rakennettiin Pariisin maailmannäyttelyyn esittelemään raudan ja tekniikan mahdollisuuksia. Monet pariisilaiset pitivät sitä aluksi rumana."
       },
       {
@@ -1301,6 +1372,7 @@
         ],
         "correct": "Lumièren veljekset",
         "imageUrl": "images/history/hist_7_85.svg",
+        "imageAlt": "Projektori heijastaa valkokankaalle kuvan junasta pimeässä salissa, jossa istuu yleisöä.",
         "explanation": "Yksi ensimmäisistä elokuvista näytti junan saapumista asemalle. Tarinan mukaan osa yleisöstä säikähti junaa."
       },
       {
@@ -1314,6 +1386,7 @@
         ],
         "correct": "Wilhelm Röntgen",
         "imageUrl": "images/history/hist_7_86.svg",
+        "imageAlt": "Pimeässä huoneessa pöydällä hehkuva lasiputki ja seinällä kuva käden luista sormus sormessa.",
         "explanation": "Ensimmäinen röntgenkuva esitti Röntgenin vaimon kättä ja sormusta. Röntgenkuvaus mullisti lääketieteen nopeasti."
       },
       {
@@ -1327,6 +1400,7 @@
         ],
         "correct": "Guglielmo Marconi",
         "imageUrl": "images/history/hist_7_87.svg",
+        "imageAlt": "Rannalla korkea ristikkomasto ja merellä laiva, joiden yllä näkyy kaarevia aaltoviivoja iltaruskossa.",
         "explanation": "Vuonna 1901 Marconin radioviesti ylitti Atlantin. Radiosta tuli pian laivojen tärkein hätäviestin väline."
       },
       {
@@ -1340,6 +1414,7 @@
         ],
         "correct": "Lyijykynän",
         "imageUrl": "images/history/hist_7_88.svg",
+        "imageAlt": "Paimen sauva kädessä tutkii kaatuneen puun juurakosta paljastunutta tummaa kiveä, vieressä lammas.",
         "explanation": "Lyijykynässä ei ole lyijyä vaan grafiittia. Nimi tulee siitä, että grafiittia luultiin aluksi lyijyksi."
       },
       {
@@ -1353,6 +1428,7 @@
         ],
         "correct": "Heilurikellon",
         "imageUrl": "images/history/hist_7_89.svg",
+        "imageAlt": "Pöydällä puukoteloinen kello, hammasrattaita ja kynttilä, ikkunasta näkyy tuulimylly.",
         "explanation": "Heiluri heilahtaa aina yhtä nopeasti, joten kello pysyi ajassa minuutin tarkkuudella vuorokaudessa. Aiemmat kellot saattoivat heittää jopa vartin."
       },
       {
@@ -1366,6 +1442,7 @@
         ],
         "correct": "Kehruu-Jennyn",
         "imageUrl": "images/history/hist_7_90.svg",
+        "imageAlt": "Hyllyllä rivi lankarullia, alla korillinen villaa, jakkaralla lankavyyhti ja ikkunan vieressä rukki.",
         "explanation": "Yksi työntekijä pystyi kehräämään kehruu-Jennyllä kerralla kahdeksan lankaa. Kone vauhditti tekstiiliteollisuuden koneellistumista."
       },
       {
@@ -1379,6 +1456,7 @@
         ],
         "correct": "Metrijärjestelmä",
         "imageUrl": "images/history/hist_7_91.svg",
+        "imageAlt": "Vaaka, sarja punnuksia, kuutio ja viivoitin pöydällä, seinällä sini-valko-punainen lippu.",
         "explanation": "Metrijärjestelmässä yksiköt ovat kymmenen kerrannaisia, mikä helpottaa laskemista. Aiemmin mitat vaihtelivat kaupungista toiseen."
       },
       {
@@ -1392,6 +1470,7 @@
         ],
         "correct": "Stetoskoopin",
         "imageUrl": "images/history/hist_7_92.svg",
+        "imageAlt": "Lääkäri kuuntelee istuvan potilaan rintaa pitkän puuputken avulla ikkunan vieressä.",
         "explanation": "Ensimmäinen stetoskooppi oli puinen putki. Nykyään lääkärit kantavat sitä kaulassaan."
       },
       {
@@ -1405,6 +1484,7 @@
         ],
         "correct": "Tulitikku",
         "imageUrl": "images/history/hist_7_93.svg",
+        "imageAlt": "Ihminen raapaisee kipinöitä pimeässä huoneessa tyhjän takan vieressä, pöydällä sammunut kynttilä.",
         "explanation": "Ruotsalainen turvatulitikku syttyy vain, kun sitä raapaistaan rasian kylkeen. Aiemmin tulen tekeminen vaati piikiveä ja tuluksia."
       },
       {
@@ -1418,6 +1498,7 @@
         ],
         "correct": "Ompelukone",
         "imageUrl": "images/history/hist_7_94.svg",
+        "imageAlt": "Nainen ompelee käsin neulalla ja punaisella langalla pöydän ääressä kynttilän ja seinäkellon alla.",
         "explanation": "Käsin ommeltuun paitaan saattoi mennä yli kymmenen tuntia, ompelukoneella vain murto-osa siitä. Singer-yhtiön koneista tuli maailmankuuluja."
       },
       {
@@ -1431,6 +1512,7 @@
         ],
         "correct": "Ada Lovelace",
         "imageUrl": "images/history/hist_7_95.svg",
+        "imageAlt": "Nainen kirjoittaa sulalla pöydän ääressä, vieressä hammasrataspinoista koottu laite ja paperikäärö.",
         "explanation": "Babbagen konetta ei koskaan rakennettu valmiiksi, mutta Lovelace ymmärsi, että kone voisi käsitellä numeroiden lisäksi myös esimerkiksi musiikkia."
       },
       {
@@ -1444,6 +1526,7 @@
         ],
         "correct": "Pesemään kätensä",
         "imageUrl": "images/history/hist_7_96.svg",
+        "imageAlt": "Tummapukuinen lääkäri seisoo oven vieressä huoneessa, jossa kahdessa sängyssä lepää potilas.",
         "explanation": "Käsienpesu vähensi äitien kuolemia jyrkästi. Silti monet lääkärit eivät aluksi uskoneet häntä, koska bakteereista ei vielä tiedetty."
       },
       {
@@ -1457,6 +1540,7 @@
         ],
         "correct": "Eurooppa ja Pohjois-Amerikka",
         "imageUrl": "images/history/hist_7_97.svg",
+        "imageAlt": "Höyrylaiva merellä, ja meren pohjaan on laskettu katkoviivana näkyvä kaapeli rannikolta rannikolle.",
         "explanation": "Ennen kaapelia viesti Atlantin yli kulki laivalla noin kymmenen päivää. Kaapelia pitkin se oli perillä muutamassa minuutissa."
       },
       {
@@ -1470,6 +1554,7 @@
         ],
         "correct": "Suezin kanava",
         "imageUrl": "images/history/hist_7_98.svg",
+        "imageAlt": "Höyrylaiva kulkee aavikon halki kaivetussa vesiuomassa, rannoilla palmu, kameli ja pyramidi.",
         "explanation": "Kanavan ansiosta laivojen ei tarvinnut kiertää Afrikan eteläkärjen kautta Euroopasta Aasiaan. Matka lyheni tuhansia kilometrejä."
       },
       {
@@ -1483,6 +1568,7 @@
         ],
         "correct": "Kirjoituskone",
         "imageUrl": "images/history/hist_7_99.svg",
+        "imageAlt": "Toimistotyöntekijä kirjoittaa sulalla paperipinojen keskellä, seinällä kello ja ikkunasta näkyy kaupunki.",
         "explanation": "Kirjoituskoneen näppäinten järjestys valittiin niin, etteivät koneen osat menisi helposti jumiin. Sama järjestys on yhä tietokoneissa."
       },
       {
@@ -1496,6 +1582,7 @@
         ],
         "correct": "Separaattorin eli kermanerottimen",
         "imageUrl": "images/history/hist_7_100.svg",
+        "imageAlt": "Lehmä navetassa, vieressä kaksi maitotonkkaa ja pöydällä kulho vaaleaa maitoa sekä sanko.",
         "explanation": "Separaattori pyörii nopeasti, jolloin kevyempi kerma erottuu maidosta. Se vauhditti myös suomalaisten meijereiden voin valmistusta."
       },
       {
@@ -1509,6 +1596,7 @@
         ],
         "correct": "Lontoossa",
         "imageUrl": "images/history/hist_7_101.svg",
+        "imageAlt": "Kadun alla tunnelissa kulkee höyryjuna vaunuineen, kadulla taloja, lyhty ja hevosvaunut.",
         "explanation": "Ensimmäiset metrojunat kulkivat höyryllä, joten tunneleissa oli savuista. Sähköjunat tulivat vasta myöhemmin."
       },
       {
@@ -1522,6 +1610,7 @@
         ],
         "correct": "Ilmatäytteisen kumirenkaan",
         "imageUrl": "images/history/hist_7_102.svg",
+        "imageAlt": "Poika polkee kolmipyöräistä pyörää täristen mukulakivikadulla kahden talon välissä.",
         "explanation": "Ennen ilmarenkaita pyörissä oli kovat renkaat, joten kuoppaisilla teillä ajaminen tärisytti. Ilmarenkaita käytetään nyt myös autoissa."
       },
       {
@@ -1535,6 +1624,7 @@
         ],
         "correct": "Aspiriini",
         "imageUrl": "images/history/hist_7_103.svg",
+        "imageAlt": "Itkupaju lammen rannalla, vieressä pöydällä huhmar, kuorenpaloja ja höyryävä kuppi.",
         "explanation": "Jo muinaiset egyptiläiset käyttivät pajunkuorta kipuun. Saksalainen Bayer-yhtiö kehitti siitä vatsaystävällisemmän tabletin."
       },
       {
@@ -1548,6 +1638,7 @@
         ],
         "correct": "Vesivessa",
         "imageUrl": "images/history/hist_7_104.svg",
+        "imageAlt": "Kolmen talon alta lähtevät putket johtavat maan alla suureen tiilestä muurattuun tunneliin.",
         "explanation": "Viemärit ja puhdas vesijohtovesi vähensivät koleran kaltaisia tauteja. Vesivessat yleistyivät suomalaiskodeissa kuitenkin vasta 1900-luvulla."
       },
       {
@@ -1561,6 +1652,7 @@
         ],
         "correct": "Jäänmurtajien",
         "imageUrl": "images/history/hist_7_105.svg",
+        "imageAlt": "Musta höyrylaiva kulkee jäisellä merellä ja jättää perässään avovettä ja lohkareita, taustalla satama.",
         "explanation": "Jäänmurtaja nousee keulallaan jään päälle ja murskaa sen painollaan. Suurin osa maailman jäänmurtajista on suunniteltu Suomessa."
       },
       {
@@ -1574,6 +1666,7 @@
         ],
         "correct": "Gregor Mendel",
         "imageUrl": "images/history/hist_7_106.svg",
+        "imageAlt": "Munkki hoitaa violetti- ja valkokukkaisia köynnöskasveja luostarin puutarhassa.",
         "explanation": "Mendel risteytti tuhansia hernekasveja ja laski, miten esimerkiksi kukkien väri periytyi. Häntä pidetään perinnöllisyystieteen isänä."
       },
       {
@@ -1587,6 +1680,7 @@
         ],
         "correct": "Dieselmoottori",
         "imageUrl": "images/history/hist_7_107.svg",
+        "imageAlt": "Pajassa seisoo vihreä kone, jossa on suuri vauhtipyörä, vieressä öljykannu ja punainen ämpäri.",
         "explanation": "Dieselmoottorissa polttoaine syttyy puristuksen kuumentamassa ilmassa ilman sytytystulppaa. Sitä käytetään yhä rekoissa, laivoissa ja traktoreissa."
       }
     ],
@@ -1602,6 +1696,7 @@
         ],
         "correct": "Ihmiset alkoivat työskennellä tehtaissa",
         "imageUrl": "images/history/hist_6_ind_01.svg",
+        "imageAlt": "Tiilinen tehdasrakennus ja korkeat savupiiput, joista nousee harmaata savua.",
         "explanation": "Teollinen vallankumous siirsi monia töitä maataloudesta teollisuuteen ja kasvatti kaupunkien väestöä."
       },
       {
@@ -1615,6 +1710,7 @@
         ],
         "correct": "Ilmastointilaitteen",
         "imageUrl": "images/history/hist_8_61.svg",
+        "imageAlt": "Huoneessa aurinkoinen ikkuna, iso harmaa laite kahdella puhaltimella ja lämpömittari, jonka punainen pylväs on korkealla.",
         "explanation": "Ilmastointi kehitettiin alun perin kirjapainoon, jotta paperi ei kostuisi. Myöhemmin siitä tuli tavallinen kodeissa ja autoissa."
       },
       {
@@ -1628,6 +1724,7 @@
         ],
         "correct": "Albert Einstein",
         "imageUrl": "images/history/hist_8_62.svg",
+        "imageAlt": "Vihreä liitutaulu, johon on piirretty kaartuvia viivoja keltaisen pallon ympärille, katkoviivarata ja kello.",
         "explanation": "Einsteinin mukaan aika ja tila eivät ole kaikille samanlaisia. Hänen teoriansa ovat esimerkiksi satelliittipaikannuksen perusta."
       },
       {
@@ -1641,6 +1738,7 @@
         ],
         "correct": "Bakeliitti",
         "imageUrl": "images/history/hist_8_63.svg",
+        "imageAlt": "Hyllyllä tummanruskea vanhanaikainen puhelin ja radio, seinällä ruskea sähkökatkaisin.",
         "explanation": "Bakeliitista tehtiin esimerkiksi puhelimia, radioita ja sähkökatkaisijoita. Muovien aikakausi oli alkanut."
       },
       {
@@ -1654,6 +1752,7 @@
         ],
         "correct": "Kahvinsuodatinpaperin",
         "imageUrl": "images/history/hist_8_64.svg",
+        "imageAlt": "Hellalla höyryävä kannu, vieressä pöydällä kahvikuppi ja vaalea paperiarkki.",
         "explanation": "Bentz teki ensimmäisen suodattimen poikansa koulupaperista. Suodatinkahvi on yhä Suomen suosituin tapa keittää kahvia."
       },
       {
@@ -1667,6 +1766,7 @@
         ],
         "correct": "Ammoniakkia lannoitteisiin ilmakehän typestä",
         "imageUrl": "images/history/hist_8_65.svg",
+        "imageAlt": "Viljapelto auringonpaisteessa, taivaalla kuusikulmio ja taustalla savuava tehdas.",
         "explanation": "Keinolannoitteiden ansiosta pelloilta saadaan paljon suurempia satoja. Ilman niitä maapallo ei pystyisi ruokkimaan nykyistä väestöään."
       },
       {
@@ -1680,6 +1780,7 @@
         ],
         "correct": "Marie Curie",
         "imageUrl": "images/history/hist_8_66.svg",
+        "imageAlt": "Laboratoriopöydällä koeputkissa ja kolvissa vihreää nestettä, vaaka sekä avoin kirja.",
         "explanation": "Curie oli ensimmäinen nainen, joka sai Nobelin palkinnon. Hän löysi alkuaineet polonium ja radium."
       },
       {
@@ -1693,6 +1794,7 @@
         ],
         "correct": "Titanicin",
         "imageUrl": "images/history/hist_8_67.svg",
+        "imageAlt": "Suuri nelipiippuinen matkustajalaiva yöllä tummalla merellä jäävuoren vieressä kuun valossa.",
         "explanation": "Pelastusveneitä ei ollut kaikille. Onnettomuuden jälkeen laivoille määrättiin veneet kaikille ja jatkuva radiopäivystys."
       },
       {
@@ -1706,6 +1808,7 @@
         ],
         "correct": "Vetoketju",
         "imageUrl": "images/history/hist_8_68.svg",
+        "imageAlt": "Pöydällä sininen kangas, sakset ja lankarulla, vieressä henkarissa roikkuva punainen takki.",
         "explanation": "Vetoketjua käytettiin aluksi kengissä ja tupakkakukkaroissa. Vaatteisiin se yleistyi 1930-luvulla."
       },
       {
@@ -1719,6 +1822,7 @@
         ],
         "correct": "Sähköiset liikennevalot",
         "imageUrl": "images/history/hist_8_69.svg",
+        "imageAlt": "Kaupungin katu, jolla ajaa vanhanaikaisia autoja suojatien kohdalla talojen välissä.",
         "explanation": "Autojen määrän kasvaessa risteyksiin tarvittiin ohjausta. Punainen, keltainen ja vihreä valo tarkoittavat samaa lähes kaikkialla maailmassa."
       },
       {
@@ -1732,6 +1836,7 @@
         ],
         "correct": "Diabeteksen",
         "imageUrl": "images/history/hist_8_70.svg",
+        "imageAlt": "Laboratoriopöydällä lasipurkki, ruisku ja mikroskooppi.",
         "explanation": "Ennen insuliinia tyypin 1 diabetes johti nopeasti kuolemaan. Insuliinin ansiosta diabeetikot voivat elää tavallista elämää."
       },
       {
@@ -1745,6 +1850,7 @@
         ],
         "correct": "Aero Oy",
         "imageUrl": "images/history/hist_8_71.svg",
+        "imageAlt": "Kellukkeilla varustettu lentokone vedessä puisen laiturin vieressä, taivaalla toinen kone ja pilvi.",
         "explanation": "Ensimmäiset koneet olivat vesitasoja, jotka lensivät Helsingistä Tallinnaan. Finnair on yksi maailman vanhimmista yhä toimivista lentoyhtiöistä."
       },
       {
@@ -1758,6 +1864,7 @@
         ],
         "correct": "Yleisradio",
         "imageUrl": "images/history/hist_8_72.svg",
+        "imageAlt": "Pöydällä kaareva puinen radio ja kuulokkeet, seinällä taulu.",
         "explanation": "Radio toi uutiset, musiikin ja kuunnelmat koteihin. Moni rakensi itse kidekoneen, jolla kuunneltiin lähetyksiä kuulokkeilla."
       },
       {
@@ -1771,6 +1878,7 @@
         ],
         "correct": "John Logie Baird",
         "imageUrl": "images/history/hist_8_73.svg",
+        "imageAlt": "Hämärässä huoneessa puulaatikko, jossa on reikäinen pyöreä kiekko ja pieni oranssi kuvaruutu, sekä erillinen laite.",
         "explanation": "Bairdin television kuva oli pieni ja epätarkka. Yleisradion säännölliset televisiolähetykset alkoivat vuonna 1958."
       },
       {
@@ -1784,6 +1892,7 @@
         ],
         "correct": "Nestemäisellä polttoaineella toimivan raketin",
         "imageUrl": "images/history/hist_8_74.svg",
+        "imageAlt": "Kapea lieriömäinen kappale nousee liekin saattelemana puisesta telineestä lumisella pellolla kuusten keskellä.",
         "explanation": "Raketti nousi vain 12 metrin korkeuteen. Silti Goddardin keksinnöt johtivat aikanaan avaruusraketteihin."
       },
       {
@@ -1797,6 +1906,7 @@
         ],
         "correct": "Jazzlaulaja",
         "imageUrl": "images/history/hist_8_75.svg",
+        "imageAlt": "Elokuvateatterissa punaiset verhot, valkokangas, kaiutin ja rivi katsojia.",
         "explanation": "Ennen äänielokuvia elokuvat olivat mykkiä, ja salissa soitti usein pianisti. Äänielokuva syrjäytti mykkäelokuvat muutamassa vuodessa."
       },
       {
@@ -1810,6 +1920,7 @@
         ],
         "correct": "Charles Lindbergh",
         "imageUrl": "images/history/hist_8_76.svg",
+        "imageAlt": "Yksimoottorinen lentokone lentää yöllä meren yllä kuun ja tähtien alla.",
         "explanation": "Lento New Yorkista Pariisiin kesti noin 33,5 tuntia. Se innosti ihmisiä uskomaan lentoliikenteen tulevaisuuteen."
       },
       {
@@ -1823,6 +1934,7 @@
         ],
         "correct": "Alexander Fleming",
         "imageUrl": "images/history/hist_8_77.svg",
+        "imageAlt": "Pöydällä viljelymalja, jossa on ympyröity vihreä homepilkku, ja vieressä mikroskooppi.",
         "explanation": "Fleming huomasi homeen tappaneen bakteereja maljalla. Penisilliini on pelastanut kymmeniä miljoonia ihmishenkiä."
       },
       {
@@ -1836,6 +1948,7 @@
         ],
         "correct": "Mikki Hiiri",
         "imageUrl": "images/history/hist_8_78.svg",
+        "imageAlt": "Valkokankaalla mustavalkoinen höyrylaiva savupiippuineen, vieressä filmikela.",
         "explanation": "Piirretyssä Steamboat Willie kuva ja ääni oli sovitettu tarkasti yhteen. Se teki Disneyn studiosta kuuluisan."
       },
       {
@@ -1849,6 +1962,7 @@
         ],
         "correct": "Että maailmankaikkeus laajenee",
         "imageUrl": "images/history/hist_8_79.svg",
+        "imageAlt": "Kupolikattoinen tähtitorni kaukoputkineen yötaivaan alla, taivaalla tähtiä ja spiraaligalakseja.",
         "explanation": "Hubble huomasi kaukaisten galaksien loittonevan meistä. Havainnosta syntyi ajatus alkuräjähdyksestä."
       },
       {
@@ -1862,6 +1976,7 @@
         ],
         "correct": "Imatrankosken voimalaitos",
         "imageUrl": "images/history/hist_8_80.svg",
+        "imageAlt": "Joen rannalla kaari-ikkunainen rakennus, sähkölinjan pylväs ja kuusia.",
         "explanation": "Imatran voimala toi sähköä tehtaisiin ja koteihin eri puolille Suomea. Kuuluisa koski valjastettiin samalla sähköntuotantoon."
       },
       {
@@ -1875,6 +1990,7 @@
         ],
         "correct": "Pakastaminen",
         "imageUrl": "images/history/hist_8_81.svg",
+        "imageAlt": "Talvimaisemassa jäinen avanto, jäätyneitä kaloja ja jääkuutio, lunta sataa.",
         "explanation": "Birdseye sai idean nähtyään inuiittien pakastavan kalaa kovassa pakkasessa. Nopeasti pakastettu ruoka säilyi maukkaana."
       },
       {
@@ -1888,6 +2004,7 @@
         ],
         "correct": "Sisu",
         "imageUrl": "images/history/hist_8_82.svg",
+        "imageAlt": "Kuorma-auto ja keltainen linja-auto tiellä kuusien keskellä.",
         "explanation": "Sisuja valmistetaan yhä. Myöhemmin niistä tuli tunnettuja erityisesti raskaina työkoneina ja panssariajoneuvoina."
       },
       {
@@ -1901,6 +2018,7 @@
         ],
         "correct": "Alvar Aalto",
         "imageUrl": "images/history/hist_8_83.svg",
+        "imageAlt": "Huoneessa ikkunan alla kolmijalkainen vaalea puujakkara, lattialla koivuhalkoja.",
         "explanation": "Alvar ja Aino Aalto perustivat Artek-yhtiön yhdessä Maire Gullichsenin ja Nils-Gustav Hahlin kanssa. Jakkaraa valmistetaan yhä ja sitä myydään ympäri maailmaa."
       },
       {
@@ -1914,6 +2032,7 @@
         ],
         "correct": "Kitaran",
         "imageUrl": "images/history/hist_8_84.svg",
+        "imageAlt": "Punainen kielisoitin johdolla kytkettynä vahvistimeen hämärällä lavalla valokeilassa.",
         "explanation": "Sähkökitaran ääntä voitiin vahvistaa niin, että se kuului isossakin orkesterissa. Rockmusiikin aikana siitä tuli kaikkein tunnetuin soitin."
       },
       {
@@ -1927,6 +2046,7 @@
         ],
         "correct": "Nailon",
         "imageUrl": "images/history/hist_8_85.svg",
+        "imageAlt": "Pyykkinarulla roikkuu kaksi sukkaa, taivaalla laskuvarjo ja maassa lankarulla.",
         "explanation": "Nailonsukat olivat aluksi niin haluttuja, että kauppoihin muodostui jonoja. Nailonista tehtiin myös köysiä, harjoja ja laskuvarjoja."
       },
       {
@@ -1940,6 +2060,7 @@
         ],
         "correct": "Tutka",
         "imageUrl": "images/history/hist_8_86.svg",
+        "imageAlt": "Rannalla seisova antenni lähettää aaltoja kohti taivaalla lentävää konetta ja merellä kulkevaa laivaa.",
         "explanation": "Tutka lähettää radioaaltoja ja kuuntelee niiden heijastuksia. Nykyään sitä käytetään esimerkiksi lennonjohdossa ja sääennusteissa."
       },
       {
@@ -1953,6 +2074,7 @@
         ],
         "correct": "Alan Turing",
         "imageUrl": "images/history/hist_8_87.svg",
+        "imageAlt": "Pitkä nauha, jonka ruuduissa on ykkösiä ja nollia, sen yllä lukupää, nuolet molempiin suuntiin ja paperikäärö.",
         "explanation": "Turingin kone oli ajatusmalli laitteesta, joka voi suorittaa mitä tahansa laskentaohjeita. Turingia pidetään tietojenkäsittelytieteen isänä."
       },
       {
@@ -1966,6 +2088,7 @@
         ],
         "correct": "Hindenburg",
         "imageUrl": "images/history/hist_8_88.svg",
+        "imageAlt": "Suuri harmaa sikarinmuotoinen ilmalaiva matkustamoineen lentää niityn yllä, vieressä kiinnitysmasto.",
         "explanation": "Ilmalaiva oli täytetty helposti syttyvällä vetykaasulla. Onnettomuuden jälkeen matkustajat siirtyivät lentokoneisiin."
       },
       {
@@ -1979,6 +2102,7 @@
         ],
         "correct": "Että uraaniatomi voi haljeta ja vapauttaa valtavasti energiaa",
         "imageUrl": "images/history/hist_8_89.svg",
+        "imageAlt": "Pieni hiukkanen osuu suureen atomiytimeen, joka hajoaa kahdeksi pienemmäksi palaseksi ja sinkoaa hiukkasia.",
         "explanation": "Ilmiötä kutsutaan fissioksi. Sitä hyödynnetään nykyään ydinvoimaloissa sähkön tuottamiseen."
       },
       {
@@ -1992,6 +2116,7 @@
         ],
         "correct": "Kuulakärkikynän",
         "imageUrl": "images/history/hist_8_90.svg",
+        "imageAlt": "Pöydällä paperiarkki, jolle on kirjoitettu sininen aaltoviiva, sekä kaksi erilaista kynää ja mustepullo.",
         "explanation": "Bíró oli toimittaja, jota harmitti täytekynän tahriva muste. Kuulakärkikynän kärjessä pyörivä pieni kuula levittää musteen tasaisesti."
       },
       {
@@ -2005,6 +2130,7 @@
         ],
         "correct": "Helikopterin",
         "imageUrl": "images/history/hist_8_91.svg",
+        "imageAlt": "Punainen roottorilla varustettu ilma-alus leijuu lumisten vuorten yllä ja kantaa vaijerin varassa taakkaa.",
         "explanation": "Helikopteri pystyy nousemaan suoraan ylös ja leijumaan paikallaan. Siksi se sopii hyvin pelastus- ja sairaankuljetustehtäviin."
       },
       {
@@ -2018,6 +2144,7 @@
         ],
         "correct": "Suihkumoottorin",
         "imageUrl": "images/history/hist_8_92.svg",
+        "imageAlt": "Lieriömäinen moottori telineellä: ilma virtaa sisään edestä siivikon läpi ja kuumat kaasut purkautuvat takaa.",
         "explanation": "Suihkumoottori imee ilmaa, puristaa sen ja puhaltaa sen kovaa vauhtia ulos. Nykyiset matkustajakoneet lentävät suihkumoottoreilla."
       },
       {
@@ -2031,6 +2158,7 @@
         ],
         "correct": "Mikroaaltouuni",
         "imageUrl": "images/history/hist_8_93.svg",
+        "imageAlt": "Keittiön tasolla laite, jonka ikkunasta näkyy paukkumaissia, vieressä kulho täynnä paukkumaissia.",
         "explanation": "Percy Spencer kokeili seuraavaksi popcornia, joka poksahteli. Ensimmäiset mikroaaltouunit olivat jääkaapin kokoisia."
       },
       {
@@ -2044,6 +2172,7 @@
         ],
         "correct": "A. I. Virtanen",
         "imageUrl": "images/history/hist_8_94.svg",
+        "imageAlt": "Punainen navetta, korkea siilo ja lehmä lumisella pihalla.",
         "explanation": "AIV-rehu säilyi talven yli happamana. Lehmät saivat ravinteikasta ruokaa myös talvella, ja maidon laatu parani."
       },
       {
@@ -2057,6 +2186,7 @@
         ],
         "correct": "Yksi ensimmäisistä elektronisista tietokoneista",
         "imageUrl": "images/history/hist_8_95.svg",
+        "imageAlt": "Rivi suuria kaappimaisia laitteita, joissa on rivittäin värillisiä merkkivaloja ja niitä yhdistäviä johtoja.",
         "explanation": "ENIAC painoi noin 27 tonnia ja täytti kokonaisen huoneen. Silti se oli laskutehoiltaan heikompi kuin nykyinen taskulaskin."
       },
       {
@@ -2070,6 +2200,7 @@
         ],
         "correct": "Transistori",
         "imageUrl": "images/history/hist_8_96.svg",
+        "imageAlt": "Pöydällä suuri lasikupuinen elektroniputki, josta nuoli osoittaa piirilevyllä olevaan pieneen kolmijalkaiseen osaan.",
         "explanation": "Transistorin ansiosta radiot ja tietokoneet pienenivät. Nykyisessä puhelimessa on miljardeja transistoreja."
       },
       {
@@ -2083,6 +2214,7 @@
         ],
         "correct": "Pikakameran, joka kehitti kuvan heti",
         "imageUrl": "images/history/hist_8_97.svg",
+        "imageAlt": "Kamera, jonka alaosasta pilkistää valokuva maisemasta, taustalla kuusia ja aurinko.",
         "explanation": "Polaroid-kameran kuva tuli ulos kamerasta ja ilmestyi näkyviin muutamassa minuutissa. Idea syntyi, kun Landin tytär kysyi, miksi kuvaa ei näe heti."
       },
       {
@@ -2096,6 +2228,7 @@
         ],
         "correct": "Pölynimuri",
         "imageUrl": "images/history/hist_8_98.svg",
+        "imageAlt": "Huoneessa varrellinen laite poistaa roskia punaiselta matolta, seinällä roikkuu mattopiiska.",
         "explanation": "Ensimmäiset pölynimurit olivat niin suuria, että niitä vedettiin hevosella talon eteen. Pienemmät kotikoneet yleistyivät 1920-luvulla."
       },
       {
@@ -2109,6 +2242,7 @@
         ],
         "correct": "Sähköjääkaappi",
         "imageUrl": "images/history/hist_8_99.svg",
+        "imageAlt": "Avoin valkoinen kaappi, jonka hyllyillä on ruokaa, ja vieressä lattialla sulava jäälohkare.",
         "explanation": "Jääkaapin ansiosta ruoka säilyi pidempään ja kaupassa piti käydä harvemmin. Suomen kodeissa jääkaapit yleistyivät vasta 1950–1960-luvuilla."
       },
       {
@@ -2122,6 +2256,7 @@
         ],
         "correct": "Teepussi",
         "imageUrl": "images/history/hist_8_100.svg",
+        "imageAlt": "Laatikollinen pieniä nyörillä suljettuja kangaspussukoita, kannu ja höyryävä kuppi.",
         "explanation": "Asiakkaat upottivat pussit sellaisenaan kuumaan veteen, vaikka niitä ei ollut tarkoitettu siihen. Pian teepusseja alettiin valmistaa tarkoituksella."
       },
       {
@@ -2135,6 +2270,7 @@
         ],
         "correct": "Neonvalo",
         "imageUrl": "images/history/hist_8_101.svg",
+        "imageAlt": "Yöllinen katu, jonka talojen julkisivuilla hehkuvat oranssit ja vaaleanpunaiset valokyltit.",
         "explanation": "Neonkaasu hehkuu oranssinpunaisena, kun sen läpi johdetaan sähköä. Neonvaloista tehtiin kauppojen ja ravintoloiden valomainoksia."
       },
       {
@@ -2148,6 +2284,7 @@
         ],
         "correct": "Vitamiinit",
         "imageUrl": "images/history/hist_8_102.svg",
+        "imageAlt": "Pöydällä hedelmäkulho, porkkanoita, vihreä hedelmä ja koeputkiteline värikkäine nesteineen.",
         "explanation": "Vitamiinien puute aiheuttaa sairauksia, kuten C-vitamiinin puute keripukkia. Tieto muutti käsityksiä terveellisestä ruoasta."
       },
       {
@@ -2161,6 +2298,7 @@
         ],
         "correct": "Ruostumaton teräs",
         "imageUrl": "images/history/hist_8_103.svg",
+        "imageAlt": "Kiiltävä metallinen tiskiallas hanoineen sekä kiiltävät haarukka, veitsi ja lusikka.",
         "explanation": "Ruostumattomassa teräksessä on kromia, joka muodostaa pintaan suojaavan kalvon. Siksi haarukka ei ruostu tiskikoneessa."
       },
       {
@@ -2174,6 +2312,7 @@
         ],
         "correct": "Pesukone",
         "imageUrl": "images/history/hist_8_104.svg",
+        "imageAlt": "Pyykkinarulla kuivuu vaatteita, alla saavi, jossa on pesulauta ja vaahtoa, sekä pyykkikori.",
         "explanation": "Pyykkipäivä oli ennen raskasta koko päivän työtä. Kotien pesukoneet yleistyivät Suomessa kuitenkin vasta 1960-luvulla."
       },
       {
@@ -2187,6 +2326,7 @@
         ],
         "correct": "Teflon",
         "imageUrl": "images/history/hist_8_105.svg",
+        "imageAlt": "Kaasupullo, kasa valkoista jauhetta ja liedellä paistinpannu, jossa paistuu kananmuna.",
         "explanation": "Kemisti Roy Plunkett yritti valmistaa uutta jäähdytysainetta, mutta astiaan jäi liukasta valkoista jauhetta. Ruoka ei tartu teflonpintaan."
       },
       {
@@ -2200,6 +2340,7 @@
         ],
         "correct": "Valokopioinnin",
         "imageUrl": "images/history/hist_8_106.svg",
+        "imageAlt": "Pöydällä kaksi samanlaista asiakirjaa rinnakkain ja niiden välissä välähdys, vieressä paperipino ja lamppu.",
         "explanation": "Ennen kopiokoneita asiakirjat piti kirjoittaa uudelleen tai käyttää hiilipaperia. Carlsonin keksinnöstä syntyi Xerox-kopiokone."
       },
       {
@@ -2213,6 +2354,7 @@
         ],
         "correct": "LEGO",
         "imageUrl": "images/history/hist_8_107.svg",
+        "imageAlt": "Lapsi rakentaa värikkäistä nupillisista palikoista taloa, jolla on punainen katto.",
         "explanation": "Nimi tulee tanskan sanoista \"leg godt\". Nykyiset palikat sopivat yhä yhteen vuodesta 1958 alkaen valmistettujen palikoiden kanssa."
       },
       {
@@ -2226,6 +2368,7 @@
         ],
         "correct": "Fazerin Sininen",
         "imageUrl": "images/history/hist_8_108.svg",
+        "imageAlt": "Pöydällä avattu suklaalevy kääreessään ja höyryävä kahvikuppi.",
         "explanation": "Karl Fazerin yritys on yksi Suomen tunnetuimmista elintarvikealan yrityksistä. Sinisen käärepaperin väri on tavaramerkkinä suojattu."
       },
       {
@@ -2239,6 +2382,7 @@
         ],
         "correct": "Veriryhmät",
         "imageUrl": "images/history/hist_8_109.svg",
+        "imageAlt": "Sairaalahuoneessa veripussi letkuineen, telineessä verinäytteitä ja sängyllä makaava potilas.",
         "explanation": "Väärän veriryhmän veri voi aiheuttaa vakavan reaktion. Nykyään veri testataan aina ennen siirtoa, ja Suomessa verta luovutetaan Veripalvelussa."
       },
       {
@@ -2252,6 +2396,7 @@
         ],
         "correct": "Sydänsähkökäyrän eli EKG:n",
         "imageUrl": "images/history/hist_8_110.svg",
+        "imageAlt": "Ihminen istuu kädet ja jalka vesiastioissa, ja johdot kulkevat laitteeseen, joka piirtää piikikästä käyrää.",
         "explanation": "Sydän toimii pienten sähköimpulssien avulla. EKG piirtää niistä käyrän, josta lääkäri näkee sydämen rytmin."
       },
       {
@@ -2265,6 +2410,7 @@
         ],
         "correct": "Mantereet liikkuvat hitaasti paikasta toiseen",
         "imageUrl": "images/history/hist_8_111.svg",
+        "imageAlt": "Henkilö osoittaa kepillä seinällä olevaa maailmankarttaa, pöydällä kaksi palapelin palaa.",
         "explanation": "Wegener huomasi, että Afrikan ja Etelä-Amerikan rannikot sopivat yhteen kuin palapelin palat. Teoria hyväksyttiin vasta vuosikymmeniä myöhemmin."
       },
       {
@@ -2278,6 +2424,7 @@
         ],
         "correct": "Pluto",
         "imageUrl": "images/history/hist_8_112.svg",
+        "imageAlt": "Tähtitornin kaukoputki osoittaa yötaivaalle, jossa on aurinko ja kaukana pieni ympyröity taivaankappale.",
         "explanation": "Pluton löysi nuori amerikkalainen Clyde Tombaugh. Nykyään se luokitellaan kääpiöplaneetaksi."
       },
       {
@@ -2291,6 +2438,7 @@
         ],
         "correct": "Golden Gate",
         "imageUrl": "images/history/hist_8_113.svg",
+        "imageAlt": "Punainen riippusilta korkeine torneineen salmen yllä, rannoilla sumua ja vedessä laiva.",
         "explanation": "Valmistuessaan Golden Gate oli maailman pisin riippusilta. Sen kannatinvaijerit on punottu kymmenistä tuhansista teräslangoista."
       },
       {
@@ -2304,6 +2452,7 @@
         ],
         "correct": "Empire State Building",
         "imageUrl": "images/history/hist_8_114.svg",
+        "imageAlt": "Korkea porrasmainen pilvenpiirtäjä huippuineen matalampien kerrostalojen keskellä.",
         "explanation": "Rakennus valmistui hämmästyttävän nopeasti, alle puolessatoista vuodessa. Siinä on 102 kerrosta."
       },
       {
@@ -2317,6 +2466,7 @@
         ],
         "correct": "Ostoskärry",
         "imageUrl": "images/history/hist_8_115.svg",
+        "imageAlt": "Kaupassa hyllyt täynnä tuotteita ja hedelmätiski, asiakas kantaa kahta raskasta koria.",
         "explanation": "Kauppias Sylvan Goldman kiinnitti tuoliin pyörät ja kaksi koria. Aluksi asiakkaat vierastivat kärryjä, mutta pian ne löytyivät joka kaupasta."
       },
       {
@@ -2330,6 +2480,7 @@
         ],
         "correct": "Kumisaappaita ja renkaita",
         "imageUrl": "images/history/hist_8_116.svg",
+        "imageAlt": "Joen rannalla tiilinen tehdas savupiippuineen, koskessa kelluu tukkeja kuusien keskellä.",
         "explanation": "Nokia sai alkunsa jo 1800-luvulla puuhiomosta. Myöhemmin siihen yhdistettiin kumitehdas ja kaapelitehdas, ja vasta paljon myöhemmin siitä tuli puhelinyhtiö."
       },
       {
@@ -2343,6 +2494,7 @@
         ],
         "correct": "Pysäköintimittari",
         "imageUrl": "images/history/hist_8_117.svg",
+        "imageAlt": "Kaupungin katu, jonka reunassa seisoo tiivis rivi autoja, ja yksi auto ajaa ohi.",
         "explanation": "Pysäköintimittariin laitettiin kolikko, ja se näytti, kuinka kauan autoa sai pitää paikallaan. Nykyään pysäköinnin voi maksaa puhelimella."
       },
       {
@@ -2356,6 +2508,7 @@
         ],
         "correct": "Elektronimikroskooppi",
         "imageUrl": "images/history/hist_8_118.svg",
+        "imageAlt": "Tutkija suuren pylväsmäisen laitteen vieressä, suurennoksessa näkyy piikikkäitä pieniä hiukkasia.",
         "explanation": "Tavallisella valomikroskoopilla virukset ovat liian pieniä nähtäviksi. Elektronimikroskooppi suurentaa kohteen jopa miljoonakertaiseksi."
       },
       {
@@ -2369,6 +2522,7 @@
         ],
         "correct": "Tupperware-rasiat",
         "imageUrl": "images/history/hist_8_119.svg",
+        "imageAlt": "Kaksi ihmistä pöydän ääressä, jolla on värikkäitä kannellisia rasioita, taustalla jääkaappi.",
         "explanation": "Rasioita myytiin kotikutsuilla, joilla myyjä esitteli tuotteita ystävien kotona. Tiiviit kannet pitivät ruoan tuoreena jääkaapissa."
       }
     ],
@@ -2384,6 +2538,7 @@
         ],
         "correct": "Neuvostoliitto",
         "imageUrl": "images/history/hist_9_08.svg",
+        "imageAlt": "Pallomainen metallinen satelliitti pitkine antenneineen kiertää Maata tähtien keskellä.",
         "explanation": "Sputnik aloitti suurvaltojen avaruuskilpailun. Yhdysvalloissa järkytyttiin ja perustettiin pian avaruusjärjestö NASA."
       },
       {
@@ -2397,6 +2552,7 @@
         ],
         "correct": "Juri Gagarin",
         "imageUrl": "images/history/hist_9_09.svg",
+        "imageAlt": "Valkoinen raketti nousee laukaisualustalta savupilvien keskeltä kohti tähtitaivasta.",
         "explanation": "Gagarinin lento Vostok 1 -aluksella kiersi maapallon kerran ja kesti alle kaksi tuntia."
       },
       {
@@ -2410,6 +2566,7 @@
         ],
         "correct": "Neil Armstrong",
         "imageUrl": "images/history/hist_9_10.svg",
+        "imageAlt": "Kuun harmaalla pinnalla kraattereita, raidallinen tähtilippu ja kengänjälki, taivaalla sininen Maa.",
         "explanation": "Apollo 11 -lennon komentaja Neil Armstrong sanoi astuessaan Kuun pinnalle: \"Pieni askel ihmiselle, mutta suuri harppaus ihmiskunnalle.\""
       },
       {
@@ -2423,6 +2580,7 @@
         ],
         "correct": "Nokia",
         "imageUrl": "images/history/hist_9_29.svg",
+        "imageAlt": "Tummansininen näppäinpuhelin, jossa on pieni vihreä näyttö, ja sen vieressä radioaaltojen kaaria.",
         "explanation": "Nokia kasvoi kumisaappaita ja kaapeleita tehneestä yhtiöstä matkapuhelinjätiksi. Se auttoi Suomea nousemaan 1990-luvun lamasta ja teki maasta tunnetun teknologiamaan."
       },
       {
@@ -2436,6 +2594,7 @@
         ],
         "correct": "Tim Berners-Lee",
         "imageUrl": "images/history/hist_9_40.svg",
+        "imageAlt": "Vanhan tietokoneen näytöllä viivoilla toisiinsa yhdistettyjä pisteitä kuin verkko, edessä näppäimistö.",
         "explanation": "Berners-Lee työskenteli tutkimuskeskus CERNissä. Hän halusi, ettei keksintöä patentoitaisi, jotta kaikki voisivat käyttää sitä vapaasti."
       },
       {
@@ -2449,6 +2608,7 @@
         ],
         "correct": "Tšernobylissä",
         "imageUrl": "images/history/hist_9_53.svg",
+        "imageAlt": "Voimalaitos piippuineen kuusien keskellä, vieressä keltainen säteilyvaroitusmerkki.",
         "explanation": "Ydinvoimala sijaitsi Neuvostoliittoon kuuluneessa Ukrainassa. Radioaktiivista laskeumaa levisi myös Suomeen."
       },
       {
@@ -2462,6 +2622,7 @@
         ],
         "correct": "James Watson ja Francis Crick",
         "imageUrl": "images/history/hist_9_61.svg",
+        "imageAlt": "Pöydällä kierteinen kaksoisjuoste värikkäine poikkipuolineen, mikroskooppi ja koeputkia.",
         "explanation": "Rosalind Franklinin röntgenkuvat auttoivat ratkaisevasti löydössä. DNA sisältää eliöiden perimän eli ohjeet niiden rakentumiselle."
       },
       {
@@ -2475,6 +2636,7 @@
         ],
         "correct": "Polioon",
         "imageUrl": "images/history/hist_9_62.svg",
+        "imageAlt": "Pöydällä lääkepullo ja ruisku, vieressä vihreä kilpi, jossa on valkoinen rasti.",
         "explanation": "Polio halvaannutti vuosittain tuhansia lapsia. Salk ei patentoinut rokotettaan, jotta se olisi kaikkien saatavilla."
       },
       {
@@ -2488,6 +2650,7 @@
         ],
         "correct": "Tarranauhan",
         "imageUrl": "images/history/hist_9_63.svg",
+        "imageAlt": "Koiran turkkiin on tarttunut piikikkäitä kasvinsiemeniä, ja suurennuslasi näyttää pieniä koukkuja ja silmukoita.",
         "explanation": "Tarranauhassa pienet koukut tarttuvat silmukoihin. Luonnosta mallia ottavaa keksimistä kutsutaan biomimetiikaksi."
       },
       {
@@ -2501,6 +2664,7 @@
         ],
         "correct": "Aurinkokenno",
         "imageUrl": "images/history/hist_9_64.svg",
+        "imageAlt": "Aurinkoisella niityllä tummansinisiä paneeleita telineissä, taivaalla satelliitti.",
         "explanation": "Ensimmäiset aurinkokennot olivat kalliita ja niitä käytettiin satelliiteissa. Nykyään niitä näkee talojen katoilla myös Suomessa."
       },
       {
@@ -2514,6 +2678,7 @@
         ],
         "correct": "Mikrosiru",
         "imageUrl": "images/history/hist_9_65.svg",
+        "imageAlt": "Vihreällä piirilevyllä musta monijalkainen osa, jota tarkastellaan suurennuslasilla.",
         "explanation": "Mikrosiruja eli mikropiirejä on lähes kaikissa nykyisissä laitteissa, kuten puhelimissa, autoissa ja pesukoneissa."
       },
       {
@@ -2527,6 +2692,7 @@
         ],
         "correct": "Laser",
         "imageUrl": "images/history/hist_9_66.svg",
+        "imageAlt": "Pöydällä oleva laite lähettää ohuen punaisen valonsäteen pimeässä huoneessa maalitauluun.",
         "explanation": "Laseria käytetään esimerkiksi silmäleikkauksissa, viivakoodinlukijoissa ja valokuiduissa, jotka kuljettavat internetliikennettä."
       },
       {
@@ -2540,6 +2706,7 @@
         ],
         "correct": "Etelä-Afrikassa",
         "imageUrl": "images/history/hist_9_67.svg",
+        "imageAlt": "Leikkaussalissa valaisin leikkauspöydän yllä ja monitori, jonka näytöllä on sydän ja sykekäyrä.",
         "explanation": "Leikkauksen teki kirurgi Christiaan Barnard Kapkaupungissa. Nykyään sydämensiirtoja tehdään myös Suomessa."
       },
       {
@@ -2553,6 +2720,7 @@
         ],
         "correct": "Oranssikahvaiset sakset",
         "imageUrl": "images/history/hist_9_68.svg",
+        "imageAlt": "Pöydän ääressä leikataan paperiarkista muotoja, pöydälle on pudonnut pieniä paperinpaloja.",
         "explanation": "Ne olivat maailman ensimmäiset muovikahvaiset sakset. Oranssi väri oli sattumaa, mutta siitä tuli Fiskarsin tavaramerkki."
       },
       {
@@ -2566,6 +2734,7 @@
         ],
         "correct": "ARPANET",
         "imageUrl": "images/history/hist_9_69.svg",
+        "imageAlt": "Neljä vanhanaikaista tietokonelaitetta yhdistettyinä toisiinsa punaisilla katkoviivoilla.",
         "explanation": "ARPANET yhdisti aluksi neljä tietokonetta yliopistoissa ja tutkimuslaitoksissa Yhdysvalloissa. Siitä kasvoi vähitellen maailmanlaajuinen internet."
       },
       {
@@ -2579,6 +2748,7 @@
         ],
         "correct": "@-merkin eli at-merkin",
         "imageUrl": "images/history/hist_9_70.svg",
+        "imageAlt": "Vanhan tietokoneen vihreällä näytöllä kirjekuoren kuva, edessä näppäimistö.",
         "explanation": "Merkki erottaa käyttäjän nimen ja palvelimen nimen toisistaan. Suomessa sitä kutsutaan usein miukumauku- tai kissanhäntämerkiksi."
       },
       {
@@ -2592,6 +2762,7 @@
         ],
         "correct": "Viivakoodi",
         "imageUrl": "images/history/hist_9_71.svg",
+        "imageAlt": "Kaupan kassalla lukulaite, jonka punainen valo lukee pakkauksen mustavalkoisia raitoja.",
         "explanation": "Ensimmäinen viivakoodilla myyty tuote oli purukumipaketti. Viivakoodi nopeutti kassajonoja ja varastonhallintaa."
       },
       {
@@ -2605,6 +2776,7 @@
         ],
         "correct": "Ksylitoli",
         "imageUrl": "images/history/hist_9_72.svg",
+        "imageAlt": "Koivujen keskellä purukumipakkaus ja hymyilevä valkoinen hammas.",
         "explanation": "Turun yliopiston tutkimuksissa havaittiin, että ksylitoli vähentää reikiä hampaissa. Ksylitolia valmistetaan esimerkiksi koivusta."
       },
       {
@@ -2618,6 +2790,7 @@
         ],
         "correct": "Concorde",
         "imageUrl": "images/history/hist_9_73.svg",
+        "imageAlt": "Terävänokkainen kolmiosiipinen matkustajakone kiitää pilvien yllä.",
         "explanation": "Concorde lensi Lontoosta New Yorkiin noin kolmessa ja puolessa tunnissa. Liikenne lopetettiin vuonna 2003, koska lennot olivat kalliita."
       },
       {
@@ -2631,6 +2804,7 @@
         ],
         "correct": "Loviisassa",
         "imageUrl": "images/history/hist_9_53.svg",
+        "imageAlt": "Voimalaitos piippuineen kuusien keskellä, vieressä keltainen säteilyvaroitusmerkki.",
         "explanation": "Ydinvoima tuottaa sähköä ilman hiilidioksidipäästöjä. Nykyään Suomessa on ydinvoimaloita Loviisassa ja Olkiluodossa."
       },
       {
@@ -2644,6 +2818,7 @@
         ],
         "correct": "Apple ja IBM",
         "imageUrl": "images/history/hist_9_75.svg",
+        "imageAlt": "Pöydällä vanha kotitietokone vihreätekstisine näyttöineen, näppäimistö ja levyke.",
         "explanation": "Ennen tätä tietokoneet olivat suuria ja kalliita laitteita yliopistoissa ja suuryrityksissä. Kotitietokoneilla pelattiin, kirjoitettiin ja ohjelmoitiin."
       },
       {
@@ -2657,6 +2832,7 @@
         ],
         "correct": "Ensimmäinen koeputkihedelmöityksellä alkunsa saanut lapsi",
         "imageUrl": "images/history/hist_9_76.svg",
+        "imageAlt": "Laboratoriopöydällä mikroskooppi ja petrimalja, vieressä suurennettu pyöreä solu ja ohut neula.",
         "explanation": "Koeputkihedelmöityksessä munasolu hedelmöitetään laboratoriossa. Menetelmän avulla on syntynyt miljoonia lapsia."
       },
       {
@@ -2670,6 +2846,7 @@
         ],
         "correct": "Langattoman sykemittarin",
         "imageUrl": "images/history/hist_9_77.svg",
+        "imageAlt": "Hiihtäjä ladulla kuusien keskellä, vieressä suurennettu rannelaite, jonka näytöllä on sydän ja käyrä.",
         "explanation": "Sykemittarin keksiminen sai alkunsa Oulun yliopistosta ja hiihtovalmentajien tarpeista. Nykyään syke mitataan monella urheilukellolla."
       },
       {
@@ -2683,6 +2860,7 @@
         ],
         "correct": "CD-levy",
         "imageUrl": "images/history/hist_9_78.svg",
+        "imageAlt": "Kiiltävä sateenkaarenvärinen pyöreä levy, johon pieni laite osoittaa punaisen valonsäteen.",
         "explanation": "CD-levyllä ääni ei kulunut soitettaessa, toisin kuin vinyylilevyllä. Myöhemmin musiikin kuuntelu siirtyi suoratoistopalveluihin."
       },
       {
@@ -2696,6 +2874,7 @@
         ],
         "correct": "Tetris",
         "imageUrl": "images/history/hist_9_79.svg",
+        "imageAlt": "Pelikonsolin näytöllä putoava violetti palikka ja värikkäitä palikoita pinottuna riveiksi.",
         "explanation": "Tetriksen keksi tietokonetutkija Aleksei Pažitnov. Peli levisi myöhemmin lähes kaikille pelikoneille ja puhelimille."
       },
       {
@@ -2709,6 +2888,7 @@
         ],
         "correct": "IRC:n",
         "imageUrl": "images/history/hist_9_80.svg",
+        "imageAlt": "Kaksi tietokonetta pöydällä johdolla yhdistettyinä, niiden yllä puhekuplat.",
         "explanation": "IRC eli Internet Relay Chat oli yksi ensimmäisistä reaaliaikaisista verkkokeskustelupalveluista. Sitä käytettiin ympäri maailmaa."
       },
       {
@@ -2722,6 +2902,7 @@
         ],
         "correct": "Hubble",
         "imageUrl": "images/history/hist_9_81.svg",
+        "imageAlt": "Lieriömäinen teleskooppi aurinkopaneeleineen kiertää Maata, taustalla spiraaligalaksi.",
         "explanation": "Avaruudessa ilmakehä ei sumenna kuvia. Hubblen kuvat ovat paljastaneet esimerkiksi kaukaisia galakseja ja tähtien syntyä."
       },
       {
@@ -2735,6 +2916,7 @@
         ],
         "correct": "Suomessa",
         "imageUrl": "images/history/hist_9_82.svg",
+        "imageAlt": "Suuri antennillinen näppäinpuhelin lähettää signaalia, taustalla mastotorni ja lumisia kuusia.",
         "explanation": "Puhelun soitti pääministeri Harri Holkeri. GSM-tekniikka teki matkapuhelimista digitaalisia ja mahdollisti myöhemmin tekstiviestit."
       },
       {
@@ -2748,6 +2930,7 @@
         ],
         "correct": "Linuxin",
         "imageUrl": "images/history/hist_9_83.svg",
+        "imageAlt": "Hämärässä huoneessa palvelinkaappeja ja tietokone, jonka näytöllä on vihreää komentoriviä.",
         "explanation": "Linux on avointa lähdekoodia, eli kuka tahansa saa käyttää ja parantaa sitä. Linux pyörittää nykyään esimerkiksi suurinta osaa maailman palvelimista ja Android-puhelimia."
       },
       {
@@ -2761,6 +2944,7 @@
         ],
         "correct": "Litiumioniakku",
         "imageUrl": "images/history/hist_9_84.svg",
+        "imageAlt": "Suuri vihreä salamasymbolilla merkitty virtalähde johdolla puhelimeen, vieressä sininen henkilöauto.",
         "explanation": "Litiumioniakku on kevyt ja sen voi ladata satoja kertoja. Sen kehittäjät saivat Nobelin palkinnon vuonna 2019."
       },
       {
@@ -2774,6 +2958,7 @@
         ],
         "correct": "SSH:n",
         "imageUrl": "images/history/hist_9_85.svg",
+        "imageAlt": "Kaksi tietokonetta yhdistettyinä katkoviivalla, jonka keskellä on suuri riippulukko.",
         "explanation": "SSH salaa tietokoneiden välisen yhteyden, jotta salasanoja ei voi urkkia verkosta. Sitä käytetään yhä kaikkialla maailmassa."
       },
       {
@@ -2787,6 +2972,7 @@
         ],
         "correct": "Dolly-lammas",
         "imageUrl": "images/history/hist_9_86.svg",
+        "imageAlt": "Laboratoriossa mikroskooppi, petrimalja ja ohut pipetti, jolla siirretään solua.",
         "explanation": "Dolly syntyi Skotlannissa ja oli geneettisesti samanlainen kuin lammas, jonka solusta se luotiin. Kloonaus herätti paljon eettistä keskustelua."
       },
       {
@@ -2800,6 +2986,7 @@
         ],
         "correct": "Deep Blue",
         "imageUrl": "images/history/hist_9_87.svg",
+        "imageAlt": "Shakkilauta nappuloineen pöydällä ja vieressä suuri merkkivalojen täyttämä tietokonekaappi.",
         "explanation": "Voitto oli merkkipaalu tekoälyn historiassa. Nykyään tekoäly osaa myös esimerkiksi tunnistaa kuvia ja kirjoittaa tekstiä."
       },
       {
@@ -2813,6 +3000,7 @@
         ],
         "correct": "Kansainvälinen avaruusasema ISS",
         "imageUrl": "images/history/hist_9_88.svg",
+        "imageAlt": "Maata kiertävä rakennelma, jossa on keskusosa ja useita kultaisia aurinkopaneeleita.",
         "explanation": "ISS kiertää Maan noin puolessatoista tunnissa. Siellä on asunut astronautteja yhtäjaksoisesti vuodesta 2000."
       },
       {
@@ -2826,6 +3014,7 @@
         ],
         "correct": "Wikipedia",
         "imageUrl": "images/history/hist_9_89.svg",
+        "imageAlt": "Kannettavan tietokoneen näytöllä tekstiä ja kuva, ympärillä neljä eriväristä kynää.",
         "explanation": "Kuka tahansa voi muokata Wikipediaa. Suomenkielinen Wikipedia on yksi suurimmista pienen kielen Wikipedioista."
       },
       {
@@ -2839,6 +3028,7 @@
         ],
         "correct": "Ihmisen genomiprojekti",
         "imageUrl": "images/history/hist_9_90.svg",
+        "imageAlt": "Värikäs kierteinen kaksoisjuoste, jonka säikeiden välissä on värillisiä poikkipuolia.",
         "explanation": "Perimän kartoitus auttaa ymmärtämään perinnöllisiä sairauksia ja kehittämään uusia hoitoja."
       },
       {
@@ -2852,6 +3042,7 @@
         ],
         "correct": "Marsin",
         "imageUrl": "images/history/hist_9_91.svg",
+        "imageAlt": "Kuusipyöräinen tutkimusajoneuvo kameramastoineen punaisella kivisellä maaperällä.",
         "explanation": "Mönkijöitä ohjataan Maasta, ja viesti kulkee perille useissa minuuteissa. Ne ovat löytäneet todisteita siitä, että Marsissa on joskus virrannut vettä."
       },
       {
@@ -2865,6 +3056,7 @@
         ],
         "correct": "iPhone",
         "imageUrl": "images/history/hist_9_92.svg",
+        "imageAlt": "Sormi koskettaa puhelimen näyttöä, jolla on värikkäitä sovelluskuvakkeita.",
         "explanation": "Älypuhelimessa on puhelin, kamera, nettiselain ja sovelluskauppa samassa laitteessa. Älypuhelimet muuttivat tapaa, jolla ihmiset viestivät ja viettävät aikaa."
       },
       {
@@ -2878,6 +3070,7 @@
         ],
         "correct": "Angry Birds",
         "imageUrl": "images/history/hist_9_93.svg",
+        "imageAlt": "Puhelimen näytöllä ritsa, josta punainen pallo lentää kaarena kohti puista rakennelmaa.",
         "explanation": "Pelissä linnut lingotaan rakennelmiin. Angry Birdsistä tehtiin myöhemmin myös elokuvia ja leluja."
       },
       {
@@ -2891,6 +3084,7 @@
         ],
         "correct": "Sijainnin selvittämiseen kartalla",
         "imageUrl": "images/history/hist_9_94.svg",
+        "imageAlt": "Kolme satelliittia taivaalla, ja niistä johtavat katkoviivat nurmikolla olevaan puhelimeen.",
         "explanation": "Puhelin laskee sijaintinsa useiden satelliittien signaaleista. Tarkka paikannus edellyttää Einsteinin suhteellisuusteorian huomioimista."
       },
       {
@@ -2904,6 +3098,7 @@
         ],
         "correct": "Marimekon",
         "imageUrl": "images/history/hist_9_95.svg",
+        "imageAlt": "Huoneessa kuosiluonnoksia seinällä, pöydällä kuviollinen liina ja sakset, vieressä kangasrullia ja ihminen.",
         "explanation": "Maija Isolan suunnittelemat isot kukat tunnetaan ympäri maailmaa. Suomalainen muotoilu tunnetaan laajalti maailmalla."
       },
       {
@@ -2917,6 +3112,7 @@
         ],
         "correct": "Moottorikelkka",
         "imageUrl": "images/history/hist_9_96.svg",
+        "imageAlt": "Lumisessa maisemassa kaksi poroa ja perinneasuinen ihminen, lumessa leveä ura, jonka päässä pöllyää lunta.",
         "explanation": "Ennen moottorikelkkoja porot ja hiihtäminen olivat pohjoisen talviliikkumisen tärkeimmät keinot. Kelkka helpotti esimerkiksi poronhoitoa."
       },
       {
@@ -2930,6 +3126,7 @@
         ],
         "correct": "Avaruussukkula",
         "imageUrl": "images/history/hist_9_97.svg",
+        "imageAlt": "Avaruusaluksen avoimesta lastiruumasta robottikäsi nostaa teleskooppia Maan yllä.",
         "explanation": "Sukkula laukaistiin raketin tavoin, mutta se laskeutui kiitoradalle kuin lentokone. Sukkuloilla vietiin avaruuteen muun muassa Hubble-teleskooppi."
       },
       {
@@ -2943,6 +3140,7 @@
         ],
         "correct": "Hiiren",
         "imageUrl": "images/history/hist_9_98.svg",
+        "imageAlt": "Henkilö liikuttaa pöydällä pientä laitetta, jolla hän ohjaa osoitinta vanhan tietokoneen näytöllä.",
         "explanation": "Ensimmäinen hiiri oli puulaatikko, jonka alla oli kaksi metallirullaa. Nimen se sai johdostaan, joka muistutti häntää."
       },
       {
@@ -2956,6 +3154,7 @@
         ],
         "correct": "Taskulaskin",
         "imageUrl": "images/history/hist_9_99.svg",
+        "imageAlt": "Pöydällä numeroita ja merkkejä paperilla, viivain ja helmitaulu sekä takin taskusta pilkistävä pieni näytöllinen laite.",
         "explanation": "Ennen taskulaskimia laskettiin päässä, paperilla tai laskutikulla. Ensimmäiset taskulaskimet maksoivat paljon."
       },
       {
@@ -2969,6 +3168,7 @@
         ],
         "correct": "Walkmanin",
         "imageUrl": "images/history/hist_9_100.svg",
+        "imageAlt": "Puistossa kävelevä nuori kuuntelee kuulokkeilla musiikkia vyöllä olevasta pienestä laitteesta.",
         "explanation": "Walkmanin ansiosta omaa musiikkia pystyi kuuntelemaan kasetilta kuulokkeilla vaikka kävellessä. Se oli nykyisten musiikkipalveluiden kaukainen edeltäjä."
       },
       {
@@ -2982,6 +3182,7 @@
         ],
         "correct": "Sydämentahdistin",
         "imageUrl": "images/history/hist_9_101.svg",
+        "imageAlt": "Sydän, johon on johdolla kytketty pieni metallikotelo, alla näytöllä sykekäyrä.",
         "explanation": "Tahdistin antaa sydämelle pieniä sähköimpulsseja, jos se lyö liian hitaasti. Nykyiset tahdistimet ovat pienempiä kuin tulitikkurasia."
       },
       {
@@ -2995,6 +3196,7 @@
         ],
         "correct": "Magneettikuvauksella",
         "imageUrl": "images/history/hist_9_102.svg",
+        "imageAlt": "Lääkäri osoittaa näytöllä olevia aivokuvia, vieressä hevosenkengän muotoinen magneetti.",
         "explanation": "Magneettikuvauksella nähdään tarkasti esimerkiksi aivot ja nivelet. Kuvauksen aikana laite pitää kovaa kolinaa."
       },
       {
@@ -3008,6 +3210,7 @@
         ],
         "correct": "Tekstiviesti",
         "imageUrl": "images/history/hist_9_103.svg",
+        "imageAlt": "Kaksi kännykkää, joiden välillä lentää kirjekuori, keskellä koristeltu joulukuusi lahjoineen.",
         "explanation": "Ensimmäinen tekstiviesti toivotti hyvää joulua. Viestin pituus rajattiin 160 merkkiin, ja suomalaisista tuli innokkaita tekstaajia."
       },
       {
@@ -3021,6 +3224,7 @@
         ],
         "correct": "Google",
         "imageUrl": "images/history/hist_9_104.svg",
+        "imageAlt": "Henkilö tietokoneen ääressä, näytöllä hakukenttä ja suurennuslasi, vieressä toisiinsa yhdistettyjä asiakirjoja.",
         "explanation": "Larry Page ja Sergey Brin kehittivät sen opiskellessaan. Hakukone järjesti sivut sen mukaan, kuinka moni muu sivu linkitti niihin."
       },
       {
@@ -3034,6 +3238,7 @@
         ],
         "correct": "Soitti puhelun kädessä pidettävällä matkapuhelimella",
         "imageUrl": "images/history/hist_9_105.svg",
+        "imageAlt": "Kaupungin kadulla puvussa oleva mies pitää suurta laitetta korvallaan, ohikulkija ihmettelee ja taksi ajaa ohi.",
         "explanation": "Ensimmäinen kännykkä painoi yli kilon, ja sen akulla jaksoi puhua noin puoli tuntia. Akun lataaminen kesti kymmenen tuntia."
       },
       {
@@ -3047,6 +3252,7 @@
         ],
         "correct": "Supercell",
         "imageUrl": "images/history/hist_9_106.svg",
+        "imageAlt": "Kädet pitelevät tablettia, jonka näytöllä on kylä taloineen, soturihahmoja ja kultakolikoita.",
         "explanation": "Supercell perustettiin Helsingissä vuonna 2010. Suomalaiset peliyhtiöt ovat tehneet pelejä, joita pelataan ympäri maailmaa."
       },
       {
@@ -3060,6 +3266,7 @@
         ],
         "correct": "Sähköautot",
         "imageUrl": "images/history/hist_9_107.svg",
+        "imageAlt": "Sininen henkilöauto on kytketty johdolla latausasemaan, taustalla tuulivoimala ja aurinko.",
         "explanation": "Sähköautoja kokeiltiin jo 1800-luvulla, mutta akut olivat silloin liian heikkoja. Sähköauto ei tuota pakokaasuja ajaessaan."
       },
       {
@@ -3073,6 +3280,7 @@
         ],
         "correct": "3D-tulostin",
         "imageUrl": "images/history/hist_9_108.svg",
+        "imageAlt": "Tietokoneen näytöllä verkkomainen malli, vieressä laite rakentaa oranssia esinettä kerros kerrallaan.",
         "explanation": "3D-tulostimella voidaan tehdä muovista leluja, varaosia ja jopa lääketieteen apuvälineitä. Monissa kouluissakin on nykyään 3D-tulostin."
       },
       {
@@ -3086,6 +3294,7 @@
         ],
         "correct": "Ernő Rubik",
         "imageUrl": "images/history/hist_9_109.svg",
+        "imageAlt": "Piirustustelineellä kuution luonnos ja sen vieressä suuri kuusivärinen ruudukkokuutio.",
         "explanation": "Kuution sivuja voi kääntää yli 43 triljoonaan eri asentoon. Nopeimmat ratkaisijat saavat sen järjestykseen alle viidessä sekunnissa."
       },
       {
@@ -3099,6 +3308,7 @@
         ],
         "correct": "CRISPR",
         "imageUrl": "images/history/hist_9_110.svg",
+        "imageAlt": "Punaiset sakset leikkaavat värikästä kierteistä kaksoisjuostetta, alla irrotettu pätkä.",
         "explanation": "Emmanuelle Charpentier ja Jennifer Doudna kehittivät tavan muuttaa DNA:ta tarkasti. Menetelmää tutkitaan esimerkiksi perinnöllisten sairauksien hoidossa."
       },
       {
@@ -3112,6 +3322,7 @@
         ],
         "correct": "mRNA-rokote",
         "imageUrl": "images/history/hist_9_111.svg",
+        "imageAlt": "Ruisku ja lääkepullo, vieressä suurennettu solu, jonka sisällä on vihreä juoste, sekä piikikäs virus.",
         "explanation": "mRNA-rokote antaa elimistölle ohjeen, jonka avulla se oppii tunnistamaan viruksen. Rokotteita voitiin kehittää ennätysnopeasti."
       },
       {
@@ -3125,6 +3336,7 @@
         ],
         "correct": "ChatGPT",
         "imageUrl": "images/history/hist_9_112.svg",
+        "imageAlt": "Henkilö kannettavan tietokoneen ääressä, näytöllä keskusteluikkuna ja ympärillä puhekuplia.",
         "explanation": "Kielimallit oppivat valtavasta määrästä tekstiä. Ne voivat auttaa kirjoittamisessa ja opiskelussa, mutta ne voivat myös erehtyä, joten tiedot kannattaa tarkistaa."
       },
       {
@@ -3138,6 +3350,7 @@
         ],
         "correct": "James Webb",
         "imageUrl": "images/history/hist_9_113.svg",
+        "imageAlt": "Avaruudessa teleskooppi, jonka peili koostuu kultaisista kuusikulmioista suuren violetin suojan päällä.",
         "explanation": "James Webb näkee infrapunavaloa ja kuvaa galakseja, jotka syntyivät pian maailmankaikkeuden alun jälkeen. Sen peili on kullattu."
       },
       {
@@ -3151,6 +3364,7 @@
         ],
         "correct": "KONE",
         "imageUrl": "images/history/hist_9_114.svg",
+        "imageAlt": "Kerrostalon kuilussa kulkee vaijereiden varassa kori matkustajineen, katolla kasveja ja ympärillä taloja.",
         "explanation": "KONE on yksi maailman suurimmista hissi- ja liukuporrasyhtiöistä. KONEen hissit ja liukuportaat kuljettavat päivittäin yli kaksi miljardia ihmistä."
       }
     ]
