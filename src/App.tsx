@@ -13,7 +13,15 @@ type Question = {
   explanation?: string;
 };
 
-type Grade = '6' | '7' | '8' | '9' | 'all';
+type Grade = '6' | '7' | '8' | '9' | 'all' | 'fi';
+
+// Suomi-erikoiskierroksen kysymykset: suomalaiset keksinnöt ja innovaatiot
+const finnishIds = new Set([
+  'hist_6_42', 'hist_6_52', 'hist_6_81', 'hist_7_25', 'hist_7_51', 'hist_7_70', 'hist_7_77', 'hist_7_82',
+  'hist_7_105', 'hist_8_71', 'hist_8_72', 'hist_8_80', 'hist_8_82', 'hist_8_83', 'hist_8_94', 'hist_8_108',
+  'hist_8_116', 'hist_9_29', 'hist_9_68', 'hist_9_72', 'hist_9_74', 'hist_9_77', 'hist_9_80', 'hist_9_82',
+  'hist_9_83', 'hist_9_85', 'hist_9_93', 'hist_9_95', 'hist_9_103', 'hist_9_106', 'hist_9_114'
+]);
 type Mode = 'quiz' | 'timeline';
 
 type Result = {
@@ -40,7 +48,8 @@ const gradeLabels: Record<Grade, string> = {
   '7': '7. luokka',
   '8': '8. luokka',
   '9': '9. luokka',
-  all: 'Kaikki luokat'
+  all: 'Kaikki luokat',
+  fi: 'Suomi-kierros'
 };
 
 // Kunkin luokan aikakausi, näytetään valintanapissa
@@ -49,7 +58,8 @@ const gradeEras: Record<Grade, string> = {
   '7': '1600–1800-luku',
   '8': '1900–1950',
   '9': '1950–nykypäivä',
-  all: 'Koko aikajana'
+  all: 'Koko aikajana',
+  fi: 'Suomalaiset keksinnöt'
 };
 
 const modeLabels: Record<Mode, { label: string; info: string }> = {
@@ -58,18 +68,23 @@ const modeLabels: Record<Mode, { label: string; info: string }> = {
 };
 
 // Aikajanakorttien vuosien vähimmäisero, jotta järjestys ei ole arvailua
-const timelineGap: Record<Grade, number> = { '6': 15, '7': 4, '8': 2, '9': 2, all: 25 };
+const timelineGap: Record<Grade, number> = { '6': 15, '7': 4, '8': 2, '9': 2, all: 25, fi: 3 };
 
 function questionsForGrade(grade: Grade): Question[] {
   const byGrade = questions.history as Record<string, Question[]>;
   if (grade === 'all') {
     return Object.values(byGrade).flat();
   }
+  if (grade === 'fi') {
+    return Object.values(byGrade).flat().filter((q) => finnishIds.has(q.id));
+  }
   return byGrade[grade] ?? [];
 }
 
 function eventsForGrade(grade: Grade): TimelineEvent[] {
-  return grade === 'all' ? timelineEvents : timelineEvents.filter((e) => e.grade === grade);
+  if (grade === 'all') return timelineEvents;
+  if (grade === 'fi') return timelineEvents.filter((e) => finnishIds.has(e.id));
+  return timelineEvents.filter((e) => e.grade === grade);
 }
 
 const forbiddenNames = ['pippeli', 'pillu', 'paska', 'perse', 'kyrpä', 'huora'];
@@ -332,7 +347,7 @@ function App() {
             </label>
             <fieldset className="grade-picker">
               <legend>Pelimuoto</legend>
-              <div className="grade-options">
+              <div className="grade-options modes">
                 {(Object.keys(modeLabels) as Mode[]).map((key) => (
                   <button
                     key={key}
@@ -548,7 +563,7 @@ function App() {
                   <tr key={`${entry.name}-${index}`}>
                     <td>{entry.name}</td>
                     <td>
-                      {entry.grade === 'all' ? 'Kaikki' : entry.grade ? `${entry.grade}.` : '6–7'}
+                      {entry.grade === 'all' ? 'Kaikki' : entry.grade === 'fi' ? 'Suomi' : entry.grade ? `${entry.grade}.` : '6–7'}
                       {entry.mode === 'timeline' ? ' · aikajana' : ''}
                     </td>
                     <td>{entry.score}</td>

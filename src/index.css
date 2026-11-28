@@ -153,7 +153,7 @@ select {
 
 .grade-options {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.6rem;
 }
 
@@ -445,4 +445,14 @@ tbody tr:nth-child(odd) {
   font-size: 0.82rem;
   font-weight: 600;
   color: #4338ca;
+}
+
+.grade-options.modes {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 520px) {
+  .grade-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
