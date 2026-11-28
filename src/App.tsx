@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import questions from './data/questions';
+import { timelineEvents, type TimelineEvent } from './data/timeline';
 
 type Subject = 'history';
 type Question = {
@@ -13,11 +14,13 @@ type Question = {
 };
 
 type Grade = '6' | '7' | '8' | '9' | 'all';
+type Mode = 'quiz' | 'timeline';
 
 type Result = {
   name: string;
   subject: Subject;
   grade?: Grade;
+  mode?: Mode;
   score: number;
   total: number;
   date: string;
@@ -25,6 +28,10 @@ type Result = {
 
 const LOCAL_STORAGE_KEY = 'historia-visailu-tulokset';
 const QUESTIONS_PER_ROUND = 10;
+// Aikajanapelissä on 4 tehtävää, joissa kussakin 5 korttia (5 p / oikein sijoitettu kortti = 100 p)
+const TIMELINE_PUZZLES = 4;
+const TIMELINE_CARDS = 5;
+const TIMELINE_POINTS = 5;
 // Luokka on valittavissa vasta, kun sille on tarpeeksi kysymyksiä
 const MIN_QUESTIONS = 5;
 
@@ -36,6 +43,14 @@ const gradeLabels: Record<Grade, string> = {
   all: 'Kaikki luokat'
 };
 
+const modeLabels: Record<Mode, { label: string; info: string }> = {
+  quiz: { label: 'Visailu', info: 'Monivalintakysymykset' },
+  timeline: { label: 'Aikajana', info: 'Järjestä keksinnöt' }
+};
+
+// Aikajanakorttien vuosien vähimmäisero, jotta järjestys ei ole arvailua
+const timelineGap: Record<Grade, number> = { '6': 15, '7': 4, '8': 2, '9': 2, all: 25 };
+
 function questionsForGrade(grade: Grade): Question[] {
   const byGrade = questions.history as Record<string, Question[]>;
   if (grade === 'all') {
@@ -43,6 +58,11 @@ function questionsForGrade(grade: Grade): Question[] {
   }
   return byGrade[grade] ?? [];
 }
+
+function eventsForGrade(grade: Grade): TimelineEvent[] {
+  return grade === 'all' ? timelineEvents : timelineEvents.filter((e) => e.grade === grade);
+}
+
 const forbiddenNames = ['pippeli', 'pillu', 'paska', 'perse', 'kyrpä', 'huora'];
 
 const subjectMeta: Record<Subject, { label: string; description: string }> = {
@@ -70,6 +90,35 @@ function shuffle<T>(items: T[]) {
   return result;
 }
 
+function withShuffledOptions(list: Question[]) {
+  return list.map((q) => ({ ...q, options: shuffle(q.options) }));
+}
+
+// Arvo aikajanatehtävät: kortit eivät toistu ja vuosien välillä on riittävä ero
+function makeTimelinePuzzles(grade: Grade): TimelineEvent[][] {
+  const gap = timelineGap[grade];
+  const used = new Set<string>();
+  const puzzles: TimelineEvent[][] = [];
+  for (let p = 0; p < TIMELINE_PUZZLES; p++) {
+    const picked: TimelineEvent[] = [];
+    // Ensin vain käyttämättömistä korteista, tarvittaessa myös jo nähdyistä
+    for (const allowUsed of [false, true]) {
+      for (const event of shuffle(eventsForGrade(grade))) {
+        if (picked.length === TIMELINE_CARDS) break;
+        if ((!allowUsed && used.has(event.id)) || picked.includes(event)) continue;
+        if (picked.every((other) => Math.abs(other.year - event.year) >= gap)) picked.push(event);
+      }
+    }
+    if (picked.length < 2) break;
+    picked.forEach((e) => used.add(e.id));
+    // Varmista, ettei tehtävä ala valmiiksi oikeassa järjestyksessä
+    let order = shuffle(picked);
+    while (order.every((e, i) => i === 0 || order[i - 1].year < e.year)) order = shuffle(picked);
+    puzzles.push(order);
+  }
+  return puzzles;
+}
+
 function loadResults(): Result[] {
   try {
     const stored = localStorage.getItem(LOCAL_STORAGE_KEY);
@@ -83,18 +132,29 @@ function loadResults(): Result[] {
 function App() {
   const [name, setName] = useState('');
   const [grade, setGrade] = useState<Grade>('6');
+  const [mode, setMode] = useState<Mode>('quiz');
   const subject: Subject = 'history';
-  const [step, setStep] = useState<'start' | 'quiz' | 'finished'>('start');
+  const [step, setStep] = useState<'start' | 'quiz' | 'timeline' | 'finished'>('start');
+  const [results, setResults] = useState<Result[]>(loadResults);
+  const [nameError, setNameError] = useState<string | null>(null);
+  const [score, setScore] = useState(0);
+  const [maxScore, setMaxScore] = useState(0);
+
+  // Visailu
   const [gameQuestions, setGameQuestions] = useState<Question[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selected, setSelected] = useState<string | null>(null);
-  const [score, setScore] = useState(0);
-  const [results, setResults] = useState<Result[]>(loadResults);
   const [showAnswer, setShowAnswer] = useState(false);
-  const [nameError, setNameError] = useState<string | null>(null);
+  const [wrongQuestions, setWrongQuestions] = useState<Question[]>([]);
+  const [isReview, setIsReview] = useState(false);
+
+  // Aikajana
+  const [puzzles, setPuzzles] = useState<TimelineEvent[][]>([]);
+  const [puzzleIndex, setPuzzleIndex] = useState(0);
+  const [order, setOrder] = useState<TimelineEvent[]>([]);
+  const [checked, setChecked] = useState(false);
 
   const question = gameQuestions[currentIndex];
-  const progress = `${currentIndex + 1} / ${gameQuestions.length}`;
   const correctAnswer = question?.correct;
 
   useEffect(() => {
@@ -109,6 +169,21 @@ function App() {
     () => [...results].sort((a, b) => b.score - a.score).slice(0, 5),
     [results]
   );
+
+  const sortedOrder = useMemo(() => [...order].sort((a, b) => a.year - b.year), [order]);
+
+  const saveResult = (finalScore: number, total: number) => {
+    const newResult: Result = {
+      name: name.trim(),
+      subject: 'history',
+      grade,
+      mode,
+      score: finalScore,
+      total,
+      date: new Date().toLocaleDateString('fi-FI'),
+    };
+    setResults((prev) => [newResult, ...prev]);
+  };
 
   const handleStart = () => {
     const trimmedName = name.trim();
@@ -126,19 +201,39 @@ function App() {
       return;
     }
     setNameError(null);
-    const newGameQuestions = shuffle(availableQuestions)
-      .slice(0, Math.min(QUESTIONS_PER_ROUND, availableQuestions.length))
-      .map((question) => ({
-        ...question,
-        options: shuffle(question.options)
-      }));
-    setGameQuestions(newGameQuestions);
-    setStep('quiz');
-    setCurrentIndex(0);
     setScore(0);
+    setIsReview(false);
+    setWrongQuestions([]);
+
+    if (mode === 'timeline') {
+      const newPuzzles = makeTimelinePuzzles(grade);
+      setPuzzles(newPuzzles);
+      setPuzzleIndex(0);
+      setOrder(newPuzzles[0]);
+      setChecked(false);
+      setMaxScore(newPuzzles.reduce((sum, p) => sum + p.length * TIMELINE_POINTS, 0));
+      setStep('timeline');
+      return;
+    }
+    const newGameQuestions = withShuffledOptions(
+      shuffle(availableQuestions).slice(0, Math.min(QUESTIONS_PER_ROUND, availableQuestions.length))
+    );
+    startQuiz(newGameQuestions, false);
+  };
+
+  const startQuiz = (list: Question[], review: boolean) => {
+    setGameQuestions(list);
+    setIsReview(review);
+    setWrongQuestions([]);
+    setMaxScore(list.length * 10);
+    setScore(0);
+    setCurrentIndex(0);
     setSelected(null);
     setShowAnswer(false);
+    setStep('quiz');
   };
+
+  const startReview = () => startQuiz(withShuffledOptions(shuffle(wrongQuestions)), true);
 
   const submitAnswer = (answer: string) => {
     if (showAnswer) return;
@@ -146,6 +241,8 @@ function App() {
     setShowAnswer(true);
     if (answer === correctAnswer) {
       setScore((prev) => prev + 10);
+    } else {
+      setWrongQuestions((prev) => [...prev, question]);
     }
   };
 
@@ -157,15 +254,33 @@ function App() {
       setCurrentIndex(currentIndex + 1);
       return;
     }
-    const newResult: Result = {
-      name: name.trim(),
-      subject: 'history',
-      grade,
-      score,
-      total: gameQuestions.length * 10,
-      date: new Date().toLocaleDateString('fi-FI'),
-    };
-    setResults((prev) => [newResult, ...prev]);
+    // Kertauskierroksen tulosta ei tallenneta tulostaululle
+    if (!isReview) saveResult(score, gameQuestions.length * 10);
+    setStep('finished');
+  };
+
+  const moveCard = (index: number, delta: number) => {
+    const target = index + delta;
+    if (checked || target < 0 || target >= order.length) return;
+    const next = [...order];
+    [next[index], next[target]] = [next[target], next[index]];
+    setOrder(next);
+  };
+
+  const checkTimeline = () => {
+    const correctCount = order.filter((e, i) => e.id === sortedOrder[i].id).length;
+    setScore((prev) => prev + correctCount * TIMELINE_POINTS);
+    setChecked(true);
+  };
+
+  const nextPuzzle = () => {
+    if (puzzleIndex + 1 < puzzles.length) {
+      setPuzzleIndex(puzzleIndex + 1);
+      setOrder(puzzles[puzzleIndex + 1]);
+      setChecked(false);
+      return;
+    }
+    saveResult(score, maxScore);
     setStep('finished');
   };
 
@@ -176,7 +291,12 @@ function App() {
     setScore(0);
     setSelected(null);
     setShowAnswer(false);
+    setWrongQuestions([]);
+    setIsReview(false);
   };
+
+  const imageSrc = (url: string) => `${import.meta.env.BASE_URL}${url}`;
+  const timelineCorrect = order.filter((e, i) => e.id === sortedOrder[i]?.id).length;
 
   return (
     <div className="app-shell">
@@ -202,10 +322,27 @@ function App() {
               />
             </label>
             <fieldset className="grade-picker">
+              <legend>Pelimuoto</legend>
+              <div className="grade-options">
+                {(Object.keys(modeLabels) as Mode[]).map((key) => (
+                  <button
+                    key={key}
+                    type="button"
+                    className={`grade-option ${mode === key ? 'selected' : ''}`}
+                    aria-pressed={mode === key}
+                    onClick={() => setMode(key)}
+                  >
+                    <span className="grade-option-label">{modeLabels[key].label}</span>
+                    <span className="grade-option-count">{modeLabels[key].info}</span>
+                  </button>
+                ))}
+              </div>
+            </fieldset>
+            <fieldset className="grade-picker">
               <legend>Luokka</legend>
               <div className="grade-options">
                 {(Object.keys(gradeLabels) as Grade[]).map((key) => {
-                  const count = questionsForGrade(key).length;
+                  const count = mode === 'timeline' ? eventsForGrade(key).length : questionsForGrade(key).length;
                   const available = count >= MIN_QUESTIONS;
                   return (
                     <button
@@ -217,7 +354,9 @@ function App() {
                       onClick={() => setGrade(key)}
                     >
                       <span className="grade-option-label">{gradeLabels[key]}</span>
-                      <span className="grade-option-count">{available ? `${count} kysymystä` : 'tulossa'}</span>
+                      <span className="grade-option-count">
+                        {available ? `${count} ${mode === 'timeline' ? 'tapahtumaa' : 'kysymystä'}` : 'tulossa'}
+                      </span>
                     </button>
                   );
                 })}
@@ -225,18 +364,24 @@ function App() {
             </fieldset>
             {nameError && <p className="error-message">{nameError}</p>}
             <button className="primary" onClick={handleStart} disabled={!name.trim()}>
-              Aloita testi
+              Aloita {mode === 'timeline' ? 'aikajana' : 'testi'}
             </button>
-            <p className="hint">Jokaisella kierroksella on {QUESTIONS_PER_ROUND} satunnaista kysymystä valitun luokan aikakauden keksinnöistä.</p>
+            <p className="hint">
+              {mode === 'timeline'
+                ? `Aikajanalla järjestät ${TIMELINE_PUZZLES} kertaa ${TIMELINE_CARDS} keksintöä vanhimmasta uusimpaan.`
+                : `Jokaisella kierroksella on ${QUESTIONS_PER_ROUND} satunnaista kysymystä valitun luokan aikakauden keksinnöistä.`}
+            </p>
           </section>
         </main>
       )}
 
-      {step === 'quiz' && (
+      {step === 'quiz' && question && (
         <main className="card quiz-card">
           <div className="quiz-header">
             <div>
-              <p className="eyebrow">{progress}</p>
+              <p className="eyebrow">
+                {isReview ? 'Kertaus · ' : ''}{currentIndex + 1} / {gameQuestions.length}
+              </p>
               <h2>{question.question}</h2>
             </div>
             <div className="score-badge">Pisteet: {score}</div>
@@ -246,7 +391,7 @@ function App() {
             <div className="question-image-wrapper">
               <img
                 className="question-image"
-                src={`${import.meta.env.BASE_URL}${question.imageUrl}`}
+                src={imageSrc(question.imageUrl)}
                 alt={question.imageAlt ?? 'Aiheeseen liittyvä kuva'}
               />
             </div>
@@ -285,11 +430,98 @@ function App() {
         </main>
       )}
 
+      {step === 'timeline' && (
+        <main className="card quiz-card">
+          <div className="quiz-header">
+            <div>
+              <p className="eyebrow">Aikajana {puzzleIndex + 1} / {puzzles.length}</p>
+              <h2>Järjestä keksinnöt vanhimmasta uusimpaan</h2>
+            </div>
+            <div className="score-badge">Pisteet: {score}</div>
+          </div>
+
+          <ol className="timeline-list">
+            {order.map((event, index) => {
+              const isRight = checked && event.id === sortedOrder[index].id;
+              return (
+                <li
+                  key={event.id}
+                  className={`timeline-card ${checked ? (isRight ? 'correct' : 'wrong') : ''}`}
+                >
+                  <span className="timeline-position">{index + 1}.</span>
+                  {event.imageUrl && <img className="timeline-thumb" src={imageSrc(event.imageUrl)} alt="" />}
+                  <span className="timeline-label">
+                    {event.label}
+                    {checked && <span className="timeline-year">{event.when}</span>}
+                  </span>
+                  {!checked && (
+                    <span className="timeline-moves">
+                      <button
+                        type="button"
+                        onClick={() => moveCard(index, -1)}
+                        disabled={index === 0}
+                        aria-label={`Siirrä ${event.label} aiemmaksi`}
+                      >
+                        ▲
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => moveCard(index, 1)}
+                        disabled={index === order.length - 1}
+                        aria-label={`Siirrä ${event.label} myöhemmäksi`}
+                      >
+                        ▼
+                      </button>
+                    </span>
+                  )}
+                </li>
+              );
+            })}
+          </ol>
+
+          <div className="quiz-footer">
+            {checked && (
+              <div className={`feedback ${timelineCorrect === order.length ? 'feedback-correct' : 'feedback-wrong'}`}>
+                <p className="feedback-verdict">
+                  {timelineCorrect === order.length
+                    ? 'Täydellinen aikajana!'
+                    : `${timelineCorrect} / ${order.length} oikealla paikalla.`}
+                </p>
+                {timelineCorrect < order.length && (
+                  <p className="feedback-explanation">
+                    Oikea järjestys: {sortedOrder.map((e) => `${e.label} (${e.when})`).join(' → ')}
+                  </p>
+                )}
+              </div>
+            )}
+            {!checked ? (
+              <button className="primary" onClick={checkTimeline}>Tarkista järjestys</button>
+            ) : (
+              <button className="primary" onClick={nextPuzzle}>
+                {puzzleIndex + 1 < puzzles.length ? 'Seuraava aikajana' : 'Näytä tulokset'}
+              </button>
+            )}
+          </div>
+        </main>
+      )}
+
       {step === 'finished' && (
         <main className="card result-card">
-          <h2>Tulokset</h2>
-          <p className="summary">{name}, sait {score} / {gameQuestions.length * 10} pistettä historian visailussa ({gradeLabels[grade].toLowerCase()}).</p>
-          <button className="primary" onClick={restart}>Pelaa uudelleen</button>
+          <h2>{isReview ? 'Kertauksen tulos' : 'Tulokset'}</h2>
+          <p className="summary">
+            {isReview
+              ? `${name}, vastasit kertauksessa oikein ${score / 10} / ${gameQuestions.length} kysymykseen.`
+              : `${name}, sait ${score} / ${maxScore} pistettä (${modeLabels[mode].label.toLowerCase()}, ${gradeLabels[grade].toLowerCase()}).`}
+          </p>
+          {mode === 'quiz' && wrongQuestions.length > 0 && (
+            <button className="primary" onClick={startReview}>
+              Harjoittele väärin menneet ({wrongQuestions.length})
+            </button>
+          )}
+          {mode === 'quiz' && wrongQuestions.length === 0 && (
+            <p className="hint">Kaikki oikein{isReview ? ' kertauksessa' : ''}, hienoa!</p>
+          )}
+          <button className="primary secondary" onClick={restart}>Pelaa uudelleen</button>
           <section className="leaderboard">
             <h3>Parhaat tulokset</h3>
             <table>
@@ -305,7 +537,10 @@ function App() {
                 {leaderboard.map((entry, index) => (
                   <tr key={`${entry.name}-${index}`}>
                     <td>{entry.name}</td>
-                    <td>{entry.grade === 'all' ? 'Kaikki' : entry.grade ? `${entry.grade}.` : '6–7'}</td>
+                    <td>
+                      {entry.grade === 'all' ? 'Kaikki' : entry.grade ? `${entry.grade}.` : '6–7'}
+                      {entry.mode === 'timeline' ? ' · aikajana' : ''}
+                    </td>
                     <td>{entry.score}</td>
                     <td>{entry.date}</td>
                   </tr>
