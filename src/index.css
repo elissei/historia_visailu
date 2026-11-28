@@ -456,3 +456,46 @@ tbody tr:nth-child(odd) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.panel label.toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 600;
+}
+
+.panel label.toggle input {
+  width: 1.2rem;
+  height: 1.2rem;
+  margin: 0;
+  padding: 0;
+  accent-color: #4f46e5;
+}
+
+.timer {
+  position: relative;
+  height: 1.6rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  overflow: hidden;
+}
+
+.timer-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #6366f1, #22c55e);
+  transition: width 1s linear;
+}
+
+.timer-bar.low {
+  background: linear-gradient(90deg, #f97316, #dc2626);
+}
+
+.timer-text {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #1f2937;
+}

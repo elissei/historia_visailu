@@ -29,6 +29,7 @@ type Result = {
   subject: Subject;
   grade?: Grade;
   mode?: Mode;
+  timed?: boolean;
   score: number;
   total: number;
   date: string;
@@ -36,6 +37,9 @@ type Result = {
 
 const LOCAL_STORAGE_KEY = 'historia-visailu-tulokset';
 const QUESTIONS_PER_ROUND = 10;
+// Ajastintila: aikaa per kysymys ja nopeudesta enintään 5 lisäpistettä
+const QUESTION_TIME = 20;
+const speedBonus = (secondsLeft: number) => Math.ceil(secondsLeft / 4);
 // Aikajanapelissä on 4 tehtävää, joissa kussakin 5 korttia (5 p / oikein sijoitettu kortti = 100 p)
 const TIMELINE_PUZZLES = 4;
 const TIMELINE_CARDS = 5;
@@ -171,6 +175,9 @@ function App() {
   const [showAnswer, setShowAnswer] = useState(false);
   const [wrongQuestions, setWrongQuestions] = useState<Question[]>([]);
   const [isReview, setIsReview] = useState(false);
+  const [timerOn, setTimerOn] = useState(false);
+  const [timeLeft, setTimeLeft] = useState(QUESTION_TIME);
+  const [lastPoints, setLastPoints] = useState(0);
 
   // Aikajana
   const [puzzles, setPuzzles] = useState<TimelineEvent[][]>([]);
@@ -189,6 +196,20 @@ function App() {
     }
   }, [results]);
 
+  useEffect(() => {
+    if (step !== 'quiz' || !timerOn || showAnswer) return;
+    if (timeLeft <= 0) {
+      // Aika loppui: lasketaan vääräksi vastaukseksi
+      setSelected(null);
+      setShowAnswer(true);
+      setLastPoints(0);
+      setWrongQuestions((prev) => [...prev, question]);
+      return;
+    }
+    const timer = setTimeout(() => setTimeLeft((t) => t - 1), 1000);
+    return () => clearTimeout(timer);
+  }, [step, timerOn, showAnswer, timeLeft, question]);
+
   const leaderboard = useMemo(
     () => [...results].sort((a, b) => b.score - a.score).slice(0, 5),
     [results]
@@ -202,6 +223,7 @@ function App() {
       subject: 'history',
       grade,
       mode,
+      timed: mode === 'quiz' && timerOn,
       score: finalScore,
       total,
       date: new Date().toLocaleDateString('fi-FI'),
@@ -249,7 +271,8 @@ function App() {
     setGameQuestions(list);
     setIsReview(review);
     setWrongQuestions([]);
-    setMaxScore(list.length * 10);
+    setMaxScore(list.length * (timerOn ? 10 + speedBonus(QUESTION_TIME) : 10));
+    setTimeLeft(QUESTION_TIME);
     setScore(0);
     setCurrentIndex(0);
     setSelected(null);
@@ -264,8 +287,11 @@ function App() {
     setSelected(answer);
     setShowAnswer(true);
     if (answer === correctAnswer) {
-      setScore((prev) => prev + 10);
+      const points = 10 + (timerOn ? speedBonus(timeLeft) : 0);
+      setLastPoints(points);
+      setScore((prev) => prev + points);
     } else {
+      setLastPoints(0);
       setWrongQuestions((prev) => [...prev, question]);
     }
   };
@@ -276,10 +302,11 @@ function App() {
     setShowAnswer(false);
     if (currentIndex + 1 < gameQuestions.length) {
       setCurrentIndex(currentIndex + 1);
+      setTimeLeft(QUESTION_TIME);
       return;
     }
     // Kertauskierroksen tulosta ei tallenneta tulostaululle
-    if (!isReview) saveResult(score, gameQuestions.length * 10);
+    if (!isReview) saveResult(score, maxScore);
     setStep('finished');
   };
 
@@ -387,6 +414,12 @@ function App() {
                 })}
               </div>
             </fieldset>
+            {mode === 'quiz' && (
+              <label className="toggle">
+                <input type="checkbox" checked={timerOn} onChange={(e) => setTimerOn(e.target.checked)} />
+                <span>Ajastin: {QUESTION_TIME} s per kysymys, nopeista vastauksista lisäpisteitä</span>
+              </label>
+            )}
             {nameError && <p className="error-message">{nameError}</p>}
             <button className="primary" onClick={handleStart} disabled={!name.trim()}>
               Aloita {mode === 'timeline' ? 'aikajana' : 'testi'}
@@ -411,6 +444,16 @@ function App() {
             </div>
             <div className="score-badge">Pisteet: {score}</div>
           </div>
+
+          {timerOn && (
+            <div className="timer" role="timer" aria-label={`Aikaa jäljellä ${timeLeft} sekuntia`}>
+              <div
+                className={`timer-bar ${timeLeft <= 5 ? 'low' : ''}`}
+                style={{ width: `${(timeLeft / QUESTION_TIME) * 100}%` }}
+              />
+              <span className="timer-text">{timeLeft} s</span>
+            </div>
+          )}
 
           {question.imageUrl && (
             <div className="question-image-wrapper">
@@ -443,7 +486,11 @@ function App() {
             {showAnswer && (
               <div className={`feedback ${selected === correctAnswer ? 'feedback-correct' : 'feedback-wrong'}`}>
                 <p className="feedback-verdict">
-                  {selected === correctAnswer ? 'Oikein! Hyvä työ.' : `Väärin. Oikea vastaus on: ${correctAnswer}.`}
+                  {selected === correctAnswer
+                    ? `Oikein! +${lastPoints} pistettä.`
+                    : selected === null
+                      ? `Aika loppui! Oikea vastaus on: ${correctAnswer}.`
+                      : `Väärin. Oikea vastaus on: ${correctAnswer}.`}
                 </p>
                 {question.explanation && <p className="feedback-explanation">{question.explanation}</p>}
               </div>
@@ -535,7 +582,7 @@ function App() {
           <h2>{isReview ? 'Kertauksen tulos' : 'Tulokset'}</h2>
           <p className="summary">
             {isReview
-              ? `${name}, vastasit kertauksessa oikein ${score / 10} / ${gameQuestions.length} kysymykseen.`
+              ? `${name}, vastasit kertauksessa oikein ${gameQuestions.length - wrongQuestions.length} / ${gameQuestions.length} kysymykseen.`
               : `${name}, sait ${score} / ${maxScore} pistettä (${modeLabels[mode].label.toLowerCase()}, ${gradeLabels[grade].toLowerCase()}).`}
           </p>
           {mode === 'quiz' && wrongQuestions.length > 0 && (
@@ -565,6 +612,7 @@ function App() {
                     <td>
                       {entry.grade === 'all' ? 'Kaikki' : entry.grade === 'fi' ? 'Suomi' : entry.grade ? `${entry.grade}.` : '6–7'}
                       {entry.mode === 'timeline' ? ' · aikajana' : ''}
+                      {entry.timed ? ' · ⏱' : ''}
                     </td>
                     <td>{entry.score}</td>
                     <td>{entry.date}</td>
