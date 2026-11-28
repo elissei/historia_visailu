@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import questions from './data/questions';
 import { timelineEvents, type TimelineEvent } from './data/timeline';
+import { fetchTopScores, onlineEnabled, submitScore, type OnlineScore } from './leaderboard';
 
 type Subject = 'history';
 type Question = {
@@ -167,6 +168,9 @@ function App() {
   const [step, setStep] = useState<'start' | 'quiz' | 'timeline' | 'finished'>('start');
   const [results, setResults] = useState<Result[]>(loadResults);
   const [nameError, setNameError] = useState<string | null>(null);
+  // Yhteinen tulostaulu: null = ei ladattu, 'error' = yhteys epäonnistui
+  const [onlineTop, setOnlineTop] = useState<OnlineScore[] | 'loading' | 'error' | null>(null);
+  const [myOnlineScore, setMyOnlineScore] = useState<OnlineScore | null>(null);
   const [score, setScore] = useState(0);
   const [maxScore, setMaxScore] = useState(0);
 
@@ -234,6 +238,21 @@ function App() {
       date: new Date().toLocaleDateString('fi-FI'),
     };
     setResults((prev) => [newResult, ...prev]);
+    if (onlineEnabled) {
+      const entry: OnlineScore = {
+        name: newResult.name,
+        grade,
+        mode,
+        timed: Boolean(newResult.timed),
+        score: finalScore,
+        total,
+      };
+      setMyOnlineScore(entry);
+      setOnlineTop('loading');
+      submitScore(entry)
+        .then(() => fetchTopScores(entry.mode, entry.grade, entry.timed))
+        .then((top) => setOnlineTop(top ?? 'error'));
+    }
   };
 
   const handleStart = () => {
@@ -252,6 +271,7 @@ function App() {
       return;
     }
     setNameError(null);
+    setOnlineTop(null);
     setScore(0);
     setIsReview(false);
     setWrongQuestions([]);
@@ -453,6 +473,9 @@ function App() {
               </label>
             )}
             {nameError && <p className="error-message">{nameError}</p>}
+            {onlineEnabled && (
+              <p className="hint privacy-note">Nimimerkkisi ja tuloksesi näkyvät julkisella tulostaululla, joten älä käytä oikeaa nimeäsi.</p>
+            )}
             <button className="primary" onClick={handleStart} disabled={!name.trim()}>
               Aloita {mode === 'timeline' ? 'aikajana' : 'testi'}
             </button>
@@ -669,8 +692,46 @@ function App() {
                     ))}
             </ul>
           </details>
+          {onlineEnabled && !isReview && onlineTop !== null && (
+            <section className="leaderboard">
+              <h3>
+                Kaikkien pelaajien parhaat · {modeLabels[mode].label}, {gradeLabels[grade].toLowerCase()}
+                {mode === 'quiz' && timerOn ? ' ⏱' : ''}
+              </h3>
+              {onlineTop === 'loading' && <p className="hint">Ladataan tulostaulua…</p>}
+              {onlineTop === 'error' && <p className="hint">Yhteistä tulostaulua ei juuri nyt saatu ladattua.</p>}
+              {Array.isArray(onlineTop) && (
+                <table>
+                  <thead>
+                    <tr>
+                      <th>#</th>
+                      <th>Pelaaja</th>
+                      <th>Pisteet</th>
+                      <th>Päivä</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {onlineTop.map((entry, index) => {
+                      const isMe =
+                        myOnlineScore?.name === entry.name &&
+                        myOnlineScore.score === entry.score &&
+                        Date.now() - new Date(entry.created_at ?? 0).getTime() < 5 * 60 * 1000;
+                      return (
+                        <tr key={`${entry.name}-${index}`} className={isMe ? 'my-score' : ''}>
+                          <td>{index + 1}.</td>
+                          <td>{entry.name}{isMe ? ' (sinä)' : ''}</td>
+                          <td>{entry.score} / {entry.total}</td>
+                          <td>{entry.created_at ? new Date(entry.created_at).toLocaleDateString('fi-FI') : ''}</td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              )}
+            </section>
+          )}
           <section className="leaderboard">
-            <h3>Parhaat tulokset</h3>
+            <h3>{onlineEnabled ? 'Omat parhaat tällä laitteella' : 'Parhaat tulokset'}</h3>
             <table>
               <thead>
                 <tr>

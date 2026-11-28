@@ -595,3 +595,13 @@ button:focus-visible {
   outline: 3px solid #f59e0b;
   outline-offset: 2px;
 }
+
+tr.my-score td {
+  background: #fef3c7;
+  font-weight: 700;
+}
+
+.privacy-note {
+  margin: 0 0 0.25rem;
+  font-size: 0.88rem;
+}
