@@ -171,6 +171,7 @@ function App() {
   // Yhteinen tulostaulu: null = ei ladattu, 'error' = yhteys epäonnistui
   const [onlineTop, setOnlineTop] = useState<OnlineScore[] | 'loading' | 'error' | null>(null);
   const [myOnlineScore, setMyOnlineScore] = useState<OnlineScore | null>(null);
+  const [onlineSaved, setOnlineSaved] = useState(true);
   const gameSession = useRef<Promise<string | null>>(Promise.resolve(null));
   const [score, setScore] = useState(0);
   const [maxScore, setMaxScore] = useState(0);
@@ -249,13 +250,17 @@ function App() {
         total,
       };
       setMyOnlineScore(entry);
+      setOnlineSaved(true);
       setOnlineTop('loading');
       // Pelikerran pyyntö on lähtenyt pelin alussa; jos se epäonnistui, tulosta ei lähetetä
       const session = gameSession.current;
       gameSession.current = Promise.resolve(null);
       session
         .then((id) => (id ? submitScore(id, entry.name, finalScore) : false))
-        .then(() => fetchTopScores(entry.mode, entry.grade, entry.timed))
+        .then((saved) => {
+          setOnlineSaved(saved);
+          return fetchTopScores(entry.mode, entry.grade, entry.timed);
+        })
         .then((top) => setOnlineTop(top ?? 'error'));
     }
   };
@@ -706,6 +711,9 @@ function App() {
                 {mode === 'quiz' && timerOn ? ' ⏱' : ''}
               </h3>
               {onlineTop === 'loading' && <p className="hint">Ladataan tulostaulua…</p>}
+              {Array.isArray(onlineTop) && !onlineSaved && (
+                <p className="hint">Tätä tulosta ei voitu tallentaa yhteiselle tulostaululle.</p>
+              )}
               {onlineTop === 'error' && <p className="hint">Yhteistä tulostaulua ei juuri nyt saatu ladattua.</p>}
               {Array.isArray(onlineTop) && (
                 <table>
