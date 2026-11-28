@@ -25,13 +25,29 @@ const headers = (): Record<string, string> => ({
   'Content-Type': 'application/json',
 });
 
-export async function submitScore(entry: OnlineScore): Promise<boolean> {
+// Huijausten esto (supabase/anti-cheat.sql): pelin alussa palvelimelta pyydetään pelikerta,
+// ja tulos hyväksytään vain sen kautta. Palvelin tarkistaa ajan ja pistemäärän.
+export async function startGame(mode: string, grade: string, timed: boolean): Promise<string | null> {
+  if (!onlineEnabled) return null;
+  try {
+    const res = await fetch(`${url}/rest/v1/rpc/start_game`, {
+      method: 'POST',
+      headers: headers(),
+      body: JSON.stringify({ p_mode: mode, p_grade: grade, p_timed: timed }),
+    });
+    return res.ok ? ((await res.json()) as string) : null;
+  } catch {
+    return null;
+  }
+}
+
+export async function submitScore(session: string, name: string, score: number): Promise<boolean> {
   if (!onlineEnabled) return false;
   try {
-    const res = await fetch(`${url}/rest/v1/scores`, {
+    const res = await fetch(`${url}/rest/v1/rpc/submit_score`, {
       method: 'POST',
-      headers: { ...headers(), Prefer: 'return=minimal' },
-      body: JSON.stringify(entry),
+      headers: headers(),
+      body: JSON.stringify({ p_session: session, p_name: name, p_score: score }),
     });
     return res.ok;
   } catch {

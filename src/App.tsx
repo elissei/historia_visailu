@@ -1,8 +1,8 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import questions from './data/questions';
 import { timelineEvents, type TimelineEvent } from './data/timeline';
 import { isCleanName } from './nameFilter';
-import { fetchTopScores, onlineEnabled, submitScore, type OnlineScore } from './leaderboard';
+import { fetchTopScores, onlineEnabled, startGame, submitScore, type OnlineScore } from './leaderboard';
 
 type Subject = 'history';
 type Question = {
@@ -171,6 +171,7 @@ function App() {
   // Yhteinen tulostaulu: null = ei ladattu, 'error' = yhteys epäonnistui
   const [onlineTop, setOnlineTop] = useState<OnlineScore[] | 'loading' | 'error' | null>(null);
   const [myOnlineScore, setMyOnlineScore] = useState<OnlineScore | null>(null);
+  const gameSession = useRef<Promise<string | null>>(Promise.resolve(null));
   const [score, setScore] = useState(0);
   const [maxScore, setMaxScore] = useState(0);
 
@@ -249,7 +250,11 @@ function App() {
       };
       setMyOnlineScore(entry);
       setOnlineTop('loading');
-      submitScore(entry)
+      // Pelikerran pyyntö on lähtenyt pelin alussa; jos se epäonnistui, tulosta ei lähetetä
+      const session = gameSession.current;
+      gameSession.current = Promise.resolve(null);
+      session
+        .then((id) => (id ? submitScore(id, entry.name, finalScore) : false))
         .then(() => fetchTopScores(entry.mode, entry.grade, entry.timed))
         .then((top) => setOnlineTop(top ?? 'error'));
     }
@@ -272,6 +277,8 @@ function App() {
     }
     setNameError(null);
     setOnlineTop(null);
+    // Pelikerta palvelimelta (huijausten esto); kertauskierros ei pyydä uutta
+    gameSession.current = startGame(mode, grade, mode === 'quiz' && timerOn);
     setScore(0);
     setIsReview(false);
     setWrongQuestions([]);
