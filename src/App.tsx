@@ -43,6 +43,15 @@ const gradeLabels: Record<Grade, string> = {
   all: 'Kaikki luokat'
 };
 
+// Kunkin luokan aikakausi, näytetään valintanapissa
+const gradeEras: Record<Grade, string> = {
+  '6': 'Kivikaudesta höyrykoneeseen',
+  '7': '1600–1800-luku',
+  '8': '1900–1950',
+  '9': '1950–nykypäivä',
+  all: 'Koko aikajana'
+};
+
 const modeLabels: Record<Mode, { label: string; info: string }> = {
   quiz: { label: 'Visailu', info: 'Monivalintakysymykset' },
   timeline: { label: 'Aikajana', info: 'Järjestä keksinnöt' }
@@ -68,7 +77,7 @@ const forbiddenNames = ['pippeli', 'pillu', 'paska', 'perse', 'kyrpä', 'huora']
 const subjectMeta: Record<Subject, { label: string; description: string }> = {
   history: {
     label: 'Historia',
-    description: 'Keksintöjen ja innovaatioiden historiaa kivikaudesta nykypäivään. Valitse luokka ja testaa tietosi!'
+    description: 'Keksintöjen ja innovaatioiden historiaa kivikaudesta nykypäivään. Valitse aikakausi ja testaa tietosi!'
   }
 };
 
@@ -354,6 +363,7 @@ function App() {
                       onClick={() => setGrade(key)}
                     >
                       <span className="grade-option-label">{gradeLabels[key]}</span>
+                      <span className="grade-option-era">{gradeEras[key]}</span>
                       <span className="grade-option-count">
                         {available ? `${count} ${mode === 'timeline' ? 'tapahtumaa' : 'kysymystä'}` : 'tulossa'}
                       </span>

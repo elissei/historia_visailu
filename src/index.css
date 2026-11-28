@@ -440,3 +440,9 @@ tbody tr:nth-child(odd) {
     width: 64px;
   }
 }
+
+.grade-option-era {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #4338ca;
+}
