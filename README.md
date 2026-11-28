@@ -1,15 +1,16 @@
 # historia_visailu
 Historia visailu, 6. ja 7. luokkien tason
 
-## Yhteinen tulostaulu (Supabase)
+## Palvelin (Supabase)
+
+Kysymykset, oikeat vastaukset ja pisteiden laskenta ovat Supabasessa, joten peli ei toimi ilman sitä.
 
 1. Luo projekti osoitteessa supabase.com (alueeksi esim. Frankfurt).
-2. Aja projektin SQL Editorissa järjestyksessä `supabase/setup.sql`, `supabase/name-filter.sql` ja `supabase/anti-cheat.sql`. Viimeinen estää suorat lisäykset: tulokset tallennetaan vain palvelimen funktion kautta, joka tarkistaa pelikerran, peliajan ja pistemäärän.
-3. Lisää projektin juureen tiedosto `.env` (Project Settings → API):
+2. Aja projektin SQL Editorissa järjestyksessä `supabase/setup.sql`, `supabase/name-filter.sql` ja `supabase/game.sql`. Viimeinen luo kysymystaulut ja funktiot, joilla palvelin arpoo kierroksen, tarkistaa vastaukset, mittaa ajan ja tallentaa tuloksen.
+3. Kysymykset eivät ole tässä repossa. Ne ovat tiedostoissa `private/questions.json` ja `private/timeline.json` (ei versionhallinnassa). Aja `node scripts/build-seed.mjs` ja sen tekemä `private/seed.sql` SQL Editorissa aina kun kysymyksiä muutetaan.
+4. Lisää projektin juureen tiedosto `.env` (Project Settings → API):
    ```
    VITE_SUPABASE_URL=https://<projekti>.supabase.co
-   VITE_SUPABASE_ANON_KEY=<anon public key>
+   VITE_SUPABASE_ANON_KEY=<publishable key>
    ```
-   Anon-avain on julkinen; tietokannan säännöt sallivat vain tulosten luvun ja lisäyksen.
-
-Ilman näitä asetuksia peli käyttää vain laitekohtaista tulostaulua.
+   Avain on julkinen; tietokanta sallii sillä vain tulostaulun luvun ja pelifunktioiden kutsut.

@@ -1,30 +1,27 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import questions from './data/questions';
-import { timelineEvents, type TimelineEvent } from './data/timeline';
 import { isCleanName } from './nameFilter';
-import { fetchTopScores, onlineEnabled, startGame, submitScore, type OnlineScore } from './leaderboard';
+import {
+  answerQuestion,
+  checkTimeline as checkTimelineOnServer,
+  fetchCatalog,
+  fetchTopScores,
+  nextQuestion as nextQuestionOnServer,
+  startRound,
+  submitRound,
+  ServerError,
+  type Catalog,
+  type Grade,
+  type Mode,
+  type OnlineScore,
+  type RoundQuestion,
+  type SortedEvent,
+  type TimelineCard,
+  type TimelineResult,
+} from './server';
 
 type Subject = 'history';
-type Question = {
-  id: string;
-  question: string;
-  options: string[];
-  correct: string;
-  imageUrl?: string;
-  imageAlt?: string;
-  explanation?: string;
-};
-
-type Grade = '6' | '7' | '8' | '9' | 'all' | 'fi';
-
-// Suomi-erikoiskierroksen kysymykset: suomalaiset keksinnöt ja innovaatiot
-const finnishIds = new Set([
-  'hist_6_42', 'hist_6_52', 'hist_6_81', 'hist_7_25', 'hist_7_51', 'hist_7_70', 'hist_7_77', 'hist_7_82',
-  'hist_7_105', 'hist_8_71', 'hist_8_72', 'hist_8_80', 'hist_8_82', 'hist_8_83', 'hist_8_94', 'hist_8_108',
-  'hist_8_116', 'hist_9_29', 'hist_9_68', 'hist_9_72', 'hist_9_74', 'hist_9_77', 'hist_9_80', 'hist_9_82',
-  'hist_9_83', 'hist_9_85', 'hist_9_93', 'hist_9_95', 'hist_9_103', 'hist_9_106', 'hist_9_114'
-]);
-type Mode = 'quiz' | 'timeline';
+// Oikea vastaus ja selitys tulevat palvelimelta vasta vastaamisen jälkeen
+type Question = RoundQuestion & { correct?: string; explanation?: string };
 
 type Result = {
   name: string;
@@ -39,13 +36,11 @@ type Result = {
 
 const LOCAL_STORAGE_KEY = 'historia-visailu-tulokset';
 const QUESTIONS_PER_ROUND = 10;
-// Ajastintila: aikaa per kysymys ja nopeudesta enintään 5 lisäpistettä
+// Ajastintila: aikaa per kysymys ja nopeudesta enintään 5 lisäpistettä (palvelin laskee pisteet)
 const QUESTION_TIME = 20;
-const speedBonus = (secondsLeft: number) => Math.ceil(secondsLeft / 4);
 // Aikajanapelissä on 4 tehtävää, joissa kussakin 5 korttia (5 p / oikein sijoitettu kortti = 100 p)
 const TIMELINE_PUZZLES = 4;
 const TIMELINE_CARDS = 5;
-const TIMELINE_POINTS = 5;
 // Luokka on valittavissa vasta, kun sille on tarpeeksi kysymyksiä
 const MIN_QUESTIONS = 5;
 
@@ -73,27 +68,6 @@ const modeLabels: Record<Mode, { label: string; info: string }> = {
   timeline: { label: 'Aikajana', info: 'Järjestä keksinnöt' }
 };
 
-// Aikajanakorttien vuosien vähimmäisero, jotta järjestys ei ole arvailua
-const timelineGap: Record<Grade, number> = { '6': 15, '7': 4, '8': 2, '9': 2, all: 25, fi: 3 };
-
-function questionsForGrade(grade: Grade): Question[] {
-  const byGrade = questions.history as Record<string, Question[]>;
-  if (grade === 'all') {
-    return Object.values(byGrade).flat();
-  }
-  if (grade === 'fi') {
-    return Object.values(byGrade).flat().filter((q) => finnishIds.has(q.id));
-  }
-  return byGrade[grade] ?? [];
-}
-
-function eventsForGrade(grade: Grade): TimelineEvent[] {
-  if (grade === 'all') return timelineEvents;
-  if (grade === 'fi') return timelineEvents.filter((e) => finnishIds.has(e.id));
-  return timelineEvents.filter((e) => e.grade === grade);
-}
-
-
 const subjectMeta: Record<Subject, { label: string; description: string }> = {
   history: {
     label: 'Historia',
@@ -119,36 +93,8 @@ function shuffle<T>(items: T[]) {
   return result;
 }
 
-function withShuffledOptions(list: Question[]) {
-  return list.map((q) => ({ ...q, options: shuffle(q.options) }));
-}
-
-// Arvo aikajanatehtävät: kortit eivät toistu ja vuosien välillä on riittävä ero
-function makeTimelinePuzzles(grade: Grade): TimelineEvent[][] {
-  const gap = timelineGap[grade];
-  const used = new Set<string>();
-  const puzzles: TimelineEvent[][] = [];
-  for (let p = 0; p < TIMELINE_PUZZLES; p++) {
-    const picked: TimelineEvent[] = [];
-    // Ensin vain käyttämättömistä korteista, tarvittaessa myös jo nähdyistä
-    for (const allowUsed of [false, true]) {
-      for (const event of shuffle(eventsForGrade(grade))) {
-        if (picked.length === TIMELINE_CARDS) break;
-        if ((!allowUsed && used.has(event.id)) || picked.includes(event)) continue;
-        if (picked.every((other) => Math.abs(other.year - event.year) >= gap)) picked.push(event);
-      }
-    }
-    if (picked.length < 2) break;
-    picked.forEach((e) => used.add(e.id));
-    // Varmista, ettei tehtävä ala valmiiksi oikeassa järjestyksessä
-    let order = shuffle(picked);
-    while (order.every((e, i) => i === 0 || order[i - 1].year < e.year)) order = shuffle(picked);
-    puzzles.push(order);
-  }
-  return puzzles;
-}
-
-const explanationById = new Map(questionsForGrade('all').map((q) => [q.id, q.explanation]));
+const errorText = (error: unknown) =>
+  error instanceof ServerError ? error.message : 'Tuntematon virhe';
 
 function loadResults(): Result[] {
   try {
@@ -168,13 +114,18 @@ function App() {
   const [step, setStep] = useState<'start' | 'quiz' | 'timeline' | 'finished'>('start');
   const [results, setResults] = useState<Result[]>(loadResults);
   const [nameError, setNameError] = useState<string | null>(null);
+  const [catalog, setCatalog] = useState<Catalog | 'error' | null>(null);
   // Yhteinen tulostaulu: null = ei ladattu, 'error' = yhteys epäonnistui
   const [onlineTop, setOnlineTop] = useState<OnlineScore[] | 'loading' | 'error' | null>(null);
   const [myOnlineScore, setMyOnlineScore] = useState<OnlineScore | null>(null);
   const [onlineSaved, setOnlineSaved] = useState(true);
-  const gameSession = useRef<Promise<string | null>>(Promise.resolve(null));
   const [score, setScore] = useState(0);
   const [maxScore, setMaxScore] = useState(0);
+  // Palvelimen kierros; kutsut lähetetään yksi kerrallaan oikeassa järjestyksessä
+  const round = useRef<string | null>(null);
+  const queue = useRef<Promise<unknown>>(Promise.resolve());
+  const [pending, setPending] = useState(false);
+  const [serverError, setServerError] = useState<string | null>(null);
 
   // Visailu
   const [gameQuestions, setGameQuestions] = useState<Question[]>([]);
@@ -190,13 +141,24 @@ function App() {
   const [answered, setAnswered] = useState<{ question: Question; ok: boolean }[]>([]);
 
   // Aikajana
-  const [puzzles, setPuzzles] = useState<TimelineEvent[][]>([]);
+  const [puzzles, setPuzzles] = useState<TimelineCard[][]>([]);
   const [puzzleIndex, setPuzzleIndex] = useState(0);
-  const [order, setOrder] = useState<TimelineEvent[]>([]);
-  const [checked, setChecked] = useState(false);
+  const [order, setOrder] = useState<TimelineCard[]>([]);
+  const [checked, setChecked] = useState<TimelineResult | null>(null);
+  const [revealed, setRevealed] = useState<SortedEvent[]>([]);
 
   const question = gameQuestions[currentIndex];
   const correctAnswer = question?.correct;
+
+  const enqueue = <T,>(call: () => Promise<T>): Promise<T> => {
+    const next = queue.current.then(call, call);
+    queue.current = next.catch(() => undefined);
+    return next;
+  };
+
+  useEffect(() => {
+    fetchCatalog().then(setCatalog, () => setCatalog('error'));
+  }, []);
 
   useEffect(() => {
     try {
@@ -207,26 +169,20 @@ function App() {
   }, [results]);
 
   useEffect(() => {
-    if (step !== 'quiz' || !timerOn || showAnswer) return;
+    if (step !== 'quiz' || !timerOn || showAnswer || pending) return;
     if (timeLeft <= 0) {
       // Aika loppui: lasketaan vääräksi vastaukseksi
-      setSelected(null);
-      setShowAnswer(true);
-      setLastPoints(0);
-      setWrongQuestions((prev) => [...prev, question]);
-      setAnswered((prev) => [...prev, { question, ok: false }]);
+      submitAnswer(null);
       return;
     }
     const timer = setTimeout(() => setTimeLeft((t) => t - 1), 1000);
     return () => clearTimeout(timer);
-  }, [step, timerOn, showAnswer, timeLeft, question]);
+  });
 
   const leaderboard = useMemo(
     () => [...results].sort((a, b) => b.score - a.score).slice(0, 5),
     [results]
   );
-
-  const sortedOrder = useMemo(() => [...order].sort((a, b) => a.year - b.year), [order]);
 
   const saveResult = (finalScore: number, total: number) => {
     const newResult: Result = {
@@ -240,32 +196,28 @@ function App() {
       date: new Date().toLocaleDateString('fi-FI'),
     };
     setResults((prev) => [newResult, ...prev]);
-    if (onlineEnabled) {
-      const entry: OnlineScore = {
-        name: newResult.name,
-        grade,
-        mode,
-        timed: Boolean(newResult.timed),
-        score: finalScore,
-        total,
-      };
-      setMyOnlineScore(entry);
-      setOnlineSaved(true);
-      setOnlineTop('loading');
-      // Pelikerran pyyntö on lähtenyt pelin alussa; jos se epäonnistui, tulosta ei lähetetä
-      const session = gameSession.current;
-      gameSession.current = Promise.resolve(null);
-      session
-        .then((id) => (id ? submitScore(id, entry.name, finalScore) : false))
-        .then((saved) => {
-          setOnlineSaved(saved);
-          return fetchTopScores(entry.mode, entry.grade, entry.timed);
-        })
-        .then((top) => setOnlineTop(top ?? 'error'));
-    }
+    const entry: OnlineScore = {
+      name: newResult.name,
+      grade,
+      mode,
+      timed: Boolean(newResult.timed),
+      score: finalScore,
+      total,
+    };
+    setMyOnlineScore(entry);
+    setOnlineSaved(true);
+    setOnlineTop('loading');
+    const id = round.current;
+    round.current = null;
+    enqueue(() => (id ? submitRound(id, entry.name) : Promise.resolve(false)))
+      .then((saved) => {
+        setOnlineSaved(saved);
+        return fetchTopScores(entry.mode, entry.grade, entry.timed);
+      })
+      .then((top) => setOnlineTop(top ?? 'error'));
   };
 
-  const handleStart = () => {
+  const handleStart = async () => {
     const trimmedName = name.trim();
     if (!trimmedName) {
       setNameError('Nimimerkki ei saa olla tyhjä.');
@@ -275,71 +227,102 @@ function App() {
       setNameError('Valitse ystävällisempi ja asiallisempi nimimerkki.');
       return;
     }
-    const availableQuestions = questionsForGrade(grade);
-    if (availableQuestions.length < MIN_QUESTIONS) {
-      setNameError('Tälle luokalle ei ole vielä tarpeeksi kysymyksiä. Valitse toinen luokka.');
-      return;
-    }
     setNameError(null);
+    setServerError(null);
     setOnlineTop(null);
-    // Pelikerta palvelimelta (huijausten esto); kertauskierros ei pyydä uutta
-    gameSession.current = startGame(mode, grade, mode === 'quiz' && timerOn);
-    setScore(0);
-    setIsReview(false);
-    setWrongQuestions([]);
-
-    if (mode === 'timeline') {
-      const newPuzzles = makeTimelinePuzzles(grade);
-      setPuzzles(newPuzzles);
-      setPuzzleIndex(0);
-      setOrder(newPuzzles[0]);
-      setChecked(false);
-      setMaxScore(newPuzzles.reduce((sum, p) => sum + p.length * TIMELINE_POINTS, 0));
-      setStep('timeline');
-      return;
+    setPending(true);
+    try {
+      if (mode === 'timeline') {
+        const started = await startRound('timeline', grade, false);
+        round.current = started.round;
+        setPuzzles(started.items);
+        setPuzzleIndex(0);
+        setOrder(started.items[0]);
+        setChecked(null);
+        setRevealed([]);
+        setScore(0);
+        setMaxScore(started.maxScore);
+        setIsReview(false);
+        setWrongQuestions([]);
+        setStep('timeline');
+        return;
+      }
+      const started = await startRound('quiz', grade, timerOn);
+      round.current = started.round;
+      startQuiz(started.items, false, started.maxScore);
+    } catch (error) {
+      setNameError(`Peliä ei saatu käynnistettyä: ${errorText(error)}. Yritä hetken päästä uudelleen.`);
+    } finally {
+      setPending(false);
     }
-    const newGameQuestions = withShuffledOptions(
-      shuffle(availableQuestions).slice(0, Math.min(QUESTIONS_PER_ROUND, availableQuestions.length))
-    );
-    startQuiz(newGameQuestions, false);
   };
 
-  const startQuiz = (list: Question[], review: boolean) => {
+  const startQuiz = (list: Question[], review: boolean, max: number) => {
     setGameQuestions(list);
     setAnswered([]);
     setIsReview(review);
     setWrongQuestions([]);
-    setMaxScore(list.length * (timerOn ? 10 + speedBonus(QUESTION_TIME) : 10));
+    setMaxScore(max);
     setTimeLeft(QUESTION_TIME);
     setScore(0);
     setCurrentIndex(0);
     setSelected(null);
     setShowAnswer(false);
+    setServerError(null);
     setStep('quiz');
   };
 
-  const startReview = () => startQuiz(withShuffledOptions(shuffle(wrongQuestions)), true);
+  // Kertauskierros pelataan selaimessa: oikeat vastaukset tiedetään jo, eikä tulosta tallenneta
+  const startReview = () =>
+    startQuiz(
+      shuffle(wrongQuestions).map((q) => ({ ...q, options: shuffle(q.options) })),
+      true,
+      wrongQuestions.length * 10
+    );
 
-  const submitAnswer = (answer: string) => {
-    if (showAnswer) return;
-    setSelected(answer);
+  const applyAnswer = (answer: string | null, ok: boolean, points: number, total: number, known: Question) => {
+    setGameQuestions((prev) => prev.map((q, i) => (i === currentIndex ? known : q)));
     setShowAnswer(true);
-    setAnswered((prev) => [...prev, { question, ok: answer === correctAnswer }]);
-    if (answer === correctAnswer) {
-      const points = 10 + (timerOn ? speedBonus(timeLeft) : 0);
-      setLastPoints(points);
-      setScore((prev) => prev + points);
-    } else {
-      setLastPoints(0);
-      setWrongQuestions((prev) => [...prev, question]);
+    setLastPoints(points);
+    setScore(total);
+    setSelected(answer);
+    setAnswered((prev) => [...prev, { question: known, ok }]);
+    if (!ok) setWrongQuestions((prev) => [...prev, known]);
+  };
+
+  const submitAnswer = (answer: string | null) => {
+    if (showAnswer || pending || !question) return;
+    setSelected(answer);
+    if (isReview) {
+      const ok = answer === question.correct;
+      applyAnswer(answer, ok, ok ? 10 : 0, score + (ok ? 10 : 0), question);
+      return;
     }
+    const id = round.current;
+    if (!id) return;
+    setPending(true);
+    enqueue(() => answerQuestion(id, answer))
+      .then((res) => {
+        applyAnswer(answer, res.ok, res.points, res.score, { ...question, correct: res.correct, explanation: res.explanation });
+      })
+      .catch((error) => {
+        setSelected(null);
+        setServerError(`Vastausta ei saatu tarkistettua: ${errorText(error)}.`);
+      })
+      .finally(() => setPending(false));
   };
 
   const nextQuestion = () => {
-    if (!showAnswer) return;
+    if (!showAnswer || pending) return;
     setSelected(null);
     setShowAnswer(false);
     if (currentIndex + 1 < gameQuestions.length) {
+      const id = round.current;
+      if (!isReview && id) {
+        enqueue(() => nextQuestionOnServer(id)).catch((error) =>
+          setServerError(`Yhteys palvelimeen katkesi: ${errorText(error)}.`)
+        );
+      }
       setCurrentIndex(currentIndex + 1);
       setTimeLeft(QUESTION_TIME);
       return;
@@ -358,16 +341,26 @@ function App() {
   };
 
   const checkTimeline = () => {
-    const correctCount = order.filter((e, i) => e.id === sortedOrder[i].id).length;
-    setScore((prev) => prev + correctCount * TIMELINE_POINTS);
-    setChecked(true);
+    const id = round.current;
+    if (checked || pending || !id) return;
+    setPending(true);
+    setServerError(null);
+    enqueue(() => checkTimelineOnServer(id, order.map((e) => e.id)))
+      .then((res) => {
+        setChecked(res);
+        setScore(res.score);
+        setRevealed((prev) => [...prev, ...res.sorted]);
+      })
+      .catch((error) => setServerError(`Järjestystä ei saatu tarkistettua: ${errorText(error)}.`))
+      .finally(() => setPending(false));
   };
 
   const nextPuzzle = () => {
+    if (!checked) return;
     if (puzzleIndex + 1 < puzzles.length) {
       setPuzzleIndex(puzzleIndex + 1);
       setOrder(puzzles[puzzleIndex + 1]);
-      setChecked(false);
+      setChecked(null);
       return;
     }
     saveResult(score, maxScore);
@@ -383,6 +376,8 @@ function App() {
     setShowAnswer(false);
     setWrongQuestions([]);
     setIsReview(false);
+    setServerError(null);
+    round.current = null;
   };
 
   // Näppäimistö: 1–4 valitsee vastauksen, Enter siirtyy eteenpäin
@@ -411,7 +406,8 @@ function App() {
   });
 
   const imageSrc = (url: string) => `${import.meta.env.BASE_URL}${url}`;
-  const timelineCorrect = order.filter((e, i) => e.id === sortedOrder[i]?.id).length;
+  const sortedOrder = checked?.sorted ?? [];
+  const timelineCorrect = checked?.correctCount ?? 0;
 
   return (
     <div className="app-shell">
@@ -457,8 +453,8 @@ function App() {
               <legend>Luokka</legend>
               <div className="grade-options">
                 {(Object.keys(gradeLabels) as Grade[]).map((key) => {
-                  const count = mode === 'timeline' ? eventsForGrade(key).length : questionsForGrade(key).length;
-                  const available = count >= MIN_QUESTIONS;
+                  const count = catalog && catalog !== 'error' ? catalog[mode][key] : null;
+                  const available = count === null || count >= MIN_QUESTIONS;
                   return (
                     <button
                       key={key}
@@ -471,7 +467,7 @@ function App() {
                       <span className="grade-option-label">{gradeLabels[key]}</span>
                       <span className="grade-option-era">{gradeEras[key]}</span>
                       <span className="grade-option-count">
-                        {available ? `${count} ${mode === 'timeline' ? 'tapahtumaa' : 'kysymystä'}` : 'tulossa'}
+                        {count === null ? (catalog === 'error' ? '' : '…') : available ? `${count} ${mode === 'timeline' ? 'tapahtumaa' : 'kysymystä'}` : 'tulossa'}
                       </span>
                     </button>
                   );
@@ -485,11 +481,9 @@ function App() {
               </label>
             )}
             {nameError && <p className="error-message">{nameError}</p>}
-            {onlineEnabled && (
-              <p className="hint privacy-note">Nimimerkkisi ja tuloksesi näkyvät julkisella tulostaululla, joten älä käytä oikeaa nimeäsi.</p>
-            )}
-            <button className="primary" onClick={handleStart} disabled={!name.trim()}>
-              Aloita {mode === 'timeline' ? 'aikajana' : 'testi'}
+            <p className="hint privacy-note">Nimimerkkisi ja tuloksesi näkyvät julkisella tulostaululla, joten älä käytä oikeaa nimeäsi.</p>
+            <button className="primary" onClick={handleStart} disabled={!name.trim() || pending}>
+              {pending ? 'Käynnistetään…' : `Aloita ${mode === 'timeline' ? 'aikajana' : 'testi'}`}
             </button>
             <p className="hint">
               {mode === 'timeline'
@@ -541,7 +535,7 @@ function App() {
                   key={option}
                   className={`answer-button ${isCorrect ? 'correct' : ''} ${isWrong ? 'wrong' : ''}`}
                   onClick={() => submitAnswer(option)}
-                  disabled={showAnswer}
+                  disabled={showAnswer || pending}
                 >
                   <span className="answer-key" aria-hidden="true">{optionIndex + 1}</span>
                   {option}
@@ -551,6 +545,7 @@ function App() {
           </div>
 
           <div className="quiz-footer">
+            {serverError && <p className="error-message">{serverError}</p>}
             {showAnswer && (
               <div
                 className={`feedback ${selected === correctAnswer ? 'feedback-correct' : 'feedback-wrong'}`}
@@ -587,7 +582,7 @@ function App() {
 
           <ol className="timeline-list">
             {order.map((event, index) => {
-              const isRight = checked && event.id === sortedOrder[index].id;
+              const isRight = Boolean(checked) && event.id === sortedOrder[index]?.id;
               return (
                 <li
                   key={event.id}
@@ -597,7 +592,7 @@ function App() {
                   {event.imageUrl && <img className="timeline-thumb" src={imageSrc(event.imageUrl)} alt="" />}
                   <span className="timeline-label">
                     {event.label}
-                    {checked && <span className="timeline-year">{event.when}</span>}
+                    {checked && <span className="timeline-year">{sortedOrder.find((e) => e.id === event.id)?.when}</span>}
                   </span>
                   {!checked && (
                     <span className="timeline-moves">
@@ -625,6 +620,7 @@ function App() {
           </ol>
 
           <div className="quiz-footer">
+            {serverError && <p className="error-message">{serverError}</p>}
             {checked && (
               <div
                 className={`feedback ${timelineCorrect === order.length ? 'feedback-correct' : 'feedback-wrong'}`}
@@ -644,7 +640,7 @@ function App() {
               </div>
             )}
             {!checked ? (
-              <button className="primary" onClick={checkTimeline}>Tarkista järjestys</button>
+              <button className="primary" onClick={checkTimeline} disabled={pending}>{pending ? 'Tarkistetaan…' : 'Tarkista järjestys'}</button>
             ) : (
               <button className="primary" onClick={nextPuzzle}>
                 {puzzleIndex + 1 < puzzles.length ? 'Seuraava aikajana' : 'Näytä tulokset'}
@@ -673,7 +669,7 @@ function App() {
           <button className="primary secondary" onClick={restart}>Pelaa uudelleen</button>
 
           <details className="recap">
-            <summary>Tiesitkö? Kierroksen keksinnöt ({mode === 'quiz' ? answered.length : puzzles.flat().length})</summary>
+            <summary>Tiesitkö? Kierroksen keksinnöt ({mode === 'quiz' ? answered.length : revealed.length})</summary>
             <ul className="recap-list">
               {mode === 'quiz'
                 ? answered.map(({ question: q, ok }) => (
@@ -691,20 +687,20 @@ function App() {
                       </div>
                     </li>
                   ))
-                : [...puzzles.flat()]
+                : [...revealed]
                     .sort((a, b) => a.year - b.year)
                     .map((e) => (
                       <li key={e.id} className="recap-card">
                         {e.imageUrl && <img src={imageSrc(e.imageUrl)} alt="" />}
                         <div>
                           <p className="recap-title">{e.when}: {e.label}</p>
-                          <p>{explanationById.get(e.id)}</p>
+                          {e.explanation && <p>{e.explanation}</p>}
                         </div>
                       </li>
                     ))}
             </ul>
           </details>
-          {onlineEnabled && !isReview && onlineTop !== null && (
+          {!isReview && onlineTop !== null && (
             <section className="leaderboard">
               <h3>
                 Kaikkien pelaajien parhaat · {modeLabels[mode].label}, {gradeLabels[grade].toLowerCase()}
@@ -746,7 +742,7 @@ function App() {
             </section>
           )}
           <section className="leaderboard">
-            <h3>{onlineEnabled ? 'Omat parhaat tällä laitteella' : 'Parhaat tulokset'}</h3>
+            <h3>Omat parhaat tällä laitteella</h3>
             <table>
               <thead>
                 <tr>

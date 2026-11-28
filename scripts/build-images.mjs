@@ -150,7 +150,7 @@ const aliases = {
 };
 
 // Päivitä questions.json: jokaiselle kysymykselle imageUrl heti "correct"-rivin perään
-const dataPath = path.join(process.cwd(), 'src', 'data', 'questions.json');
+const dataPath = path.join(process.cwd(), 'private', 'questions.json');
 let currentId = '';
 const missing = [];
 const used = new Set();
