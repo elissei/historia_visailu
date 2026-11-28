@@ -17,9 +17,11 @@ const key = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
 
 export const onlineEnabled = Boolean(url && key);
 
-const headers = () => ({
+// Uudet publishable-avaimet eivät ole JWT-tunnisteita, joten ne lähetetään vain apikey-otsakkeessa.
+// Vanha anon-avain (eyJ…) lähetetään lisäksi Authorization-otsakkeessa.
+const headers = (): Record<string, string> => ({
   apikey: key!,
-  Authorization: `Bearer ${key}`,
+  ...(key!.startsWith('eyJ') ? { Authorization: `Bearer ${key}` } : {}),
   'Content-Type': 'application/json',
 });
 

@@ -28,4 +28,6 @@ create policy "Kuka tahansa voi lisätä tuloksen" on public.scores
 
 -- Sallitaan anonyymille käyttäjälle vain luku ja lisäys
 revoke all on public.scores from anon;
+-- Kirjautuneilla käyttäjillä ei ole mitään oikeuksia (TRUNCATE ohittaisi rivitason säännöt)
+revoke all on public.scores from authenticated;
 grant select, insert on public.scores to anon;
